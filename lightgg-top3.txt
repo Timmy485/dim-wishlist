@@ -1,0 +1,2171 @@
+// The Martlet
+#1 Repulsor Brace + Destabilizing Rounds
+877384&2541826827,1926441324
+#2 Headseeker + Zen Moment
+877384&4045335048,1748774930
+#3 Headseeker + Kill Clip
+877384&4045335048,2923251173
+// Nightshade
+#1 Outlaw + Headseeker
+34731066&1168162263,460017080
+#2 Slice + Hatchling
+34731066&923806249,831391274
+#3 Outlaw + Kill Clip
+34731066&1168162263,1015611457
+// Mint Retrograde
+#1 Rewind Rounds + Bait and Switch
+42435996&3418782618,3078487919
+#2 Rewind Rounds + Elemental Honing
+42435996&3418782618,1089671869
+#3 Envious Arsenal + Bait and Switch
+42435996&3987942396,3078487919
+// Raconteur
+#1 Archer's Tempo + Explosive Head
+45643573&201365942,3365897133
+#2 Archer's Tempo + Headstone
+45643573&201365942,124408337
+#3 Archer's Tempo + Successful Warm-Up
+45643573&201365942,2652708987
+// Ancient Gospel
+#1 Rapid Hit + Kill Clip
+48643186&247725512,1015611457
+#2 Rapid Hit + Dragonfly
+48643186&247725512,2848615171
+#3 Outlaw + Dragonfly
+48643186&1168162263,2848615171
+// The Title
+#1 Repulsor Brace + Destabilizing Rounds
+55393445&776531651,2048641572
+55393445&2541826827,1926441324
+#2 Repulsor Brace + Demoralize
+55393445&776531651,1464081238
+#3 Threat Detector + Destabilizing Rounds
+55393445&4071163871,2048641572
+// Voltaic Shade
+#1 Jolting Feedback + Rolling Storm
+71057630&717070634,2633604463
+#2 Jolting Feedback + Voltshot
+71057630&717070634,1720528630
+#3 Jolting Feedback + Meganeura
+71057630&717070634,4196156997
+// The Beacon
+#1 Rewind Rounds + Controlled Burst
+76739872&1563455254,2037312142
+#2 Lone Wolf + Bait and Switch
+76739872&2073244114,3744057135
+#3 Lone Wolf + Closing Time
+76739872&2073244114,3955464425
+// Nessa's Oblation
+#1 Reconstruction + Vorpal Weapon
+135029084&1523832109,1546637391
+#2 Reconstruction + Destabilizing Rounds
+135029084&1523832109,2048641572
+#3 Repulsor Brace + Destabilizing Rounds
+135029084&776531651,2048641572
+// The Slammer
+#1 Eager Edge + Cold Steel
+189854537&1618208178,405677814
+#2 Eager Edge + Whirlwind Blade
+189854537&2077819806,3913600130
+189854537&1618208178,147913470
+#3 Eager Edge + Chaos Reshaped
+189854537&1618208178,1817983009
+// Qua Nilus II
+#1 Slice + Hatchling
+190747610&923806249,831391274
+#2 Slice + Dragonfly
+190747610&923806249,2848615171
+#3 Slice + Surrounded
+190747610&923806249,3708227201
+// Gnawing Hunger
+#1 Repulsor Brace + Destabilizing Rounds
+214545213&2541826827,1926441324
+#2 Subsistence + Rampage
+214545213&4245865861,288411554
+#3 Demolitionist + Destabilizing Rounds
+214545213&1906147653,1926441324
+// Felwinter's Lie
+#1 Slideshot + Opening Shot
+218787950&191144788,1370847713
+#2 Slideshot + Iron Reach
+218787950&191144788,3315935575
+#3 Slickdraw + Opening Shot
+218787950&1942880504,1370847713
+// Gunnora's Axe
+#1 Moving Target + Opening Shot
+218787951&2717805783,1370847713
+#2 Threat Detector + Opening Shot
+218787951&494941759,1370847713
+#3 Moving Target + Iron Reach
+218787951&2717805783,3315935575
+// Mykel's Reverence
+#1 Rewind Rounds + Hatchling
+231031173&3418782618,831391274
+#2 Rewind Rounds + Frenzy
+231031173&3418782618,4104185692
+#3 Pugilist + Hatchling
+231031173&691659142,831391274
+// Under Your Skin
+#1 Archer's Tempo + Explosive Head
+232928045&201365942,3365897133
+#2 Archer's Tempo + Successful Warm-Up
+232928045&201365942,2652708987
+#3 Unrelenting + Explosive Head
+232928045&3108830275,3365897133
+// Nezarec's Whisper
+#1 Impulse Amplifier + Frenzy
+254636484&951095735,4104185692
+254636484&3878366039,3007133316
+254636484&3878366039,4104185692
+254636484&951095735,3007133316
+#2 Impulse Amplifier + Vorpal Weapon
+254636484&951095735,1546637391
+#3 Lead from Gold + Adrenaline Junkie
+254636484&1556840489,11612903
+// Duty Bound
+#1 Fourth Time's the Charm + Triple Tap
+260532765&1354429876,3400784728
+#2 Enlightened Action + All-Star
+260532765&3828510309,1226351311
+#3 Zen Moment + All-Star
+260532765&2387244414,1226351311
+// Pressurized Precision
+#1 Firmly Planted + High-Impact Reserves
+293709640&3920370755,2002547233
+#2 Auto-Loading Holster + High-Impact Reserves
+293709640&3528046508,2002547233
+#3 Firmly Planted + Rangefinder
+293709640&3920370755,509594246
+// The Wizened Rebuke
+#1 Iron Grip + Backup Plan
+293709641&3097973565,828056542
+#2 Under Pressure + Backup Plan
+293709641&3755250867,828056542
+#3 Iron Grip + Successful Warm-Up
+293709641&3097973565,617966211
+// Outlast
+#1 Feeding Frenzy + Kill Clip
+299665907&2779035018,1015611457
+#2 Feeding Frenzy + Rampage
+299665907&2779035018,3425386926
+#3 Rangefinder + Kill Clip
+299665907&2846385770,1015611457
+// Waking Vigil
+#1 Rapid Hit + Kill Clip
+334171687&247725512,1015611457
+#2 Rangefinder + Kill Clip
+334171687&2846385770,1015611457
+#3 Rangefinder + Opening Shot
+334171687&2846385770,47981717
+// Qua Vinctus IV
+#1 Built to Blast + Killing Tally
+337893613&1918398421,557221067
+#2 Slice + Killing Tally
+337893613&923806249,557221067
+#3 Hatchling + Killing Tally
+337893613&831391274,557221067
+// Whatchamacallit
+#1 Enlightened Action + Gear Shift
+357669417&3828510309,654512643
+#2 Headseeker + Gear Shift
+357669417&460017080,654512643
+#3 Light Touch + Gear Shift
+357669417&2458610193,654512643
+// Drang
+#1 Heal Clip + Incandescent
+358190158&3017780555,4293542123
+#2 Heal Clip + Master of Arms
+358190158&3017780555,3081867624
+#3 Heal Clip + Burning Ambition
+358190158&3017780555,2890807135
+// Precipial
+#1 Threat Detector + Opening Shot
+367772693&4071163871,47981717
+#2 Repulsor Brace + Destabilizing Rounds
+367772693&776531651,2048641572
+#3 Lone Wolf + Opening Shot
+367772693&2579169598,47981717
+// Eyasluna
+#1 Firefly + Headstone
+386864872&1183436451,1171887445
+#2 Slideshot + Precision Instrument
+386864872&191144788,332733060
+#3 Elemental Capacitor + Headstone
+386864872&711234314,1171887445
+// Perpetualis
+#1 Envious Assassin + Hatchling
+392008588&968510818,831391274
+#2 Zen Moment + Hatchling
+392008588&2387244414,831391274
+#3 Zen Moment + Target Lock
+392008588&2387244414,365154968
+// Ribbontail
+#1 Subsistence + Detonator Beam
+407150808&1820235745,4198902903
+#2 Envious Arsenal + Detonator Beam
+407150808&3987942396,4198902903
+#3 Subsistence + Killing Tally
+407150808&1820235745,557221067
+// Speleologist
+#1 Envious Assassin + Incandescent
+412251536&424370782,2675184851
+412251536&968510818,4293542123
+#2 Heal Clip + Incandescent
+412251536&4223976499,2675184851
+412251536&3017780555,4293542123
+#3 Envious Assassin + Target Lock
+412251536&424370782,2939589096
+// Oxygen SR3
+#1 Heal Clip + Meganeura
+444627789&4223976499,4196156997
+#2 Heal Clip + Burning Ambition
+444627789&4223976499,3581929919
+#3 Rapid Hit + Meganeura
+444627789&2938480696,4196156997
+// Critical Anomaly
+#1 Chill Clip + Chaos Reshaped
+445197843&2978966579,3640170453
+#2 Chill Clip + Explosive Payload
+445197843&2978966579,3038247973
+#3 Opening Shot + Snapshot Sights
+445197843&47981717,957782887
+// Seventh Seraph SI-2
+#1 Destabilizing Rounds + Repulsor Brace
+453798564&1926441324,2541826827
+#2 Destabilizing Rounds + Meganeura
+453798564&1926441324,4196156997
+#3 Demolitionist + Meganeura
+453798564&1906147653,4196156997
+// Micromort
+#1 Reconstruction + Bait and Switch
+474671201&461595545,3744057135
+#2 Reconstruction + Voltshot
+474671201&461595545,1720528630
+#3 Envious Arsenal + Bait and Switch
+474671201&2817499044,3744057135
+// Tinasha's Mastery
+#1 Air Trigger + Chill Clip
+480368036&3291427296,344235611
+480368036&1421772400,2978966579
+#2 Loose Change + Chill Clip
+480368036&561986700,344235611
+#3 Impulse Amplifier + Chill Clip
+480368036&3878366039,344235611
+// Abyssal Edge
+#1 Flash Counter + Redirection
+547165496&2860991074,1545231802
+547165496&2244851822,3201496230
+#2 Slice + Hatchling
+547165496&923806249,831391274
+#3 Relentless Strikes + Redirection
+547165496&1749209109,3201496230
+// Eyes Unveiled
+#1 Overflow + Withering Gaze
+615373993&3643424744,1134488199
+615373993&2682205016,1134488199
+615373993&2682205016,2904194311
+#2 Overflow + Reservoir Burst
+615373993&3643424744,1427256713
+#3 Ambitious Assassin + Reservoir Burst
+615373993&2010801679,1427256713
+// Adamantite
+#1 Reciprocity + Circle of Life
+621450049&4070834277,674546187
+#2 Demolitionist + Circle of Life
+621450049&1906147653,674546187
+#3 Physic + Circle of Life
+621450049&4063561849,674546187
+// A Good Shout
+#1 Envious Arsenal + High Ground
+649691506&2817499044,2140591236
+#2 Withering Gaze + Box Breathing
+649691506&2904194311,23371658
+#3 Repulsor Brace + Destabilizing Rounds
+649691506&2541826827,1926441324
+// The Supremacy
+#1 Snapshot Sights + Kill Clip
+686951703&957782887,1015611457
+#2 Snapshot Sights + Triple Tap
+686951703&957782887,3400784728
+#3 Snapshot Sights + Rampage
+686951703&957782887,3425386926
+// Cynosure
+#1 Reconstruction + Explosive Light
+694275488&1523832109,3194351027
+#2 Envious Arsenal + Elemental Honing
+694275488&3987942396,1089671869
+#3 Reconstruction + Bipod
+694275488&1523832109,1439600632
+// Red Tape
+#1 Rimestealer + Headstone
+736362511&2617553311,1171887445
+#2 Closing Time + Headstone
+736362511&3955464425,1171887445
+#3 Rimestealer + High-Impact Reserves
+736362511&2617553311,2002547233
+// Unfall
+#1 Lead from Gold + Jolting Feedback
+738446555&1556840489,3966416502
+#2 Reverberation + Jolting Feedback
+738446555&563069569,3966416502
+#3 Reverberation + Rolling Storm
+738446555&563069569,3218042543
+// D.F.A.
+#1 Explosive Payload + Attrition Orbs
+739029153&3038247973,243981275
+#2 Explosive Payload + Opening Shot
+739029153&3038247973,47981717
+#3 Explosive Payload + Rampage
+739029153&3038247973,3425386926
+// Mistral Lift
+#1 Envious Arsenal + Bait and Switch
+766122634&2817499044,3744057135
+#2 Reconstruction + Bait and Switch
+766122634&461595545,3744057135
+#3 Built to Blast + Butterfly
+766122634&3422375969,2216535938
+// Watchful Eye
+#1 Overflow + Jolting Feedback
+768610585&2682205016,717070634
+768610585&3643424744,3966416502
+#2 Overflow + Rolling Storm
+768610585&3643424744,3218042543
+768610585&2682205016,2633604463
+#3 Overflow + Killing Tally
+768610585&3643424744,557221067
+// Deliverance
+#1 Demolitionist + Chill Clip
+768621510&3523296417,2978966579
+#2 Cornered + Chill Clip
+768621510&1799762209,2978966579
+#3 Crystalline Corpsebloom + Chill Clip
+768621510&2922950962,2978966579
+// Steelfeather Repeater
+#1 Grave Robber + Surrounded
+771811870&402033656,781192741
+#2 Bewildering Burst + Ancillary Ordinance
+771811870&3914874605,2138673996
+#3 Subsistence + Surrounded
+771811870&4245865861,781192741
+// Chroma Rush
+#1 Subsistence + Kinetic Tremors
+771811871&4245865861,1549370717
+#2 Stopping Power + Kinetic Tremors
+771811871&1011551830,1549370717
+#3 Subsistence + Rampage
+771811871&4245865861,288411554
+// Sorrow's Verse
+#1 Tap the Trigger + Rampage
+775830132&1523649716,288411554
+#2 Zen Moment + Rampage
+775830132&1748774930,288411554
+#3 Tap the Trigger + Multikill Clip
+775830132&1523649716,2570477205
+// Synchronic Roulette
+#1 Keep Away + Hatchling
+811403305&3619207468,831391274
+#2 Under Pressure + Hatchling
+811403305&1645158859,831391274
+#3 Envious Assassin + Hatchling
+811403305&968510818,831391274
+// Noxious Vetiver
+#1 Attrition Orbs + Jolting Feedback
+825495813&243981275,3966416502
+825495813&984655331,717070634
+825495813&984655331,3966416502
+#2 Loose Change + Jolting Feedback
+825495813&1119449540,3966416502
+825495813&561986700,717070634
+#3 Pugilist + Jolting Feedback
+825495813&691659142,3966416502
+// Horror's Least
+#1 Zen Moment + Kill Clip
+827835657&2387244414,1015611457
+#2 Supercharged Magazine + Jolting Feedback
+827835657&1511100135,3966416502
+#3 Trickle Charge + Jolting Feedback
+827835657&1115162408,3966416502
+// Chattering Bone
+#1 Kill Clip + Headseeker
+830651379&2923251173,4045335048
+#2 Kill Clip + Kinetic Tremors
+830651379&2923251173,1549370717
+#3 Attrition Orbs + Kinetic Tremors
+830651379&984655331,1549370717
+// Lotus-Eater
+#1 Repulsor Brace + Destabilizing Rounds
+837298567&2541826827,1926441324
+#2 Reconstruction + Destabilizing Rounds
+837298567&461595545,1926441324
+#3 Air Trigger + Destabilizing Rounds
+837298567&3291427296,1926441324
+// Prosecutor
+#1 Dragonfly + Voltshot
+880829467&2848615171,2173046394
+880829467&169755979,1720528630
+#2 Dragonfly + Rolling Storm
+880829467&2848615171,3218042543
+#3 Eddy Current + Voltshot
+880829467&684456054,2173046394
+// Rose
+#1 Slideshot + Explosive Payload
+882778888&191144788,64866129
+882778888&3161816588,3038247973
+#2 Slideshot + Opening Shot
+882778888&191144788,1370847713
+#3 Rapid Hit + Explosive Payload
+882778888&247725512,3038247973
+// Lotus-Eater
+#1 Repulsor Brace + Destabilizing Rounds
+924095500&776531651,2048641572
+#2 Reconstruction + Destabilizing Rounds
+924095500&1523832109,2048641572
+#3 Reconstruction + Collective Action
+924095500&1523832109,3324494224
+// Hero of Ages
+#1 Relentless Strikes + One for All
+944708986&4085959009,859780267
+#2 Relentless Strikes + Jolting Feedback
+944708986&4085959009,717070634
+#3 Sharp Harvest + One for All
+944708986&2581144697,859780267
+// Bitter End
+#1 Trickle Charge + Jolting Feedback
+954563454&511499160,717070634
+#2 Attrition Orbs + Jolting Feedback
+954563454&984655331,717070634
+#3 Trickle Charge + Rolling Storm
+954563454&511499160,2633604463
+// Wild Style (Adept)
+#1 Reconstruction + Incandescent
+959037361&1523832109,4293542123
+959037361&461595545,2675184851
+#2 Envious Assassin + Incandescent
+959037361&968510818,4293542123
+#3 Reconstruction + Bait and Switch
+959037361&1523832109,3078487919
+// Giver's Blessing
+#1 Rewind Rounds + Kinetic Tremors
+970034755&3418782618,3891536761
+#2 Demolitionist + Kinetic Tremors
+970034755&3523296417,3891536761
+#3 Shoot to Loot + Kinetic Tremors
+970034755&3700496672,3891536761
+// Burden of Guilt
+#1 Under Pressure + Closing Time
+976459525&3755250867,3955464425
+#2 Rimestealer + Crystalline Corpsebloom
+976459525&2617553311,2078520142
+#3 Under Pressure + High-Impact Reserves
+976459525&3755250867,2002547233
+// Keraunios
+#1 Overflow + Jolting Feedback
+981450701&3643424744,3966416502
+981450701&2682205016,717070634
+#2 Overflow + Detonator Beam
+981450701&3643424744,4198902903
+#3 Eddy Current + Jolting Feedback
+981450701&684456054,3966416502
+// Bad Omens
+#1 Tracking Module + Cluster Bomb
+991314988&3977735242,1275731761
+#2 Auto-Loading Holster + Cluster Bomb
+991314988&3300816228,1275731761
+#3 Tracking Module + Genesis
+991314988&3977735242,3096702027
+// Cataclysmic
+#1 Fourth Time's the Charm + Bait and Switch
+999767358&1354429876,3078487919
+#2 Fourth Time's the Charm + Aggregate Charge
+999767358&1354429876,3764420437
+#3 Fourth Time's the Charm + Focused Fury
+999767358&1354429876,2896038713
+// Adjudicator
+#1 Feeding Frenzy + Kinetic Tremors
+1013434963&2779035018,3891536761
+1013434963&1171147302,3891536761
+#2 Dynamic Sway Reduction + Onslaught
+1013434963&1359896290,95528736
+#3 Subsistence + Kinetic Tremors
+1013434963&1820235745,3891536761
+// Horror's Least
+#1 Supercharged Magazine + Jolting Feedback
+1018012078&65604327,717070634
+#2 Trickle Charge + Jolting Feedback
+1018012078&511499160,717070634
+#3 Zen Moment + Kill Clip
+1018012078&1748774930,2923251173
+// Timeworn Wayfarer
+#1 Heal Clip + Incandescent
+1058098236&3017780555,4293542123
+#2 Dual Loader + Incandescent
+1058098236&25606670,4293542123
+#3 Fourth Time's the Charm + Incandescent
+1058098236&1354429876,4293542123
+// Rapacious Appetite
+#1 Perpetual Motion + Target Lock
+1081724548&1428297954,365154968
+#2 Well-Rounded + Headstone
+1081724548&744594675,124408337
+#3 Perpetual Motion + Headstone
+1081724548&1428297954,124408337
+// Sullen Claw
+#1 Eager Edge + Destabilizing Rounds
+1085743380&1618208178,1926441324
+#2 Eager Edge + Whirlwind Blade
+1085743380&1618208178,147913470
+#3 Eager Edge + Assassin's Blade
+1085743380&1618208178,3678483220
+// Acosmic
+#1 Clown Cartridge + Explosive Light
+1106017703&3563868667,2275087323
+#2 Clown Cartridge + Cascade Point
+1106017703&3563868667,331667533
+#3 Clown Cartridge + Bait and Switch
+1106017703&3563868667,3744057135
+// Sole Survivor
+#1 Snapshot Sights + Opening Shot
+1115104187&957782887,47981717
+#2 Fourth Time's the Charm + Firing Line
+1115104187&1354429876,1771339417
+#3 Triple Tap + Firing Line
+1115104187&3400784728,1771339417
+// Jian 7 Rifle
+#1 Zen Moment + Rampage
+1162247618&2387244414,3425386926
+#2 Full Auto Trigger System + Rampage
+1162247618&4267945040,3425386926
+#3 Disruption Break + Rampage
+1162247618&1683379515,3425386926
+// Hushed Whisper
+#1 Tear + Hatchling
+1175295126&3244229373,102912326
+#2 Tear + Archer's Gambit
+1175295126&3244229373,2662236651
+#3 Tear + Explosive Head
+1175295126&3244229373,1551736345
+// Shoreline Dissident
+#1 Triple Tap + Precision Instrument
+1193318082&3400784728,555281244
+#2 Explosive Payload + Destabilizing Rounds
+1193318082&3038247973,2048641572
+#3 Lone Wolf + Closing Time
+1193318082&2579169598,1194056669
+// Forced Memorializer
+#1 Explosive Payload + Kinetic Tremors
+1197073834&3038247973,3891536761
+#2 Bewildering Burst + Kinetic Tremors
+1197073834&2289534249,3891536761
+#3 Bewildering Burst + Ancillary Ordinance
+1197073834&2289534249,1202584452
+// Lost Signal
+#1 Auto-Loading Holster + Vorpal Weapon
+1197771438&3528046508,3418165135
+1197771438&3300816228,1546637391
+#2 Auto-Loading Holster + Demolitionist
+1197771438&3528046508,1906147653
+1197771438&3300816228,3523296417
+#3 Auto-Loading Holster + One for All
+1197771438&3528046508,859780267
+// Tusk of the Boar
+#1 Envious Assassin + Chain Reaction
+1218113510&968510818,2396489472
+#2 Slice + Chain Reaction
+1218113510&923806249,2396489472
+#3 Slideways + Chain Reaction
+1218113510&2039302152,2396489472
+// TAHOMA 01
+#1 Overflow + Reservoir Burst
+1225851434&2682205016,254337357
+#2 Hatchling + Reservoir Burst
+1225851434&102912326,254337357
+#3 Overflow + Aggregate Charge
+1225851434&2682205016,3192447905
+// Sarpedon-D
+#1 Impromptu Ammunition + Collective Pugilism
+1242785638&2360347339,1888882410
+#2 Eddy Current + Rolling Storm
+1242785638&684456054,3218042543
+#3 Impromptu Ammunition + One-Two Punch
+1242785638&2360347339,2679249093
+// No Feelings
+#1 Rolling Storm + Meganeura
+1271275406&2633604463,4196156997
+#2 Voltshot + Meganeura
+1271275406&1720528630,4196156997
+#3 Rolling Storm + Explosive Payload
+1271275406&2633604463,64866129
+// Brass Attacks
+#1 Repulsor Brace + Destabilizing Rounds
+1291040554&2541826827,1926441324
+#2 Repulsor Brace + One for All
+1291040554&2541826827,859780267
+#3 Repulsor Brace + Demoralize
+1291040554&2541826827,2813913866
+// Brigand's Law
+#1 Feeding Frenzy + Voltshot
+1298815317&1171147302,1720528630
+1298815317&2779035018,2173046394
+#2 Threat Detector + Voltshot
+1298815317&494941759,1720528630
+1298815317&4071163871,2173046394
+#3 Pugilist + Voltshot
+1298815317&536173722,1720528630
+// Unsworn
+#1 Shoot to Loot + Detonator Beam
+1303313141&2840833776,222783511
+1303313141&3700496672,4198902903
+#2 Rewind Rounds + Detonator Beam
+1303313141&1563455254,222783511
+1303313141&3418782618,4198902903
+#3 Rewind Rounds + Target Lock
+1303313141&3418782618,365154968
+// Eye of Sol (Adept)
+#1 Moving Target + Keep Away
+1321626661&588594999,3619207468
+1321626661&2717805783,3198323828
+#2 Moving Target + Opening Shot
+1321626661&588594999,47981717
+1321626661&2717805783,1370847713
+#3 Moving Target + Snapshot Sights
+1321626661&2717805783,4116820839
+// Riptide
+#1 Auto-Loading Holster + Chill Clip
+1323862250&3528046508,344235611
+#2 Overflow + Chill Clip
+1323862250&2682205016,344235611
+#3 Auto-Loading Holster + Vorpal Weapon
+1323862250&3528046508,3418165135
+// The Slammer (Adept)
+#1 Eager Edge + Cold Steel
+1354727549&1618208178,405677814
+1354727549&2077819806,3650930298
+#2 Eager Edge + Demolitionist
+1354727549&2077819806,3523296417
+1354727549&1618208178,1906147653
+#3 Eager Edge + Bait and Switch
+1354727549&1618208178,3744057135
+// Tears of Contrition
+#1 Triple Tap + Explosive Payload
+1366394399&3400784728,3038247973
+1366394399&573122728,64866129
+#2 Perpetual Motion + Explosive Payload
+1366394399&2014892510,64866129
+1366394399&1428297954,3038247973
+#3 Triple Tap + Fourth Time's the Charm
+1366394399&3400784728,1354429876
+// Hawthorne's Field-Forged Shotgun
+#1 Slideshot + Opening Shot
+1402874079&3161816588,47981717
+#2 Slideshot + Closing Time
+1402874079&3161816588,1194056669
+#3 Lead from Gold + Closing Time
+1402874079&1556840489,1194056669
+// Adored
+#1 Snapshot Sights + Moving Target
+1405095983&957782887,588594999
+#2 Snapshot Sights + Opening Shot
+1405095983&957782887,47981717
+#3 Fourth Time's the Charm + Moving Target
+1405095983&1354429876,588594999
+// Ahab Char
+#1 Heal Clip + Burning Ambition
+1411560894&3017780555,2890807135
+#2 Heal Clip + Kill Clip
+1411560894&3017780555,1015611457
+#3 Subsistence + Burning Ambition
+1411560894&1820235745,2890807135
+// M-17 "Fast Talker"
+#1 Attrition Orbs + Target Lock
+1419158093&243981275,365154968
+#2 Dynamic Sway Reduction + Target Lock
+1419158093&1359896290,365154968
+#3 Delicate Tuning + Target Lock
+1419158093&307683764,365154968
+// Antedate
+#1 Rewind Rounds + Target Lock
+1435808083&3418782618,365154968
+#2 Rewind Rounds + Jolting Feedback
+1435808083&3418782618,3966416502
+#3 Rolling Storm + Jolting Feedback
+1435808083&3218042543,3966416502
+// Punching Out
+#1 Overflow + Kill Clip
+1469372193&3643424744,1015611457
+#2 Subsistence + Kill Clip
+1469372193&1820235745,1015611457
+#3 Overflow + Feeding Frenzy
+1469372193&3643424744,2779035018
+// Acasia's Dejection
+#1 Reconstruction + Incandescent
+1471212226&1523832109,4293542123
+#2 Rewind Rounds + Incandescent
+1471212226&3418782618,4293542123
+#3 Burning Ambition + Incandescent
+1471212226&2890807135,4293542123
+// Without Remorse
+#1 Threat Detector + Fragile Focus
+1478986057&494941759,1609056795
+#2 Threat Detector + One-Two Punch
+1478986057&494941759,788178929
+1478986057&4071163871,2679249093
+#3 Threat Detector + Incandescent
+1478986057&494941759,2675184851
+// Scintillation (Adept)
+#1 Rewind Rounds + Bait and Switch
+1492522228&1563455254,3744057135
+1492522228&3418782618,3078487919
+#2 Envious Assassin + Bait and Switch
+1492522228&968510818,3078487919
+1492522228&424370782,3744057135
+#3 Rapid Hit + Reservoir Burst
+1492522228&247725512,1427256713
+// Matador 64
+#1 Threat Detector + Opening Shot
+1518956169&494941759,1370847713
+#2 Lone Wolf + Opening Shot
+1518956169&2073244114,1370847713
+#3 Lone Wolf + Closing Time
+1518956169&2073244114,3955464425
+// Seraphine Haze
+#1 Rimestealer + Crystalline Corpsebloom
+1524387902&1955165503,2922950962
+#2 Demolitionist + Attrition Orbs
+1524387902&3523296417,243981275
+#3 Demolitionist + Crystalline Corpsebloom
+1524387902&3523296417,2922950962
+// Battle Scar
+#1 Shoot to Loot + Kinetic Tremors
+1525080480&2840833776,1549370717
+#2 Attrition Orbs + Kinetic Tremors
+1525080480&984655331,1549370717
+#3 Keep Away + Kinetic Tremors
+1525080480&3198323828,1549370717
+// Refusal of the Call
+#1 Close to Melee + Unstoppable Force
+1541324871&2241043034,3102670337
+#2 Close to Melee + Sword Logic
+1541324871&2241043034,639190697
+#3 Impulse Amplifier + Unstoppable Force
+1541324871&3878366039,3102670337
+// Forgiveness
+#1 Zen Moment + Headseeker
+1552443158&2387244414,460017080
+#2 Lone Wolf + Headseeker
+1552443158&2579169598,460017080
+#3 Tap the Trigger + Headseeker
+1552443158&1890422124,460017080
+// Opaque Hourglass
+#1 Sympathetic Arsenal + Vorpal Weapon
+1553681400&3350417888,1546637391
+#2 Field Prep + Vorpal Weapon
+1553681400&2869569095,1546637391
+#3 Sympathetic Arsenal + Firing Line
+1553681400&3350417888,1771339417
+// Triple Laureate
+#1 Grave Robber + One-Two Punch
+1605599021&402033656,788178929
+#2 Crystalline Corpsebloom + Pugilist
+1605599021&2078520142,536173722
+#3 Crystalline Corpsebloom + Chaos Reshaped
+1605599021&2078520142,1817983009
+// Crimil's Dagger
+#1 Slideways + Precision Instrument
+1617917863&2396422520,332733060
+#2 Slideshot + Precision Instrument
+1617917863&191144788,332733060
+#3 Slideways + Explosive Payload
+1617917863&2396422520,64866129
+// 1000 Yard Stare
+#1 Lone Wolf + Demoralize
+1648948519&2073244114,2813913866
+#2 Lone Wolf + Snapshot Sights
+1648948519&2073244114,4116820839
+#3 Dimensional Shift + Demoralize
+1648948519&1767911158,2813913866
+// Faustus Decline
+#1 Rimestealer + Headstone
+1663482635&1955165503,124408337
+#2 Killing Wind + Headstone
+1663482635&2450788523,124408337
+#3 Perpetual Motion + Headstone
+1663482635&1428297954,124408337
+// Wastelander M5
+#1 Slideshot + Opening Shot
+1679868061&3161816588,47981717
+#2 Lead from Gold + One-Two Punch
+1679868061&1556840489,2679249093
+#3 Pugilist + One-Two Punch
+1679868061&691659142,2679249093
+// Greasy Luck
+#1 Replenishing Aegis + Incandescent
+1685406703&1966281507,4293542123
+#2 Lead from Gold + Incandescent
+1685406703&1556840489,4293542123
+#3 Immovable Object + Incandescent
+1685406703&3800201097,4293542123
+// Motif-41
+#1 Heal Clip + Incandescent
+1685533876&3017780555,4293542123
+#2 Auto-Loading Holster + Attrition Orbs
+1685533876&3300816228,243981275
+#3 Auto-Loading Holster + Incandescent
+1685533876&3300816228,4293542123
+// Mint Retrograde
+#1 Rewind Rounds + Bait and Switch
+1715391576&3418782618,3078487919
+#2 Rewind Rounds + Elemental Honing
+1715391576&3418782618,1089671869
+#3 Rewind Rounds + Chain Reaction
+1715391576&3418782618,2396489472
+// VS Chill Inhibitor
+#1 Cascade Point + Bait and Switch
+1762785662&331667533,3744057135
+1762785662&3751912585,3078487919
+#2 Envious Arsenal + Bait and Switch
+1762785662&2817499044,3744057135
+1762785662&3987942396,3078487919
+#3 Envious Arsenal + Explosive Light
+1762785662&3987942396,3194351027
+// VS Velocity Baton
+#1 Demolitionist + Attrition Orbs
+1762785663&1906147653,984655331
+#2 Repulsor Brace + Destabilizing Rounds
+1762785663&2541826827,1926441324
+1762785663&776531651,2048641572
+#3 Repulsor Brace + Attrition Orbs
+1762785663&2541826827,984655331
+1762785663&776531651,243981275
+// Evening SI4
+#1 Heal Clip + Incandescent
+1763361847&3017780555,4293542123
+#2 Heal Clip + Burning Ambition
+1763361847&3017780555,2890807135
+#3 Proximity Power + Collective Pugilism
+1763361847&4190679284,1888882410
+// A Distant Pull
+#1 Keep Away + Opening Shot
+1769847435&3619207468,47981717
+#2 Ensemble + Headstone
+1769847435&2621346526,124408337
+#3 Moving Target + Opening Shot
+1769847435&588594999,47981717
+// Judgment
+#1 Slideshot + Opening Shot
+1773934241&3161816588,47981717
+#2 Headstone + Timed Payload
+1773934241&124408337,1954620775
+#3 Demolitionist + Timed Payload
+1773934241&3523296417,1954620775
+// No Hesitation
+#1 Physic + Incandescent
+1801007332&4063561849,2675184851
+1801007332&2980589453,4293542123
+#2 Physic + Circle of Life
+1801007332&4063561849,674546187
+#3 Burning Ambition + Incandescent
+1801007332&3581929919,2675184851
+// Falling Guillotine
+#1 Frenzy + Eager Edge
+1815105249&3007133316,1618208178
+1815105249&4104185692,2077819806
+#2 Vorpal Weapon + Eager Edge
+1815105249&3418165135,1618208178
+1815105249&1546637391,2077819806
+#3 Frenzy + Bait and Switch
+1815105249&4104185692,3078487919
+// The Summoner
+#1 Subsistence + Onslaught
+1820994983&1820235745,95528736
+1820994983&4245865861,956288240
+#2 Heal Clip + Kill Clip
+1820994983&3017780555,1015611457
+1820994983&4223976499,2923251173
+#3 Heal Clip + Incandescent
+1820994983&4223976499,2675184851
+1820994983&3017780555,4293542123
+// Synanceia
+#1 Attrition Orbs + Eager Edge
+1823308496&243981275,2077819806
+#2 Relentless Strikes + Eager Edge
+1823308496&1749209109,2077819806
+#3 Sharp Harvest + Eager Edge
+1823308496&4132187021,2077819806
+// Jararaca-3sr
+#1 Rapid Hit + Headstone
+1851521408&247725512,124408337
+#2 Rapid Hit + Kill Clip
+1851521408&247725512,1015611457
+#3 Fourth Time's the Charm + Headstone
+1851521408&1354429876,124408337
+// Apex Predator
+#1 Reconstruction + Bait and Switch
+1851777734&461595545,3744057135
+1851777734&1523832109,3078487919
+#2 Reconstruction + Explosive Light
+1851777734&461595545,2275087323
+#3 Reconstruction + Bipod
+1851777734&461595545,2282937672
+// Zealous Ideal
+#1 Heal Clip + Incandescent
+1863583117&4223976499,2675184851
+#2 Heal Clip + Onslaught
+1863583117&4223976499,956288240
+#3 Attrition Orbs + Incandescent
+1863583117&984655331,2675184851
+// The Forward Path
+#1 Slice + Hatchling
+1884897338&3422796781,102912326
+#2 Dynamic Sway Reduction + Tap the Trigger
+1884897338&3060983774,1523649716
+#3 Fourth Time's the Charm + Tap the Trigger
+1884897338&848860060,1523649716
+// Lethal Abundance
+#1 Dynamic Sway Reduction + Target Lock
+1884897339&3060983774,2939589096
+#2 Slice + Hatchling
+1884897339&3422796781,102912326
+#3 Dynamic Sway Reduction + Onslaught
+1884897339&3060983774,956288240
+// Chronophage
+#1 Repulsor Brace + Destabilizing Rounds
+1886840007&776531651,2048641572
+#2 Shoot to Loot + Destabilizing Rounds
+1886840007&3700496672,2048641572
+#3 Elemental Capacitor + Target Lock
+1886840007&3511092054,365154968
+// Pure Recollection
+#1 Envious Arsenal + Bait and Switch
+1956186483&3987942396,3078487919
+#2 Dual Loader + Tap the Trigger
+1956186483&25606670,1890422124
+#3 Dual Loader + Closing Time
+1956186483&25606670,1194056669
+// Nameless Midnight
+#1 Triple Tap + Kinetic Tremors
+1957301533&3400784728,3891536761
+#2 Zen Moment + Kinetic Tremors
+1957301533&2387244414,3891536761
+#3 Triple Tap + Headseeker
+1957301533&3400784728,460017080
+// Bump in the Night
+#1 Demolitionist + Chill Clip
+1959650777&3523296417,2978966579
+#2 Auto-Loading Holster + Chill Clip
+1959650777&3300816228,2978966579
+#3 Auto-Loading Holster + Vorpal Weapon
+1959650777&3300816228,1546637391
+// A Sudden Death
+#1 One-Two Punch + Trench Barrel
+1976481399&2679249093,2360754333
+1976481399&788178929,2459015849
+#2 Repulsor Brace + Destabilizing Rounds
+1976481399&776531651,2048641572
+#3 Slideshot + Opening Shot
+1976481399&3161816588,47981717
+// Keraunios
+#1 Overflow + Jolting Feedback
+2029899814&3643424744,3966416502
+2029899814&2682205016,717070634
+#2 Overflow + Detonator Beam
+2029899814&3643424744,4198902903
+#3 Eddy Current + Jolting Feedback
+2029899814&684456054,3966416502
+// Uzume RR4
+#1 Snapshot Sights + High-Impact Reserves
+2065081837&957782887,2213355989
+#2 Snapshot Sights + Vorpal Weapon
+2065081837&957782887,1546637391
+#3 Triple Tap + Vorpal Weapon
+2065081837&3400784728,1546637391
+// Aurora Dawn
+#1 Unrelenting + Cold Steel
+2111625436&3108830275,3650930298
+#2 Rimestealer + Cold Steel
+2111625436&1955165503,3650930298
+#3 Proximity Power + Cold Steel
+2111625436&4190679284,3650930298
+// Ammit AR2
+#1 Dynamic Sway Reduction + Incandescent
+2119346509&3060983774,2675184851
+#2 Ambitious Assassin + Incandescent
+2119346509&3797647183,2675184851
+#3 Dynamic Sway Reduction + Tap the Trigger
+2119346509&3060983774,1523649716
+// Death Adder
+#1 Heal Clip + Burning Ambition
+2130249527&4223976499,3581929919
+#2 Hip-Fire Grip + Dragonfly
+2130249527&3118144663,169755979
+#3 Heal Clip + Dragonfly
+2130249527&4223976499,169755979
+// Joxer's Longsword
+#1 Demolitionist + Adrenaline Junkie
+2150012406&1906147653,2422968039
+#2 Repulsor Brace + Destabilizing Rounds
+2150012406&2541826827,1926441324
+#3 Dragonfly + Destabilizing Rounds
+2150012406&169755979,1926441324
+// Autumn Wind
+#1 Rangefinder + Headseeker
+2150012407&509594246,4045335048
+#2 Zen Moment + Headseeker
+2150012407&1748774930,4045335048
+#3 Killing Wind + Headseeker
+2150012407&4207509907,4045335048
+// Null Composure
+#1 Reconstruction + Controlled Burst
+2150643740&1523832109,2594592626
+#2 Reconstruction + Reservoir Burst
+2150643740&1523832109,1427256713
+#3 Feeding Frenzy + Reservoir Burst
+2150643740&2779035018,1427256713
+// Haliaetus
+#1 Cluster Bomb + Bipod
+2155534128&1275731761,1439600632
+#2 Auto-Loading Holster + Bipod
+2155534128&3300816228,1439600632
+#3 Auto-Loading Holster + Binary Orbit
+2155534128&3300816228,1546142478
+// The Beacon
+#1 Rewind Rounds + Controlled Burst
+2161618499&1563455254,2037312142
+#2 Lone Wolf + Bait and Switch
+2161618499&2073244114,3744057135
+#3 Lone Wolf + Closing Time
+2161618499&2073244114,3955464425
+// Perfect Pitch
+#1 Heal Clip + Incandescent
+2191451996&3017780555,4293542123
+#2 Subsistence + Incandescent
+2191451996&1820235745,4293542123
+#3 Subsistence + Onslaught
+2191451996&1820235745,95528736
+// Aberrant Action
+#1 Heal Clip + Incandescent
+2198166292&4223976499,2675184851
+2198166292&3017780555,4293542123
+#2 Beacon Rounds + Incandescent
+2198166292&1135494563,2675184851
+#3 Ambitious Assassin + Incandescent
+2198166292&2010801679,4293542123
+2198166292&3797647183,2675184851
+// The Time-Worn Spire
+#1 Zen Moment + Headseeker
+2204165992&1748774930,4045335048
+#2 Firefly + Headstone
+2204165992&1183436451,1171887445
+#3 Subsistence + Iron Gaze
+2204165992&4245865861,3609952942
+// Judgment
+#1 Headstone + Rimestealer
+2226572694&124408337,1955165503
+#2 Headstone + Timed Payload
+2226572694&124408337,1954620775
+#3 Slideshot + Precision Instrument
+2226572694&3161816588,555281244
+// The Heron
+#1 Repulsor Brace + Destabilizing Rounds
+2246386812&2541826827,1926441324
+#2 Proximity Power + Destabilizing Rounds
+2246386812&820036316,1926441324
+#3 Replenishing Aegis + Destabilizing Rounds
+2246386812&1592669035,1926441324
+// Corundum Hammer
+#1 Slideshot + Precision Instrument
+2263462407&191144788,332733060
+#2 Firefly + Explosive Payload
+2263462407&1183436451,64866129
+#3 Shoot to Loot + Explosive Payload
+2263462407&2840833776,64866129
+// Tempered Dynamo
+#1 Rewind Rounds + Jolting Feedback
+2274706510&1563455254,717070634
+#2 Backup Plan + Rampage
+2274706510&828056542,288411554
+#3 Rewind Rounds + Rampage
+2274706510&1563455254,288411554
+// Anamnesis
+#1 Repulsor Brace + Destabilizing Rounds
+2291392465&776531651,2048641572
+#2 Dragonfly + Destabilizing Rounds
+2291392465&2848615171,2048641572
+#3 Dragonfly + Demoralize
+2291392465&2848615171,1464081238
+// Rake Angle
+#1 Rimestealer + Chill Clip
+2298039571&1955165503,2978966579
+2298039571&2617553311,344235611
+#2 Replenishing Aegis + Chill Clip
+2298039571&1966281507,2978966579
+2298039571&1592669035,344235611
+#3 Rimestealer + Swashbuckler
+2298039571&1955165503,4082225868
+// Yesterday's Question
+#1 Dragonfly + Voltshot
+2300143112&2848615171,2173046394
+2300143112&169755979,1720528630
+#2 Dragonfly + Desperate Measures
+2300143112&2848615171,2109543898
+#3 Dragonfly + Moving Target
+2300143112&2848615171,588594999
+// The Helmsman
+#1 No Distractions + Box Breathing
+2325078119&3974407819,23371658
+#2 Snapshot Sights + Opening Shot
+2325078119&4116820839,1370847713
+#3 Light Touch + Box Breathing
+2325078119&2133978453,23371658
+// Breachlight
+#1 Slice + Hatchling
+2328923181&923806249,831391274
+2328923181&3422796781,102912326
+#2 Demolitionist + Hatchling
+2328923181&3523296417,831391274
+#3 Demolitionist + Adrenaline Junkie
+2328923181&3523296417,11612903
+// Eighty-Six
+#1 Slice + Elemental Honing
+2344383760&923806249,1089671869
+#2 Tireless Blade + Elemental Honing
+2344383760&2590710093,1089671869
+#3 Slice + Redirection
+2344383760&923806249,3201496230
+// Basso Ostinato
+#1 Grave Robber + One-Two Punch
+2353274446&402033656,788178929
+#2 Demolitionist + One-Two Punch
+2353274446&1906147653,788178929
+#3 Proximity Power + One-Two Punch
+2353274446&820036316,788178929
+// Reghusk's Pledge
+#1 Destabilizing Rounds + Repulsor Brace
+2370525224&1926441324,2541826827
+#2 Destabilizing Rounds + Attrition Orbs
+2370525224&1926441324,984655331
+#3 Dynamic Sway Reduction + Target Lock
+2370525224&3060983774,2939589096
+// Blast Furnace
+#1 Kinetic Tremors + Firefly
+2372514508&1549370717,1183436451
+2372514508&3891536761,3824105627
+#2 Kinetic Tremors + Rampage
+2372514508&3891536761,3425386926
+2372514508&1549370717,288411554
+#3 Kinetic Tremors + One for All
+2372514508&3891536761,4049631843
+2372514508&1549370717,859780267
+// Elsie's Rifle
+#1 Zen Moment + Headseeker
+2372514509&1748774930,4045335048
+2372514509&2387244414,460017080
+#2 Repulsor Brace + Destabilizing Rounds
+2372514509&776531651,2048641572
+2372514509&2541826827,1926441324
+#3 Zen Moment + Desperado
+2372514509&2387244414,3047969693
+// Keraunios
+#1 Fourth Time's the Charm + Rolling Storm
+2386208942&848860060,2633604463
+#2 Trickle Charge + Rolling Storm
+2386208942&511499160,2633604463
+#3 Fourth Time's the Charm + Butterfly
+2386208942&848860060,2216535938
+// Uncivil Discourse
+#1 Air Trigger + Precision Instrument
+2462965802&3291427296,332733060
+#2 Air Trigger + Jolting Feedback
+2462965802&3291427296,717070634
+#3 Outlaw + Offhand Strike
+2462965802&1347741687,3050799639
+// The Slammer
+#1 Eager Edge + Cold Steel
+2466028274&2077819806,3650930298
+#2 Eager Edge + Chaos Reshaped
+2466028274&2077819806,3640170453
+#3 Eager Edge + Bait and Switch
+2466028274&2077819806,3078487919
+// Dragoncult Sickle
+#1 Eager Edge + Attrition Orbs
+2525261820&1618208178,984655331
+#2 Slice + Sword Logic
+2525261820&3422796781,639190697
+#3 Slice + Attrition Orbs
+2525261820&3422796781,984655331
+// Tatara Gaze
+#1 Overflow + Mega Kill Clip
+2531614757&2682205016,2260261934
+#2 Rewind Rounds + Triple Tap
+2531614757&1563455254,573122728
+#3 Overflow + Elemental Honing
+2531614757&2682205016,496047945
+// No Reprieve
+#1 Pugilist + Swashbuckler
+2531963421&691659142,4082225868
+#2 Triple Tap + Focused Fury
+2531963421&3400784728,2896038713
+#3 Triple Tap + Surrounded
+2531963421&3400784728,3708227201
+// Basso Ostinato
+#1 Grave Robber + One-Two Punch
+2573900604&1631667848,2679249093
+#2 Envious Assassin + One-Two Punch
+2573900604&968510818,2679249093
+#3 Lead from Gold + Destabilizing Rounds
+2573900604&1556840489,2048641572
+// Out of Bounds
+#1 Dynamic Sway Reduction + Kill Clip
+2579239008&3060983774,2923251173
+#2 Voltshot + Jolting Feedback
+2579239008&1720528630,717070634
+#3 Dynamic Sway Reduction + Golden Tricorn Enhanced
+2579239008&3060983774,4290541820
+// Unending Tempest
+#1 Demolitionist + Headstone
+2579239009&1906147653,1171887445
+#2 Dynamic Sway Reduction + Target Lock
+2579239009&3060983774,2939589096
+#3 Dynamic Sway Reduction + Headstone
+2579239009&3060983774,1171887445
+// The Enigma
+#1 Impulse Amplifier + Unstoppable Force
+2595497736&3878366039,3102670337
+#2 Impulse Amplifier + Frenzy
+2595497736&3878366039,3007133316
+#3 Tilting at Windmills + Unrelenting
+2595497736&3526486541,3108830275
+// Chroma Rush
+#1 Dynamic Sway Reduction + Kinetic Tremors
+2598420927&3060983774,1549370717
+2598420927&1359896290,3891536761
+#2 Subsistence + Kinetic Tremors
+2598420927&4245865861,1549370717
+2598420927&1820235745,3891536761
+#3 Subsistence + Rampage
+2598420927&1820235745,3425386926
+// Empirical Evidence
+#1 Perpetual Motion + Adagio
+2607304614&2014892510,2889515627
+#2 Pulse Monitor + Unrelenting
+2607304614&972757866,3108830275
+#3 Perpetual Motion + Swashbuckler
+2607304614&2014892510,1161469972
+// Prolonged Engagement
+#1 Outlaw + Headstone
+2624561525&1168162263,124408337
+#2 Subsistence + Headstone
+2624561525&1820235745,124408337
+#3 Outlaw + Perfect Float
+2624561525&1168162263,2272927194
+// Nature Reclaimed
+#1 Heal Clip + Incandescent
+2639921391&3017780555,4293542123
+2639921391&4223976499,2675184851
+#2 Shoot to Loot + Explosive Payload
+2639921391&3700496672,3038247973
+2639921391&2840833776,64866129
+#3 Heal Clip + Kill Clip
+2639921391&3017780555,1015611457
+// Astral Horizon
+#1 Pulse Monitor + Snapshot Sights
+2653171213&972757866,957782887
+#2 Slideshot + Snapshot Sights
+2653171213&3161816588,957782887
+#3 Threat Detector + Opening Shot
+2653171213&4071163871,47981717
+// Hullabaloo
+#1 Voltshot + Chain Reaction
+2666273249&2173046394,2396489472
+#2 Voltshot + Rolling Storm
+2666273249&2173046394,3218042543
+#3 Envious Assassin + Chain Reaction
+2666273249&968510818,2396489472
+// Lotus-Eater (Adept)
+#1 Repulsor Brace + Destabilizing Rounds
+2697143634&2541826827,1926441324
+2697143634&776531651,2048641572
+#2 Reconstruction + Destabilizing Rounds
+2697143634&461595545,1926441324
+2697143634&1523832109,2048641572
+#3 Shoot to Loot + Destabilizing Rounds
+2697143634&2840833776,1926441324
+// MIDA Macro-Tool
+#1 Slideshot + Opening Shot
+2699423382&3161816588,47981717
+#2 Threat Detector + Opening Shot
+2699423382&4071163871,47981717
+#3 Threat Detector + Closing Time
+2699423382&4071163871,1194056669
+// Tarnation
+#1 Field Prep + Chain Reaction
+2721157927&2869569095,2396489472
+#2 Clown Cartridge + Chain Reaction
+2721157927&2284787283,2396489472
+#3 Envious Assassin + Bait and Switch
+2721157927&968510818,3078487919
+// Compass Rose
+#1 Grave Robber + Trench Barrel
+2723419129&402033656,2459015849
+#2 Threat Detector + Opening Shot
+2723419129&494941759,1370847713
+#3 Grave Robber + One-Two Punch
+2723419129&402033656,788178929
+// Folded Root
+#1 Cluster Bomb + Destabilizing Rounds
+2725894221&1275731761,2048641572
+#2 Cluster Bomb + Lasting Impression
+2725894221&1275731761,3927722942
+#3 Cluster Bomb + Chain Reaction
+2725894221&1275731761,2396489472
+// Cold Comfort
+#1 Chill Clip + Elemental Honing
+2760833884&344235611,496047945
+#2 Reconstruction + Elemental Honing
+2760833884&461595545,496047945
+#3 Reconstruction + Bait and Switch
+2760833884&461595545,3744057135
+// Midnight Coup
+#1 Explosive Payload + Kinetic Tremors
+2763843898&64866129,1549370717
+2763843898&3038247973,3891536761
+#2 Firefly + Kinetic Tremors
+2763843898&3824105627,3891536761
+2763843898&1183436451,1549370717
+#3 Explosive Payload + Rampage
+2763843898&3038247973,3425386926
+// Inbound Surveillance
+#1 Stopping Power + Explosive Payload
+2776506837&1011551830,64866129
+#2 Shoot to Loot + Explosive Payload
+2776506837&2840833776,64866129
+#3 Stopping Power + Kinetic Tremors
+2776506837&1011551830,1549370717
+// The Domino
+#1 Subsistence + Incandescent
+2800870005&1820235745,4293542123
+#2 Shoot to Loot + Incandescent
+2800870005&3700496672,4293542123
+#3 Overflow + Incandescent
+2800870005&3643424744,4293542123
+// Compact Defender
+#1 Destabilizing Rounds + Repulsor Brace
+2819552809&2048641572,776531651
+#2 Destabilizing Rounds + Desperate Measures
+2819552809&2048641572,2109543898
+#3 Destabilizing Rounds + Frenzy
+2819552809&2048641572,4104185692
+// Song of Ir Yût
+#1 Reconstruction + Target Lock
+2828278545&1523832109,365154968
+#2 Reconstruction + Sword Logic
+2828278545&1523832109,31345821
+#3 Reconstruction + Bait and Switch
+2828278545&1523832109,3078487919
+// Mercury-A
+#1 Attrition Orbs + Kinetic Tremors
+2838279629&243981275,3891536761
+#2 Successful Warm-Up + Kinetic Tremors
+2838279629&2652708987,3891536761
+#3 Rapid Hit + Kinetic Tremors
+2838279629&247725512,3891536761
+// Stormchaser
+#1 Clown Cartridge + Firing Line
+2862666249&3563868667,395388285
+#2 Supercharged Magazine + Gear Shift
+2862666249&65604327,4065965131
+#3 Clown Cartridge + Vorpal Weapon
+2862666249&3563868667,3418165135
+// The Immortal
+#1 Dynamic Sway Reduction + Target Lock
+2872063099&3060983774,2939589096
+#2 Rangefinder + Target Lock
+2872063099&509594246,2939589096
+#3 Slice + Target Lock
+2872063099&3422796781,2939589096
+// High Tyrant
+#1 Destabilizing Rounds + Meganeura
+2873508409&1926441324,4196156997
+#2 Delicate Tuning + Headseeker
+2873508409&1341464476,4045335048
+#3 Destabilizing Rounds + Demoralize
+2873508409&1926441324,2813913866
+// Roar of the Bear
+#1 Tracking Module + Incandescent
+2881109029&406461158,2675184851
+#2 Tracking Module + Cluster Bomb
+2881109029&406461158,2091001077
+#3 Tracking Module + Vorpal Weapon
+2881109029&406461158,3418165135
+// Division
+#1 Eddy Current + Voltshot
+2903168058&684456054,2173046394
+2903168058&2785334058,1720528630
+#2 Pugilist + Voltshot
+2903168058&691659142,2173046394
+#3 Pugilist + Swashbuckler
+2903168058&691659142,4082225868
+// Triple Laureate
+#1 Grave Robber + One-Two Punch
+2908653246&402033656,788178929
+#2 Crystalline Corpsebloom + Pugilist
+2908653246&2078520142,536173722
+#3 Crystalline Corpsebloom + Chaos Reshaped
+2908653246&2078520142,1817983009
+// D.F.A.
+#1 Explosive Payload + Attrition Orbs
+2920548486&3038247973,243981275
+#2 Explosive Payload + Opening Shot
+2920548486&3038247973,47981717
+#3 Explosive Payload + Rampage
+2920548486&3038247973,3425386926
+// Sole Survivor
+#1 Snapshot Sights + Voltshot
+2920648677&4116820839,1720528630
+#2 Snapshot Sights + Frenzy
+2920648677&4116820839,3007133316
+#3 Rapid Hit + Voltshot
+2920648677&2938480696,1720528630
+// Permafrost
+#1 Attrition Orbs + Crystalline Corpsebloom
+2922964484&984655331,2078520142
+#2 Rimestealer + Crystalline Corpsebloom
+2922964484&2617553311,2078520142
+#3 Attrition Orbs + Desperate Measures
+2922964484&984655331,2799030358
+// Greasy Luck
+#1 Heal Clip + Incandescent
+2934305134&3017780555,4293542123
+#2 Reconstruction + Incandescent
+2934305134&1523832109,4293542123
+#3 Reconstruction + Chain Reaction
+2934305134&1523832109,2396489472
+// Yeartide Apex
+#1 Heal Clip + Incandescent
+2965080304&3017780555,4293542123
+#2 Attrition Orbs + Burning Ambition
+2965080304&243981275,2890807135
+#3 Attrition Orbs + Chaos Reshaped
+2965080304&243981275,3640170453
+// Koraxis's Distress
+#1 Envious Assassin + Surrounded
+2972949637&968510818,3708227201
+#2 Reconstruction + Hatchling
+2972949637&1523832109,831391274
+#3 Reconstruction + Surrounded
+2972949637&1523832109,3708227201
+// Romantic Death
+#1 Repulsor Brace + Destabilizing Rounds
+2979965246&776531651,2048641572
+#2 Repulsor Brace + Aggregate Charge
+2979965246&776531651,3764420437
+#3 Reverberation + Destabilizing Rounds
+2979965246&563069569,2048641572
+// Multimach CCX
+#1 Attrition Orbs + Kinetic Tremors
+3026836571&984655331,1549370717
+#2 Moving Target + Target Lock
+3026836571&2717805783,2939589096
+#3 Rangefinder + Target Lock
+3026836571&509594246,2939589096
+// Austringer
+#1 Eye of the Storm + Rangefinder
+3055790362&3719974635,509594246
+#2 Snapshot Sights + Rangefinder
+3055790362&4116820839,509594246
+3055790362&957782887,2846385770
+#3 Eye of the Storm + Zen Moment
+3055790362&3719974635,1748774930
+// Reckless Endangerment
+#1 Perpetual Motion + Swashbuckler
+3085559077&1428297954,4082225868
+#2 Perpetual Motion + Snapshot Sights
+3085559077&1428297954,957782887
+#3 Perpetual Motion + Opening Shot
+3085559077&1428297954,47981717
+// Occluded Finality
+#1 Snapshot Sights + Opening Shot
+3104013318&4116820839,1370847713
+#2 Lone Wolf + Opening Shot
+3104013318&2073244114,1370847713
+#3 Snapshot Sights + Vorpal Weapon
+3104013318&4116820839,3418165135
+// Swordbreaker
+#1 Pugilist + One-Two Punch
+3163900678&691659142,2679249093
+#2 Threat Detector + One-Two Punch
+3163900678&4071163871,2679249093
+#3 Demolitionist + One-Two Punch
+3163900678&3523296417,2679249093
+// Red Herring
+#1 Tracking Module + Lasting Impression
+3175851496&3977735242,3927722942
+#2 Field Prep + Lasting Impression
+3175851496&2869569095,3927722942
+#3 Field Prep + Frenzy
+3175851496&2869569095,4104185692
+// Infinite Paths 8
+#1 Dragonfly + Voltshot
+3176697588&169755979,1720528630
+#2 Moving Target + Swashbuckler
+3176697588&2717805783,1161469972
+#3 Dragonfly + Swashbuckler
+3176697588&169755979,1161469972
+// Gridskipper
+#1 Repulsor Brace + Destabilizing Rounds
+3176697589&2541826827,1926441324
+#2 Killing Wind + Multikill Clip
+3176697589&4207509907,2570477205
+#3 Demoralize + Destabilizing Rounds
+3176697589&2813913866,1926441324
+// The Immortal (Adept)
+#1 Threat Detector + Target Lock
+3193598749&4071163871,365154968
+#2 Rangefinder + Target Lock
+3193598749&2846385770,365154968
+#3 Keep Away + Target Lock
+3193598749&3619207468,365154968
+// Monody-44
+#1 Repulsor Brace + Destabilizing Rounds
+3201200906&776531651,2048641572
+#2 Lone Wolf + Frenzy
+3201200906&2579169598,4104185692
+#3 Lone Wolf + Destabilizing Rounds
+3201200906&2579169598,2048641572
+// Multimach CCX
+#1 Attrition Orbs + Kinetic Tremors
+3211624072&984655331,1549370717
+3211624072&243981275,3891536761
+#2 Dynamic Sway Reduction + Iron Reach
+3211624072&1359896290,591790007
+3211624072&3060983774,3315935575
+#3 Dynamic Sway Reduction + Target Lock
+3211624072&1359896290,365154968
+// Redrix's Estoc
+#1 Offhand Strike + Headseeker
+3218364298&2416023159,460017080
+3218364298&3050799639,4045335048
+#2 Demolitionist + Kill Clip
+3218364298&3523296417,1015611457
+3218364298&1906147653,2923251173
+#3 Zen Moment + Headseeker
+3218364298&1748774930,4045335048
+// Adamantite
+#1 Reciprocity + Circle of Life
+3229982889&692399809,2298656195
+3229982889&4070834277,674546187
+#2 Subsistence + Frenzy
+3229982889&1820235745,4104185692
+#3 Slice + Tear
+3229982889&923806249,960997401
+// Finite Maybe
+#1 Reconstruction + Bait and Switch
+3241217409&1523832109,3078487919
+#2 Reconstruction + Controlled Burst
+3241217409&1523832109,2594592626
+#3 Incandescent + Discord
+3241217409&4293542123,3978468247
+// Half-Truths
+#1 Relentless Strikes + Eager Edge
+3257091166&1749209109,2077819806
+#2 Tireless Blade + Eager Edge
+3257091166&2590710093,2077819806
+#3 Duelist's Trance + Eager Edge
+3257091166&3705817207,2077819806
+// The Recluse
+#1 Repulsor Brace + Destabilizing Rounds
+3257283337&2541826827,1926441324
+#2 Repulsor Brace + Chaos Reshaped
+3257283337&2541826827,1817983009
+#3 Dimensional Shift + Destabilizing Rounds
+3257283337&1767911158,1926441324
+// Yeartide Apex
+#1 Heal Clip + Incandescent
+3293207827&3017780555,4293542123
+#2 Attrition Orbs + Burning Ambition
+3293207827&243981275,2890807135
+#3 Attrition Orbs + Chaos Reshaped
+3293207827&243981275,3640170453
+// The Long Walk
+#1 Overflow + Snapshot Sights
+3326850591&3643424744,957782887
+#2 Clown Cartridge + Firing Line
+3326850591&2284787283,1771339417
+#3 Slideshot + Snapshot Sights
+3326850591&3161816588,957782887
+// Bug-Out Bag
+#1 Repulsor Brace + Destabilizing Rounds
+3327901954&2541826827,1926441324
+#2 Attrition Orbs + Destabilizing Rounds
+3327901954&984655331,1926441324
+#3 Subsistence + Adrenaline Junkie
+3327901954&4245865861,2422968039
+// Arcane Embrace
+#1 Reconstruction + Rolling Storm
+3328019216&461595545,2633604463
+#2 Fourth Time's the Charm + Precision Instrument
+3328019216&848860060,332733060
+#3 Fourth Time's the Charm + Rolling Storm
+3328019216&848860060,2633604463
+// Unvoiced
+#1 Envious Arsenal + Bait and Switch
+3360937899&3987942396,3078487919
+#2 Fourth Time's the Charm + Bait and Switch
+3360937899&1354429876,3078487919
+#3 Destabilizing Rounds + Demoralize
+3360937899&2048641572,1464081238
+// Bequest
+#1 Relentless Strikes + Surrounded
+3366545721&1749209109,3708227201
+#2 Relentless Strikes + Vorpal Weapon
+3366545721&1749209109,1546637391
+#3 Tireless Blade + Surrounded
+3366545721&2590710093,3708227201
+// Liturgy
+#1 Rimestealer + Chill Clip
+3377522331&2617553311,344235611
+#2 Strategist + Chill Clip
+3377522331&3120212825,344235611
+#3 Envious Arsenal + Chill Clip
+3377522331&2817499044,344235611
+// Indebted Kindness
+#1 Beacon Rounds + Voltshot
+3381450498&2859149211,2173046394
+#2 Impulse Amplifier + Voltshot
+3381450498&951095735,2173046394
+#3 Lead from Gold + Voltshot
+3381450498&1556840489,2173046394
+// Something Something
+#1 Triple Tap + Kinetic Tremors
+3421075982&3400784728,3891536761
+#2 Triple Tap + Elemental Honing
+3421075982&3400784728,1089671869
+#3 No Distractions + Elemental Honing
+3421075982&2866798147,1089671869
+// Insidious
+#1 Rapid Hit + Rampage
+3428521585&247725512,3425386926
+#2 Frenzy + Chaos Reshaped
+3428521585&4104185692,3640170453
+#3 Dragonfly + One for All
+3428521585&2848615171,4049631843
+// Gunburn
+#1 Bewildering Burst + Kinetic Tremors
+3431536253&3914874605,1549370717
+#2 Bewildering Burst + Attrition Orbs
+3431536253&3914874605,984655331
+#3 Bewildering Burst + Ancillary Ordinance
+3431536253&3914874605,2138673996
+// Nameless Midnight
+#1 Triple Tap + Kinetic Tremors
+3470514298&3400784728,3891536761
+#2 Shoot to Loot + Kinetic Tremors
+3470514298&3700496672,3891536761
+#3 Zen Moment + Kinetic Tremors
+3470514298&2387244414,3891536761
+// King Orfeo
+#1 Explosive Head + Jolting Feedback
+3481382332&3365897133,3966416502
+3481382332&1551736345,717070634
+#2 Explosive Head + Dragonfly
+3481382332&1551736345,169755979
+#3 Explosive Head + Meganeura
+3481382332&1551736345,4196156997
+// Prosecutor
+#1 Dragonfly + Voltshot
+3483591058&2848615171,2173046394
+3483591058&169755979,1720528630
+#2 Zen Moment + Target Lock
+3483591058&2387244414,365154968
+#3 Keep Away + Target Lock
+3483591058&3619207468,365154968
+// Unwavering Duty
+#1 Incandescent + Burning Ambition
+3489054606&4293542123,2890807135
+#2 Incandescent + Killing Tally
+3489054606&4293542123,557221067
+#3 Rampage + Killing Tally
+3489054606&3425386926,557221067
+// Phoneutria Fera
+#1 Slideshot + One-Two Punch
+3496887154&3161816588,2679249093
+#2 Barrel Constrictor + One-Two Punch
+3496887154&1451849462,2679249093
+#3 Threat Remover + One-Two Punch
+3496887154&1126264488,2679249093
+// Submersion
+#1 Auto-Loading Holster + Chill Clip
+3524386983&3300816228,2978966579
+#2 Impulse Amplifier + Chill Clip
+3524386983&951095735,2978966579
+#3 Auto-Loading Holster + Aggregate Charge
+3524386983&3300816228,3764420437
+// Psi Aeterna IV
+#1 Blast Distributor + Elemental Honing
+3556730800&1017229899,1089671869
+#2 Beacon Rounds + Jolting Feedback
+3556730800&2859149211,3966416502
+#3 Blast Distributor + Collective Pugilism
+3556730800&1017229899,1888882410
+// Ribbontail
+#1 Subsistence + Detonator Beam
+3576134513&1820235745,4198902903
+#2 Envious Arsenal + Detonator Beam
+3576134513&3987942396,4198902903
+#3 Subsistence + Killing Tally
+3576134513&1820235745,557221067
+// Stars in Shadow
+#1 Heal Clip + Burning Ambition
+3602242905&3017780555,2890807135
+#2 Heal Clip + Incandescent
+3602242905&3017780555,4293542123
+#3 Heal Clip + Desperado
+3602242905&3017780555,3047969693
+// Evening SI4
+#1 Heal Clip + Incandescent
+3618823368&3017780555,4293542123
+#2 Heal Clip + Burning Ambition
+3618823368&3017780555,2890807135
+#3 Proximity Power + Collective Pugilism
+3618823368&4190679284,1888882410
+// Peculiar Charm
+#1 Attrition Orbs + Kinetic Tremors
+3620277039&984655331,1549370717
+#2 Rangefinder + Headseeker
+3620277039&509594246,4045335048
+#3 Attrition Orbs + Firefly
+3620277039&984655331,1183436451
+// Positive Outlook
+#1 Repulsor Brace + Destabilizing Rounds
+3625635456&776531651,2048641572
+#2 Zen Moment + Destabilizing Rounds
+3625635456&2387244414,2048641572
+#3 Zen Moment + Mega Kill Clip
+3625635456&2387244414,2305480722
+// Negative Space
+#1 Relentless Strikes + Whirlwind Blade
+3629968765&1749209109,3913600130
+#2 Tireless Blade + Whirlwind Blade
+3629968765&2590710093,3913600130
+#3 Relentless Strikes + Surrounded
+3629968765&1749209109,3708227201
+// Trachinus
+#1 Lead from Gold + Chill Clip
+3635232671&1556840489,2978966579
+#2 Rimestealer + Chill Clip
+3635232671&1955165503,2978966579
+#3 Rimestealer + Headstone
+3635232671&1955165503,124408337
+// Phyllotactic Spiral
+#1 Keep Away + Headseeker
+3635821806&3619207468,460017080
+#2 Keep Away + Voltshot
+3635821806&3619207468,2173046394
+#3 Under-Over + Voltshot
+3635821806&1870851715,2173046394
+// Convened Recurve
+#1 Successful Warm-Up + Destabilizing Rounds
+3667861447&2652708987,2048641572
+#2 Repulsor Brace + Destabilizing Rounds
+3667861447&776531651,2048641572
+#3 Dimensional Shift + Destabilizing Rounds
+3667861447&3182497402,2048641572
+// Relentless
+#1 Firefly + Hatchling
+3681280908&1183436451,102912326
+#2 Tear + Hatchling
+3681280908&3244229373,102912326
+#3 Slice + Hatchling
+3681280908&3422796781,102912326
+// Veiled Threat
+#1 Fragile Focus + Encore
+3685470415&2451262963,1195158366
+#2 Strategist + Headstone
+3685470415&3120212825,1171887445
+3685470415&880644845,124408337
+#3 Attrition Orbs + Headstone
+3685470415&984655331,1171887445
+// Fimbulwinter Stitch
+#1 Rapid Hit + Kill Clip
+3685829362&2938480696,2923251173
+#2 Trickle Charge + Jolting Feedback
+3685829362&511499160,717070634
+#3 Rapid Hit + Jolting Feedback
+3685829362&2938480696,717070634
+// Last Rite
+#1 Reconstruction + Firefly
+3708636616&1523832109,3824105627
+#2 Keep Away + Opening Shot
+3708636616&3619207468,47981717
+#3 Reconstruction + Explosive Payload
+3708636616&1523832109,3038247973
+// Aisha's Embrace
+#1 Keep Away + Precision Instrument
+3709368142&3619207468,555281244
+#2 Rapid Hit + Precision Instrument
+3709368142&247725512,555281244
+#3 Demoralize + Destabilizing Rounds
+3709368142&1464081238,2048641572
+// Ouster Engine
+#1 Auto-Loading Holster + Chaos Reshaped
+3718184802&3300816228,3640170453
+#2 Auto-Loading Holster + Aggregate Charge
+3718184802&3300816228,3764420437
+#3 Air Trigger + Chaos Reshaped
+3718184802&1421772400,3640170453
+// Cartesian Coordinate
+#1 Reconstruction + Controlled Burst
+3719824177&461595545,2037312142
+#2 Lead from Gold + Incandescent
+3719824177&3442762221,2675184851
+#3 Reconstruction + Reservoir Burst
+3719824177&461595545,254337357
+// Relentless
+#1 Firefly + Hatchling
+3733988413&3824105627,831391274
+#2 Tear + Hatchling
+3733988413&960997401,831391274
+#3 Firefly + Desperado
+3733988413&3824105627,3047969693
+// Edge Transit
+#1 Envious Arsenal + Bait and Switch
+3736001863&2817499044,3744057135
+#2 Repulsor Brace + Destabilizing Rounds
+3736001863&2541826827,1926441324
+#3 Auto-Loading Holster + Bait and Switch
+3736001863&3528046508,3744057135
+// Legato-11
+#1 Lone Wolf + Closing Time
+3753063346&2073244114,3955464425
+3753063346&2579169598,1194056669
+#2 Heal Clip + Incandescent
+3753063346&3017780555,4293542123
+#3 Auto-Loading Holster + Vorpal Weapon
+3753063346&3300816228,1546637391
+// Admetus-D
+#1 Repulsor Brace + Withering Gaze
+3776430252&776531651,1134488199
+#2 Repulsor Brace + Demoralize
+3776430252&776531651,1464081238
+#3 Rapid Hit + Demoralize
+3776430252&247725512,1464081238
+// Service Revolver
+#1 Rapid Hit + Mega Kill Clip
+3796682229&247725512,2305480722
+#2 Rangefinder + Mega Kill Clip
+3796682229&2846385770,2305480722
+#3 Rapid Hit + Rampage
+3796682229&247725512,3425386926
+// Cataphract GL3
+#1 Impulse Amplifier + Chain Reaction
+3805679279&3878366039,598607952
+#2 Envious Arsenal + Bait and Switch
+3805679279&2817499044,3744057135
+#3 Impulse Amplifier + Full Court
+3805679279&3878366039,1905598698
+// Vantage Point
+#1 Eddy Current + Jolting Feedback
+3830941962&2785334058,717070634
+3830941962&684456054,3966416502
+#2 Keep Away + Jolting Feedback
+3830941962&3619207468,3966416502
+#3 Keep Away + Desperado
+3830941962&3619207468,3047969693
+// Lotus-Eater
+#1 Repulsor Brace + Destabilizing Rounds
+3922217119&2541826827,1926441324
+3922217119&776531651,2048641572
+#2 Reconstruction + Destabilizing Rounds
+3922217119&461595545,1926441324
+3922217119&1523832109,2048641572
+#3 Reconstruction + Reverberation
+3922217119&1523832109,563069569
+// Boomslang-4fr
+#1 Rapid Hit + Precision Instrument
+3926153598&247725512,555281244
+#2 Envious Arsenal + Precision Instrument
+3926153598&3987942396,555281244
+#3 Rolling Storm + Jolting Feedback
+3926153598&3218042543,3966416502
+// MIDA Mini-Tool
+#1 Heal Clip + Incandescent
+3946054154&3017780555,4293542123
+#2 Attrition Orbs + Incandescent
+3946054154&243981275,4293542123
+#3 Heal Clip + Burning Ambition
+3946054154&3017780555,2890807135
+// The Call
+#1 Lead from Gold + One for All
+3947966653&3442762221,859780267
+#2 Slice + Chaos Reshaped
+3947966653&3422796781,1817983009
+#3 Reconstruction + Chaos Reshaped
+3947966653&461595545,1817983009
+// The Hothead
+#1 Reconstruction + Explosive Light
+3960301269&461595545,2275087323
+#2 Reconstruction + Bipod
+3960301269&461595545,2282937672
+#3 Reconstruction + Aggregate Charge
+3960301269&461595545,3192447905
+// Temptation's Hook
+#1 Tireless Blade + Jolting Feedback
+3977827673&4183521337,717070634
+#2 Relentless Strikes + Jolting Feedback
+3977827673&4085959009,717070634
+#3 Tireless Blade + Chain Reaction
+3977827673&4183521337,598607952
+// All or Nothing
+#1 Firefly + Tear
+3984776322&1183436451,3244229373
+#2 Firefly + Hatchling
+3984776322&1183436451,102912326
+#3 Slice + Tear
+3984776322&3422796781,3244229373
+// Heliocentric QSc
+#1 Heal Clip + Incandescent
+3998080529&3017780555,4293542123
+3998080529&4223976499,2675184851
+#2 Heal Clip + Kill Clip
+3998080529&3017780555,1015611457
+3998080529&4223976499,2923251173
+#3 Demolitionist + Incandescent
+3998080529&3523296417,4293542123
+// Festival Flight
+#1 Slice + Attrition Orbs
+4019651319&923806249,243981275
+#2 Slice + Hatchling
+4019651319&923806249,831391274
+#3 Demolitionist + Attrition Orbs
+4019651319&3523296417,243981275
+// Prophet of Doom
+#1 Feeding Frenzy + One-Two Punch
+4020742303&2779035018,2679249093
+#2 Slideways + Opening Shot
+4020742303&2039302152,47981717
+#3 Full Auto Trigger System + One-Two Punch
+4020742303&2117683199,2679249093
+// Prosecutor (Adept)
+#1 Eddy Current + Voltshot
+4025177550&684456054,2173046394
+4025177550&2785334058,2173046394
+4025177550&2785334058,1720528630
+#2 Dragonfly + Voltshot
+4025177550&2848615171,2173046394
+#3 Dragonfly + Rolling Storm
+4025177550&2848615171,3218042543
+// Psychopomp
+#1 Ambitious Assassin + Rolling Storm
+4028298892&3797647183,2633604463
+4028298892&2010801679,3218042543
+#2 Eddy Current + Rolling Storm
+4028298892&684456054,3218042543
+4028298892&2785334058,2633604463
+#3 Envious Arsenal + Rolling Storm
+4028298892&3987942396,3218042543
+// Main Ingredient
+#1 Under Pressure + Tap the Trigger
+4046741099&1645158859,1890422124
+#2 Under Pressure + High-Impact Reserves
+4046741099&1645158859,2213355989
+#3 Firmly Planted + Tap the Trigger
+4046741099&280464955,1890422124
+// Returned Memory
+#1 Heal Clip + Incandescent
+4049127142&3017780555,4293542123
+#2 Heal Clip + Burning Ambition
+4049127142&3017780555,2890807135
+#3 Lead from Gold + Incandescent
+4049127142&1556840489,4293542123
+// Survivor's Epitaph
+#1 Rapid Hit + Kill Clip
+4059111040&2938480696,2923251173
+#2 Rapid Hit + Multikill Clip
+4059111040&2938480696,2570477205
+#3 Feeding Frenzy + Kill Clip
+4059111040&1171147302,2923251173
+// Better Devils
+#1 Reconstruction + Opening Shot
+4059111041&461595545,1370847713
+#2 Reconstruction + Kill Clip
+4059111041&461595545,2923251173
+#3 Rapid Hit + Opening Shot
+4059111041&2938480696,1370847713
+// Conspiracy Honed
+#1 Vorpal Weapon + Bait and Switch
+4062069077&3418165135,3744057135
+#2 Vorpal Weapon + Firing Line
+4062069077&3418165135,395388285
+#3 Headstone + Firefly
+4062069077&1171887445,1183436451
+// Gizmo Weft
+#1 Air Trigger + Bipod
+4069880346&1421772400,1439600632
+4069880346&3291427296,2282937672
+#2 Envious Arsenal + Bait and Switch
+4069880346&2817499044,3744057135
+#3 Slideshot + Bipod
+4069880346&191144788,2282937672
+// The Palindrome (Adept)
+#1 Explosive Payload + Rolling Storm
+4077588826&64866129,2633604463
+4077588826&3038247973,3218042543
+#2 Elemental Capacitor + Opening Shot
+4077588826&3511092054,47981717
+4077588826&711234314,1370847713
+#3 Recycled Energy + Opening Shot
+4077588826&3713215006,47981717
+// Jurisprudent
+#1 Rimestealer + Headstone
+4090134063&1955165503,124408337
+#2 Rapid Hit + Headstone
+4090134063&247725512,124408337
+#3 Rapid Hit + Explosive Payload
+4090134063&247725512,3038247973
+// Oxygen SR3
+#1 Heal Clip + Meganeura
+4104613038&3017780555,657025441
+#2 Heal Clip + Burning Ambition
+4104613038&3017780555,2890807135
+#3 Stats for All + Meganeura
+4104613038&1583705720,657025441
+// Perfect Paradox
+#1 Pugilist + One-Two Punch
+4108648762&536173722,788178929
+#2 Threat Detector + One-Two Punch
+4108648762&494941759,788178929
+#3 Threat Detector + Trench Barrel
+4108648762&494941759,2459015849
+// Mos Athanor IV
+#1 Slideways + Adagio
+4118334987&2396422520,2889515627
+#2 Destabilizing Rounds + Demoralize
+4118334987&1926441324,2813913866
+#3 Slideways + Precision Instrument
+4118334987&2396422520,332733060
+// Locus Locutus
+#1 Overflow + Under-Over
+4132072834&3643424744,1870851715
+#2 Surplus + Firing Line
+4132072834&3436462433,1771339417
+#3 Keep Away + Opening Shot
+4132072834&3619207468,47981717
+// Outrageous Fortune
+#1 Envious Arsenal + Bait and Switch
+4146673634&3987942396,3078487919
+#2 Incandescent + Burning Ambition
+4146673634&4293542123,2890807135
+#3 Incandescent + Chain Reaction
+4146673634&4293542123,2396489472
+// Theodolite
+#1 Reconstruction + Voltshot
+4146673635&1523832109,2173046394
+#2 Eddy Current + Voltshot
+4146673635&684456054,2173046394
+#3 Reconstruction + Elemental Honing
+4146673635&1523832109,1089671869
+// Eyes Unveiled
+#1 Fourth Time's the Charm + Precision Instrument
+4147428506&848860060,332733060
+#2 Fourth Time's the Charm + Elemental Honing
+4147428506&848860060,496047945
+#3 Overflow + Precision Instrument
+4147428506&2682205016,332733060
+// Romantic Death
+#1 Repulsor Brace + Destabilizing Rounds
+4169082039&776531651,2048641572
+#2 Repulsor Brace + Aggregate Charge
+4169082039&776531651,3764420437
+#3 Reverberation + Destabilizing Rounds
+4169082039&563069569,2048641572
+// Compass Rose
+#1 Threat Detector + Opening Shot
+4169225313&494941759,1370847713
+4169225313&4071163871,47981717
+#2 Slideshot + Opening Shot
+4169225313&3161816588,47981717
+4169225313&191144788,1370847713
+#3 Slickdraw + Opening Shot
+4169225313&1942880504,1370847713
+// Qua Vinctus IV
+#1 Built to Blast + Killing Tally
+4176551594&3422375969,2896748467
+#2 Slice + Killing Tally
+4176551594&3422796781,2896748467
+#3 Hatchling + Killing Tally
+4176551594&102912326,2896748467
+// Randy's Throwing Knife
+#1 Rapid Hit + Kill Clip
+4176824345&2938480696,2923251173
+#2 Zen Moment + Kill Clip
+4176824345&1748774930,2923251173
+#3 Rapid Hit + Rampage
+4176824345&2938480696,288411554
+// Fatebringer
+#1 Explosive Payload + Firefly
+4184168210&3038247973,3824105627
+#2 Kinetic Tremors + Firefly
+4184168210&3891536761,3824105627
+#3 Explosive Payload + Frenzy
+4184168210&3038247973,4104185692
+// Faith-Keeper
+#1 Auto-Loading Holster + Explosive Light
+4195186942&3528046508,2275087323
+4195186942&3300816228,3194351027
+#2 Auto-Loading Holster + Bipod
+4195186942&3528046508,2282937672
+4195186942&3300816228,1439600632
+#3 Clown Cartridge + Explosive Light
+4195186942&2284787283,3194351027
+// The Ringing Nail
+#1 Dragonfly + Rampage
+4206550094&2848615171,3425386926
+#2 Zen Moment + Kill Clip
+4206550094&2387244414,1015611457
+#3 Dragonfly + Kill Clip
+4206550094&2848615171,1015611457
+// Fatebringer (Timelost)
+#1 Explosive Payload + Firefly
+4219826183&64866129,1183436451
+4219826183&3038247973,3824105627
+#2 Kinetic Tremors + Firefly
+4219826183&1549370717,1183436451
+4219826183&3891536761,3824105627
+#3 Keep Away + Precision Instrument
+4219826183&3198323828,332733060
+// Abyssal Edge
+#1 Flash Counter + Redirection
+4221591387&2244851822,3201496230
+4221591387&2860991074,1545231802
+#2 Slice + Hatchling
+4221591387&923806249,831391274
+#3 Relentless Strikes + Sword Logic
+4221591387&1749209109,31345821
+// No Survivors
+#1 Heal Clip + Incandescent
+4228149269&3017780555,4293542123
+4228149269&4223976499,2675184851
+#2 Rewind Rounds + Incandescent
+4228149269&3418782618,4293542123
+#3 Demolitionist + Incandescent
+4228149269&3523296417,4293542123
+// Marcato-45
+#1 Demolitionist + Hatchling
+4233375372&3523296417,831391274
+#2 Slice + Hatchling
+4233375372&923806249,831391274
+#3 Triple Tap + Onslaught
+4233375372&3400784728,95528736
+// Long Arm
+#1 Rapid Hit + Explosive Payload
+4249949938&247725512,3038247973
+#2 Rapid Hit + Rolling Storm
+4249949938&247725512,3218042543
+#3 Rapid Hit + Dragonfly
+4249949938&247725512,2848615171
+// Last Man Standing
+#1 Opening Shot + One-Two Punch
+4276696963&1370847713,788178929
+#2 Subsistence + One-Two Punch
+4276696963&4245865861,788178929
+#3 Opening Shot + Discord
+4276696963&1370847713,906981559

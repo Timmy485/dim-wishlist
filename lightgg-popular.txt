@@ -1,0 +1,2469 @@
+title:Timmy light.gg popular combos
+description:light.gg's top 3 community trait combos for weapons Timmy owns. Popularity, not theorycraft.
+
+// The Martlet
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=877384&perks=2541826827,1926441324
+//notes:light.gg #2 popular combo: Headseeker + Zen Moment
+dimwishlist:item=877384&perks=4045335048,1748774930
+//notes:light.gg #3 popular combo: Headseeker + Kill Clip
+dimwishlist:item=877384&perks=4045335048,2923251173
+
+// Nightshade
+//notes:light.gg #1 popular combo: Outlaw + Headseeker
+dimwishlist:item=34731066&perks=1168162263,460017080
+//notes:light.gg #2 popular combo: Slice + Hatchling
+dimwishlist:item=34731066&perks=923806249,831391274
+//notes:light.gg #3 popular combo: Outlaw + Kill Clip
+dimwishlist:item=34731066&perks=1168162263,1015611457
+
+// Mint Retrograde
+//notes:light.gg #1 popular combo: Rewind Rounds + Bait and Switch
+dimwishlist:item=42435996&perks=3418782618,3078487919
+//notes:light.gg #2 popular combo: Rewind Rounds + Elemental Honing
+dimwishlist:item=42435996&perks=3418782618,1089671869
+//notes:light.gg #3 popular combo: Envious Arsenal + Bait and Switch
+dimwishlist:item=42435996&perks=3987942396,3078487919
+
+// Raconteur
+//notes:light.gg #1 popular combo: Archer's Tempo + Explosive Head
+dimwishlist:item=45643573&perks=201365942,3365897133
+//notes:light.gg #2 popular combo: Archer's Tempo + Headstone
+dimwishlist:item=45643573&perks=201365942,124408337
+//notes:light.gg #3 popular combo: Archer's Tempo + Successful Warm-Up
+dimwishlist:item=45643573&perks=201365942,2652708987
+
+// Ancient Gospel
+//notes:light.gg #1 popular combo: Rapid Hit + Kill Clip
+dimwishlist:item=48643186&perks=247725512,1015611457
+//notes:light.gg #2 popular combo: Rapid Hit + Dragonfly
+dimwishlist:item=48643186&perks=247725512,2848615171
+//notes:light.gg #3 popular combo: Outlaw + Dragonfly
+dimwishlist:item=48643186&perks=1168162263,2848615171
+
+// The Title
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=55393445&perks=776531651,2048641572
+dimwishlist:item=55393445&perks=2541826827,1926441324
+//notes:light.gg #2 popular combo: Repulsor Brace + Demoralize
+dimwishlist:item=55393445&perks=776531651,1464081238
+//notes:light.gg #3 popular combo: Threat Detector + Destabilizing Rounds
+dimwishlist:item=55393445&perks=4071163871,2048641572
+
+// Voltaic Shade
+//notes:light.gg #1 popular combo: Jolting Feedback + Rolling Storm
+dimwishlist:item=71057630&perks=717070634,2633604463
+//notes:light.gg #2 popular combo: Jolting Feedback + Voltshot
+dimwishlist:item=71057630&perks=717070634,1720528630
+//notes:light.gg #3 popular combo: Jolting Feedback + Meganeura
+dimwishlist:item=71057630&perks=717070634,4196156997
+
+// The Beacon
+//notes:light.gg #1 popular combo: Rewind Rounds + Controlled Burst
+dimwishlist:item=76739872&perks=1563455254,2037312142
+//notes:light.gg #2 popular combo: Lone Wolf + Bait and Switch
+dimwishlist:item=76739872&perks=2073244114,3744057135
+//notes:light.gg #3 popular combo: Lone Wolf + Closing Time
+dimwishlist:item=76739872&perks=2073244114,3955464425
+
+// Nessa's Oblation
+//notes:light.gg #1 popular combo: Reconstruction + Vorpal Weapon
+dimwishlist:item=135029084&perks=1523832109,1546637391
+//notes:light.gg #2 popular combo: Reconstruction + Destabilizing Rounds
+dimwishlist:item=135029084&perks=1523832109,2048641572
+//notes:light.gg #3 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=135029084&perks=776531651,2048641572
+
+// The Slammer
+//notes:light.gg #1 popular combo: Eager Edge + Cold Steel
+dimwishlist:item=189854537&perks=1618208178,405677814
+//notes:light.gg #2 popular combo: Eager Edge + Whirlwind Blade
+dimwishlist:item=189854537&perks=2077819806,3913600130
+dimwishlist:item=189854537&perks=1618208178,147913470
+//notes:light.gg #3 popular combo: Eager Edge + Chaos Reshaped
+dimwishlist:item=189854537&perks=1618208178,1817983009
+
+// Qua Nilus II
+//notes:light.gg #1 popular combo: Slice + Hatchling
+dimwishlist:item=190747610&perks=923806249,831391274
+//notes:light.gg #2 popular combo: Slice + Dragonfly
+dimwishlist:item=190747610&perks=923806249,2848615171
+//notes:light.gg #3 popular combo: Slice + Surrounded
+dimwishlist:item=190747610&perks=923806249,3708227201
+
+// Gnawing Hunger
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=214545213&perks=2541826827,1926441324
+//notes:light.gg #2 popular combo: Subsistence + Rampage
+dimwishlist:item=214545213&perks=4245865861,288411554
+//notes:light.gg #3 popular combo: Demolitionist + Destabilizing Rounds
+dimwishlist:item=214545213&perks=1906147653,1926441324
+
+// Felwinter's Lie
+//notes:light.gg #1 popular combo: Slideshot + Opening Shot
+dimwishlist:item=218787950&perks=191144788,1370847713
+//notes:light.gg #2 popular combo: Slideshot + Iron Reach
+dimwishlist:item=218787950&perks=191144788,3315935575
+//notes:light.gg #3 popular combo: Slickdraw + Opening Shot
+dimwishlist:item=218787950&perks=1942880504,1370847713
+
+// Gunnora's Axe
+//notes:light.gg #1 popular combo: Moving Target + Opening Shot
+dimwishlist:item=218787951&perks=2717805783,1370847713
+//notes:light.gg #2 popular combo: Threat Detector + Opening Shot
+dimwishlist:item=218787951&perks=494941759,1370847713
+//notes:light.gg #3 popular combo: Moving Target + Iron Reach
+dimwishlist:item=218787951&perks=2717805783,3315935575
+
+// Mykel's Reverence
+//notes:light.gg #1 popular combo: Rewind Rounds + Hatchling
+dimwishlist:item=231031173&perks=3418782618,831391274
+//notes:light.gg #2 popular combo: Rewind Rounds + Frenzy
+dimwishlist:item=231031173&perks=3418782618,4104185692
+//notes:light.gg #3 popular combo: Pugilist + Hatchling
+dimwishlist:item=231031173&perks=691659142,831391274
+
+// Under Your Skin
+//notes:light.gg #1 popular combo: Archer's Tempo + Explosive Head
+dimwishlist:item=232928045&perks=201365942,3365897133
+//notes:light.gg #2 popular combo: Archer's Tempo + Successful Warm-Up
+dimwishlist:item=232928045&perks=201365942,2652708987
+//notes:light.gg #3 popular combo: Unrelenting + Explosive Head
+dimwishlist:item=232928045&perks=3108830275,3365897133
+
+// Nezarec's Whisper
+//notes:light.gg #1 popular combo: Impulse Amplifier + Frenzy
+dimwishlist:item=254636484&perks=951095735,4104185692
+dimwishlist:item=254636484&perks=3878366039,3007133316
+dimwishlist:item=254636484&perks=3878366039,4104185692
+dimwishlist:item=254636484&perks=951095735,3007133316
+//notes:light.gg #2 popular combo: Impulse Amplifier + Vorpal Weapon
+dimwishlist:item=254636484&perks=951095735,1546637391
+//notes:light.gg #3 popular combo: Lead from Gold + Adrenaline Junkie
+dimwishlist:item=254636484&perks=1556840489,11612903
+
+// Duty Bound
+//notes:light.gg #1 popular combo: Fourth Time's the Charm + Triple Tap
+dimwishlist:item=260532765&perks=1354429876,3400784728
+//notes:light.gg #2 popular combo: Enlightened Action + All-Star
+dimwishlist:item=260532765&perks=3828510309,1226351311
+//notes:light.gg #3 popular combo: Zen Moment + All-Star
+dimwishlist:item=260532765&perks=2387244414,1226351311
+
+// Pressurized Precision
+//notes:light.gg #1 popular combo: Firmly Planted + High-Impact Reserves
+dimwishlist:item=293709640&perks=3920370755,2002547233
+//notes:light.gg #2 popular combo: Auto-Loading Holster + High-Impact Reserves
+dimwishlist:item=293709640&perks=3528046508,2002547233
+//notes:light.gg #3 popular combo: Firmly Planted + Rangefinder
+dimwishlist:item=293709640&perks=3920370755,509594246
+
+// The Wizened Rebuke
+//notes:light.gg #1 popular combo: Iron Grip + Backup Plan
+dimwishlist:item=293709641&perks=3097973565,828056542
+//notes:light.gg #2 popular combo: Under Pressure + Backup Plan
+dimwishlist:item=293709641&perks=3755250867,828056542
+//notes:light.gg #3 popular combo: Iron Grip + Successful Warm-Up
+dimwishlist:item=293709641&perks=3097973565,617966211
+
+// Outlast
+//notes:light.gg #1 popular combo: Feeding Frenzy + Kill Clip
+dimwishlist:item=299665907&perks=2779035018,1015611457
+//notes:light.gg #2 popular combo: Feeding Frenzy + Rampage
+dimwishlist:item=299665907&perks=2779035018,3425386926
+//notes:light.gg #3 popular combo: Rangefinder + Kill Clip
+dimwishlist:item=299665907&perks=2846385770,1015611457
+
+// Waking Vigil
+//notes:light.gg #1 popular combo: Rapid Hit + Kill Clip
+dimwishlist:item=334171687&perks=247725512,1015611457
+//notes:light.gg #2 popular combo: Rangefinder + Kill Clip
+dimwishlist:item=334171687&perks=2846385770,1015611457
+//notes:light.gg #3 popular combo: Rangefinder + Opening Shot
+dimwishlist:item=334171687&perks=2846385770,47981717
+
+// Qua Vinctus IV
+//notes:light.gg #1 popular combo: Built to Blast + Killing Tally
+dimwishlist:item=337893613&perks=1918398421,557221067
+//notes:light.gg #2 popular combo: Slice + Killing Tally
+dimwishlist:item=337893613&perks=923806249,557221067
+//notes:light.gg #3 popular combo: Hatchling + Killing Tally
+dimwishlist:item=337893613&perks=831391274,557221067
+
+// Whatchamacallit
+//notes:light.gg #1 popular combo: Enlightened Action + Gear Shift
+dimwishlist:item=357669417&perks=3828510309,654512643
+//notes:light.gg #2 popular combo: Headseeker + Gear Shift
+dimwishlist:item=357669417&perks=460017080,654512643
+//notes:light.gg #3 popular combo: Light Touch + Gear Shift
+dimwishlist:item=357669417&perks=2458610193,654512643
+
+// Drang
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=358190158&perks=3017780555,4293542123
+//notes:light.gg #2 popular combo: Heal Clip + Master of Arms
+dimwishlist:item=358190158&perks=3017780555,3081867624
+//notes:light.gg #3 popular combo: Heal Clip + Burning Ambition
+dimwishlist:item=358190158&perks=3017780555,2890807135
+
+// Precipial
+//notes:light.gg #1 popular combo: Threat Detector + Opening Shot
+dimwishlist:item=367772693&perks=4071163871,47981717
+//notes:light.gg #2 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=367772693&perks=776531651,2048641572
+//notes:light.gg #3 popular combo: Lone Wolf + Opening Shot
+dimwishlist:item=367772693&perks=2579169598,47981717
+
+// Eyasluna
+//notes:light.gg #1 popular combo: Firefly + Headstone
+dimwishlist:item=386864872&perks=1183436451,1171887445
+//notes:light.gg #2 popular combo: Slideshot + Precision Instrument
+dimwishlist:item=386864872&perks=191144788,332733060
+//notes:light.gg #3 popular combo: Elemental Capacitor + Headstone
+dimwishlist:item=386864872&perks=711234314,1171887445
+
+// Perpetualis
+//notes:light.gg #1 popular combo: Envious Assassin + Hatchling
+dimwishlist:item=392008588&perks=968510818,831391274
+//notes:light.gg #2 popular combo: Zen Moment + Hatchling
+dimwishlist:item=392008588&perks=2387244414,831391274
+//notes:light.gg #3 popular combo: Zen Moment + Target Lock
+dimwishlist:item=392008588&perks=2387244414,365154968
+
+// Ribbontail
+//notes:light.gg #1 popular combo: Subsistence + Detonator Beam
+dimwishlist:item=407150808&perks=1820235745,4198902903
+//notes:light.gg #2 popular combo: Envious Arsenal + Detonator Beam
+dimwishlist:item=407150808&perks=3987942396,4198902903
+//notes:light.gg #3 popular combo: Subsistence + Killing Tally
+dimwishlist:item=407150808&perks=1820235745,557221067
+
+// Speleologist
+//notes:light.gg #1 popular combo: Envious Assassin + Incandescent
+dimwishlist:item=412251536&perks=424370782,2675184851
+dimwishlist:item=412251536&perks=968510818,4293542123
+//notes:light.gg #2 popular combo: Heal Clip + Incandescent
+dimwishlist:item=412251536&perks=4223976499,2675184851
+dimwishlist:item=412251536&perks=3017780555,4293542123
+//notes:light.gg #3 popular combo: Envious Assassin + Target Lock
+dimwishlist:item=412251536&perks=424370782,2939589096
+
+// Oxygen SR3
+//notes:light.gg #1 popular combo: Heal Clip + Meganeura
+dimwishlist:item=444627789&perks=4223976499,4196156997
+//notes:light.gg #2 popular combo: Heal Clip + Burning Ambition
+dimwishlist:item=444627789&perks=4223976499,3581929919
+//notes:light.gg #3 popular combo: Rapid Hit + Meganeura
+dimwishlist:item=444627789&perks=2938480696,4196156997
+
+// Critical Anomaly
+//notes:light.gg #1 popular combo: Chill Clip + Chaos Reshaped
+dimwishlist:item=445197843&perks=2978966579,3640170453
+//notes:light.gg #2 popular combo: Chill Clip + Explosive Payload
+dimwishlist:item=445197843&perks=2978966579,3038247973
+//notes:light.gg #3 popular combo: Opening Shot + Snapshot Sights
+dimwishlist:item=445197843&perks=47981717,957782887
+
+// Seventh Seraph SI-2
+//notes:light.gg #1 popular combo: Destabilizing Rounds + Repulsor Brace
+dimwishlist:item=453798564&perks=1926441324,2541826827
+//notes:light.gg #2 popular combo: Destabilizing Rounds + Meganeura
+dimwishlist:item=453798564&perks=1926441324,4196156997
+//notes:light.gg #3 popular combo: Demolitionist + Meganeura
+dimwishlist:item=453798564&perks=1906147653,4196156997
+
+// Micromort
+//notes:light.gg #1 popular combo: Reconstruction + Bait and Switch
+dimwishlist:item=474671201&perks=461595545,3744057135
+//notes:light.gg #2 popular combo: Reconstruction + Voltshot
+dimwishlist:item=474671201&perks=461595545,1720528630
+//notes:light.gg #3 popular combo: Envious Arsenal + Bait and Switch
+dimwishlist:item=474671201&perks=2817499044,3744057135
+
+// Tinasha's Mastery
+//notes:light.gg #1 popular combo: Air Trigger + Chill Clip
+dimwishlist:item=480368036&perks=3291427296,344235611
+dimwishlist:item=480368036&perks=1421772400,2978966579
+//notes:light.gg #2 popular combo: Loose Change + Chill Clip
+dimwishlist:item=480368036&perks=561986700,344235611
+//notes:light.gg #3 popular combo: Impulse Amplifier + Chill Clip
+dimwishlist:item=480368036&perks=3878366039,344235611
+
+// Abyssal Edge
+//notes:light.gg #1 popular combo: Flash Counter + Redirection
+dimwishlist:item=547165496&perks=2860991074,1545231802
+dimwishlist:item=547165496&perks=2244851822,3201496230
+//notes:light.gg #2 popular combo: Slice + Hatchling
+dimwishlist:item=547165496&perks=923806249,831391274
+//notes:light.gg #3 popular combo: Relentless Strikes + Redirection
+dimwishlist:item=547165496&perks=1749209109,3201496230
+
+// Eyes Unveiled
+//notes:light.gg #1 popular combo: Overflow + Withering Gaze
+dimwishlist:item=615373993&perks=3643424744,1134488199
+dimwishlist:item=615373993&perks=2682205016,1134488199
+dimwishlist:item=615373993&perks=2682205016,2904194311
+//notes:light.gg #2 popular combo: Overflow + Reservoir Burst
+dimwishlist:item=615373993&perks=3643424744,1427256713
+//notes:light.gg #3 popular combo: Ambitious Assassin + Reservoir Burst
+dimwishlist:item=615373993&perks=2010801679,1427256713
+
+// Adamantite
+//notes:light.gg #1 popular combo: Reciprocity + Circle of Life
+dimwishlist:item=621450049&perks=4070834277,674546187
+//notes:light.gg #2 popular combo: Demolitionist + Circle of Life
+dimwishlist:item=621450049&perks=1906147653,674546187
+//notes:light.gg #3 popular combo: Physic + Circle of Life
+dimwishlist:item=621450049&perks=4063561849,674546187
+
+// A Good Shout
+//notes:light.gg #1 popular combo: Envious Arsenal + High Ground
+dimwishlist:item=649691506&perks=2817499044,2140591236
+//notes:light.gg #2 popular combo: Withering Gaze + Box Breathing
+dimwishlist:item=649691506&perks=2904194311,23371658
+//notes:light.gg #3 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=649691506&perks=2541826827,1926441324
+
+// The Supremacy
+//notes:light.gg #1 popular combo: Snapshot Sights + Kill Clip
+dimwishlist:item=686951703&perks=957782887,1015611457
+//notes:light.gg #2 popular combo: Snapshot Sights + Triple Tap
+dimwishlist:item=686951703&perks=957782887,3400784728
+//notes:light.gg #3 popular combo: Snapshot Sights + Rampage
+dimwishlist:item=686951703&perks=957782887,3425386926
+
+// Cynosure
+//notes:light.gg #1 popular combo: Reconstruction + Explosive Light
+dimwishlist:item=694275488&perks=1523832109,3194351027
+//notes:light.gg #2 popular combo: Envious Arsenal + Elemental Honing
+dimwishlist:item=694275488&perks=3987942396,1089671869
+//notes:light.gg #3 popular combo: Reconstruction + Bipod
+dimwishlist:item=694275488&perks=1523832109,1439600632
+
+// Red Tape
+//notes:light.gg #1 popular combo: Rimestealer + Headstone
+dimwishlist:item=736362511&perks=2617553311,1171887445
+//notes:light.gg #2 popular combo: Closing Time + Headstone
+dimwishlist:item=736362511&perks=3955464425,1171887445
+//notes:light.gg #3 popular combo: Rimestealer + High-Impact Reserves
+dimwishlist:item=736362511&perks=2617553311,2002547233
+
+// Unfall
+//notes:light.gg #1 popular combo: Lead from Gold + Jolting Feedback
+dimwishlist:item=738446555&perks=1556840489,3966416502
+//notes:light.gg #2 popular combo: Reverberation + Jolting Feedback
+dimwishlist:item=738446555&perks=563069569,3966416502
+//notes:light.gg #3 popular combo: Reverberation + Rolling Storm
+dimwishlist:item=738446555&perks=563069569,3218042543
+
+// D.F.A.
+//notes:light.gg #1 popular combo: Explosive Payload + Attrition Orbs
+dimwishlist:item=739029153&perks=3038247973,243981275
+//notes:light.gg #2 popular combo: Explosive Payload + Opening Shot
+dimwishlist:item=739029153&perks=3038247973,47981717
+//notes:light.gg #3 popular combo: Explosive Payload + Rampage
+dimwishlist:item=739029153&perks=3038247973,3425386926
+
+// Mistral Lift
+//notes:light.gg #1 popular combo: Envious Arsenal + Bait and Switch
+dimwishlist:item=766122634&perks=2817499044,3744057135
+//notes:light.gg #2 popular combo: Reconstruction + Bait and Switch
+dimwishlist:item=766122634&perks=461595545,3744057135
+//notes:light.gg #3 popular combo: Built to Blast + Butterfly
+dimwishlist:item=766122634&perks=3422375969,2216535938
+
+// Watchful Eye
+//notes:light.gg #1 popular combo: Overflow + Jolting Feedback
+dimwishlist:item=768610585&perks=2682205016,717070634
+dimwishlist:item=768610585&perks=3643424744,3966416502
+//notes:light.gg #2 popular combo: Overflow + Rolling Storm
+dimwishlist:item=768610585&perks=3643424744,3218042543
+dimwishlist:item=768610585&perks=2682205016,2633604463
+//notes:light.gg #3 popular combo: Overflow + Killing Tally
+dimwishlist:item=768610585&perks=3643424744,557221067
+
+// Deliverance
+//notes:light.gg #1 popular combo: Demolitionist + Chill Clip
+dimwishlist:item=768621510&perks=3523296417,2978966579
+//notes:light.gg #2 popular combo: Cornered + Chill Clip
+dimwishlist:item=768621510&perks=1799762209,2978966579
+//notes:light.gg #3 popular combo: Crystalline Corpsebloom + Chill Clip
+dimwishlist:item=768621510&perks=2922950962,2978966579
+
+// Steelfeather Repeater
+//notes:light.gg #1 popular combo: Grave Robber + Surrounded
+dimwishlist:item=771811870&perks=402033656,781192741
+//notes:light.gg #2 popular combo: Bewildering Burst + Ancillary Ordinance
+dimwishlist:item=771811870&perks=3914874605,2138673996
+//notes:light.gg #3 popular combo: Subsistence + Surrounded
+dimwishlist:item=771811870&perks=4245865861,781192741
+
+// Chroma Rush
+//notes:light.gg #1 popular combo: Subsistence + Kinetic Tremors
+dimwishlist:item=771811871&perks=4245865861,1549370717
+//notes:light.gg #2 popular combo: Stopping Power + Kinetic Tremors
+dimwishlist:item=771811871&perks=1011551830,1549370717
+//notes:light.gg #3 popular combo: Subsistence + Rampage
+dimwishlist:item=771811871&perks=4245865861,288411554
+
+// Sorrow's Verse
+//notes:light.gg #1 popular combo: Tap the Trigger + Rampage
+dimwishlist:item=775830132&perks=1523649716,288411554
+//notes:light.gg #2 popular combo: Zen Moment + Rampage
+dimwishlist:item=775830132&perks=1748774930,288411554
+//notes:light.gg #3 popular combo: Tap the Trigger + Multikill Clip
+dimwishlist:item=775830132&perks=1523649716,2570477205
+
+// Synchronic Roulette
+//notes:light.gg #1 popular combo: Keep Away + Hatchling
+dimwishlist:item=811403305&perks=3619207468,831391274
+//notes:light.gg #2 popular combo: Under Pressure + Hatchling
+dimwishlist:item=811403305&perks=1645158859,831391274
+//notes:light.gg #3 popular combo: Envious Assassin + Hatchling
+dimwishlist:item=811403305&perks=968510818,831391274
+
+// Noxious Vetiver
+//notes:light.gg #1 popular combo: Attrition Orbs + Jolting Feedback
+dimwishlist:item=825495813&perks=243981275,3966416502
+dimwishlist:item=825495813&perks=984655331,717070634
+dimwishlist:item=825495813&perks=984655331,3966416502
+//notes:light.gg #2 popular combo: Loose Change + Jolting Feedback
+dimwishlist:item=825495813&perks=1119449540,3966416502
+dimwishlist:item=825495813&perks=561986700,717070634
+//notes:light.gg #3 popular combo: Pugilist + Jolting Feedback
+dimwishlist:item=825495813&perks=691659142,3966416502
+
+// Horror's Least
+//notes:light.gg #1 popular combo: Zen Moment + Kill Clip
+dimwishlist:item=827835657&perks=2387244414,1015611457
+//notes:light.gg #2 popular combo: Supercharged Magazine + Jolting Feedback
+dimwishlist:item=827835657&perks=1511100135,3966416502
+//notes:light.gg #3 popular combo: Trickle Charge + Jolting Feedback
+dimwishlist:item=827835657&perks=1115162408,3966416502
+
+// Chattering Bone
+//notes:light.gg #1 popular combo: Kill Clip + Headseeker
+dimwishlist:item=830651379&perks=2923251173,4045335048
+//notes:light.gg #2 popular combo: Kill Clip + Kinetic Tremors
+dimwishlist:item=830651379&perks=2923251173,1549370717
+//notes:light.gg #3 popular combo: Attrition Orbs + Kinetic Tremors
+dimwishlist:item=830651379&perks=984655331,1549370717
+
+// Lotus-Eater
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=837298567&perks=2541826827,1926441324
+//notes:light.gg #2 popular combo: Reconstruction + Destabilizing Rounds
+dimwishlist:item=837298567&perks=461595545,1926441324
+//notes:light.gg #3 popular combo: Air Trigger + Destabilizing Rounds
+dimwishlist:item=837298567&perks=3291427296,1926441324
+
+// Prosecutor
+//notes:light.gg #1 popular combo: Dragonfly + Voltshot
+dimwishlist:item=880829467&perks=2848615171,2173046394
+dimwishlist:item=880829467&perks=169755979,1720528630
+//notes:light.gg #2 popular combo: Dragonfly + Rolling Storm
+dimwishlist:item=880829467&perks=2848615171,3218042543
+//notes:light.gg #3 popular combo: Eddy Current + Voltshot
+dimwishlist:item=880829467&perks=684456054,2173046394
+
+// Rose
+//notes:light.gg #1 popular combo: Slideshot + Explosive Payload
+dimwishlist:item=882778888&perks=191144788,64866129
+dimwishlist:item=882778888&perks=3161816588,3038247973
+//notes:light.gg #2 popular combo: Slideshot + Opening Shot
+dimwishlist:item=882778888&perks=191144788,1370847713
+//notes:light.gg #3 popular combo: Rapid Hit + Explosive Payload
+dimwishlist:item=882778888&perks=247725512,3038247973
+
+// Lotus-Eater
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=924095500&perks=776531651,2048641572
+//notes:light.gg #2 popular combo: Reconstruction + Destabilizing Rounds
+dimwishlist:item=924095500&perks=1523832109,2048641572
+//notes:light.gg #3 popular combo: Reconstruction + Collective Action
+dimwishlist:item=924095500&perks=1523832109,3324494224
+
+// Hero of Ages
+//notes:light.gg #1 popular combo: Relentless Strikes + One for All
+dimwishlist:item=944708986&perks=4085959009,859780267
+//notes:light.gg #2 popular combo: Relentless Strikes + Jolting Feedback
+dimwishlist:item=944708986&perks=4085959009,717070634
+//notes:light.gg #3 popular combo: Sharp Harvest + One for All
+dimwishlist:item=944708986&perks=2581144697,859780267
+
+// Bitter End
+//notes:light.gg #1 popular combo: Trickle Charge + Jolting Feedback
+dimwishlist:item=954563454&perks=511499160,717070634
+//notes:light.gg #2 popular combo: Attrition Orbs + Jolting Feedback
+dimwishlist:item=954563454&perks=984655331,717070634
+//notes:light.gg #3 popular combo: Trickle Charge + Rolling Storm
+dimwishlist:item=954563454&perks=511499160,2633604463
+
+// Wild Style (Adept)
+//notes:light.gg #1 popular combo: Reconstruction + Incandescent
+dimwishlist:item=959037361&perks=1523832109,4293542123
+dimwishlist:item=959037361&perks=461595545,2675184851
+//notes:light.gg #2 popular combo: Envious Assassin + Incandescent
+dimwishlist:item=959037361&perks=968510818,4293542123
+//notes:light.gg #3 popular combo: Reconstruction + Bait and Switch
+dimwishlist:item=959037361&perks=1523832109,3078487919
+
+// Giver's Blessing
+//notes:light.gg #1 popular combo: Rewind Rounds + Kinetic Tremors
+dimwishlist:item=970034755&perks=3418782618,3891536761
+//notes:light.gg #2 popular combo: Demolitionist + Kinetic Tremors
+dimwishlist:item=970034755&perks=3523296417,3891536761
+//notes:light.gg #3 popular combo: Shoot to Loot + Kinetic Tremors
+dimwishlist:item=970034755&perks=3700496672,3891536761
+
+// Burden of Guilt
+//notes:light.gg #1 popular combo: Under Pressure + Closing Time
+dimwishlist:item=976459525&perks=3755250867,3955464425
+//notes:light.gg #2 popular combo: Rimestealer + Crystalline Corpsebloom
+dimwishlist:item=976459525&perks=2617553311,2078520142
+//notes:light.gg #3 popular combo: Under Pressure + High-Impact Reserves
+dimwishlist:item=976459525&perks=3755250867,2002547233
+
+// Keraunios
+//notes:light.gg #1 popular combo: Overflow + Jolting Feedback
+dimwishlist:item=981450701&perks=3643424744,3966416502
+dimwishlist:item=981450701&perks=2682205016,717070634
+//notes:light.gg #2 popular combo: Overflow + Detonator Beam
+dimwishlist:item=981450701&perks=3643424744,4198902903
+//notes:light.gg #3 popular combo: Eddy Current + Jolting Feedback
+dimwishlist:item=981450701&perks=684456054,3966416502
+
+// Bad Omens
+//notes:light.gg #1 popular combo: Tracking Module + Cluster Bomb
+dimwishlist:item=991314988&perks=3977735242,1275731761
+//notes:light.gg #2 popular combo: Auto-Loading Holster + Cluster Bomb
+dimwishlist:item=991314988&perks=3300816228,1275731761
+//notes:light.gg #3 popular combo: Tracking Module + Genesis
+dimwishlist:item=991314988&perks=3977735242,3096702027
+
+// Cataclysmic
+//notes:light.gg #1 popular combo: Fourth Time's the Charm + Bait and Switch
+dimwishlist:item=999767358&perks=1354429876,3078487919
+//notes:light.gg #2 popular combo: Fourth Time's the Charm + Aggregate Charge
+dimwishlist:item=999767358&perks=1354429876,3764420437
+//notes:light.gg #3 popular combo: Fourth Time's the Charm + Focused Fury
+dimwishlist:item=999767358&perks=1354429876,2896038713
+
+// Adjudicator
+//notes:light.gg #1 popular combo: Feeding Frenzy + Kinetic Tremors
+dimwishlist:item=1013434963&perks=2779035018,3891536761
+dimwishlist:item=1013434963&perks=1171147302,3891536761
+//notes:light.gg #2 popular combo: Dynamic Sway Reduction + Onslaught
+dimwishlist:item=1013434963&perks=1359896290,95528736
+//notes:light.gg #3 popular combo: Subsistence + Kinetic Tremors
+dimwishlist:item=1013434963&perks=1820235745,3891536761
+
+// Horror's Least
+//notes:light.gg #1 popular combo: Supercharged Magazine + Jolting Feedback
+dimwishlist:item=1018012078&perks=65604327,717070634
+//notes:light.gg #2 popular combo: Trickle Charge + Jolting Feedback
+dimwishlist:item=1018012078&perks=511499160,717070634
+//notes:light.gg #3 popular combo: Zen Moment + Kill Clip
+dimwishlist:item=1018012078&perks=1748774930,2923251173
+
+// Timeworn Wayfarer
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=1058098236&perks=3017780555,4293542123
+//notes:light.gg #2 popular combo: Dual Loader + Incandescent
+dimwishlist:item=1058098236&perks=25606670,4293542123
+//notes:light.gg #3 popular combo: Fourth Time's the Charm + Incandescent
+dimwishlist:item=1058098236&perks=1354429876,4293542123
+
+// Rapacious Appetite
+//notes:light.gg #1 popular combo: Perpetual Motion + Target Lock
+dimwishlist:item=1081724548&perks=1428297954,365154968
+//notes:light.gg #2 popular combo: Well-Rounded + Headstone
+dimwishlist:item=1081724548&perks=744594675,124408337
+//notes:light.gg #3 popular combo: Perpetual Motion + Headstone
+dimwishlist:item=1081724548&perks=1428297954,124408337
+
+// Sullen Claw
+//notes:light.gg #1 popular combo: Eager Edge + Destabilizing Rounds
+dimwishlist:item=1085743380&perks=1618208178,1926441324
+//notes:light.gg #2 popular combo: Eager Edge + Whirlwind Blade
+dimwishlist:item=1085743380&perks=1618208178,147913470
+//notes:light.gg #3 popular combo: Eager Edge + Assassin's Blade
+dimwishlist:item=1085743380&perks=1618208178,3678483220
+
+// Acosmic
+//notes:light.gg #1 popular combo: Clown Cartridge + Explosive Light
+dimwishlist:item=1106017703&perks=3563868667,2275087323
+//notes:light.gg #2 popular combo: Clown Cartridge + Cascade Point
+dimwishlist:item=1106017703&perks=3563868667,331667533
+//notes:light.gg #3 popular combo: Clown Cartridge + Bait and Switch
+dimwishlist:item=1106017703&perks=3563868667,3744057135
+
+// Sole Survivor
+//notes:light.gg #1 popular combo: Snapshot Sights + Opening Shot
+dimwishlist:item=1115104187&perks=957782887,47981717
+//notes:light.gg #2 popular combo: Fourth Time's the Charm + Firing Line
+dimwishlist:item=1115104187&perks=1354429876,1771339417
+//notes:light.gg #3 popular combo: Triple Tap + Firing Line
+dimwishlist:item=1115104187&perks=3400784728,1771339417
+
+// Jian 7 Rifle
+//notes:light.gg #1 popular combo: Zen Moment + Rampage
+dimwishlist:item=1162247618&perks=2387244414,3425386926
+//notes:light.gg #2 popular combo: Full Auto Trigger System + Rampage
+dimwishlist:item=1162247618&perks=4267945040,3425386926
+//notes:light.gg #3 popular combo: Disruption Break + Rampage
+dimwishlist:item=1162247618&perks=1683379515,3425386926
+
+// Hushed Whisper
+//notes:light.gg #1 popular combo: Tear + Hatchling
+dimwishlist:item=1175295126&perks=3244229373,102912326
+//notes:light.gg #2 popular combo: Tear + Archer's Gambit
+dimwishlist:item=1175295126&perks=3244229373,2662236651
+//notes:light.gg #3 popular combo: Tear + Explosive Head
+dimwishlist:item=1175295126&perks=3244229373,1551736345
+
+// Shoreline Dissident
+//notes:light.gg #1 popular combo: Triple Tap + Precision Instrument
+dimwishlist:item=1193318082&perks=3400784728,555281244
+//notes:light.gg #2 popular combo: Explosive Payload + Destabilizing Rounds
+dimwishlist:item=1193318082&perks=3038247973,2048641572
+//notes:light.gg #3 popular combo: Lone Wolf + Closing Time
+dimwishlist:item=1193318082&perks=2579169598,1194056669
+
+// Forced Memorializer
+//notes:light.gg #1 popular combo: Explosive Payload + Kinetic Tremors
+dimwishlist:item=1197073834&perks=3038247973,3891536761
+//notes:light.gg #2 popular combo: Bewildering Burst + Kinetic Tremors
+dimwishlist:item=1197073834&perks=2289534249,3891536761
+//notes:light.gg #3 popular combo: Bewildering Burst + Ancillary Ordinance
+dimwishlist:item=1197073834&perks=2289534249,1202584452
+
+// Lost Signal
+//notes:light.gg #1 popular combo: Auto-Loading Holster + Vorpal Weapon
+dimwishlist:item=1197771438&perks=3528046508,3418165135
+dimwishlist:item=1197771438&perks=3300816228,1546637391
+//notes:light.gg #2 popular combo: Auto-Loading Holster + Demolitionist
+dimwishlist:item=1197771438&perks=3528046508,1906147653
+dimwishlist:item=1197771438&perks=3300816228,3523296417
+//notes:light.gg #3 popular combo: Auto-Loading Holster + One for All
+dimwishlist:item=1197771438&perks=3528046508,859780267
+
+// Tusk of the Boar
+//notes:light.gg #1 popular combo: Envious Assassin + Chain Reaction
+dimwishlist:item=1218113510&perks=968510818,2396489472
+//notes:light.gg #2 popular combo: Slice + Chain Reaction
+dimwishlist:item=1218113510&perks=923806249,2396489472
+//notes:light.gg #3 popular combo: Slideways + Chain Reaction
+dimwishlist:item=1218113510&perks=2039302152,2396489472
+
+// TAHOMA 01
+//notes:light.gg #1 popular combo: Overflow + Reservoir Burst
+dimwishlist:item=1225851434&perks=2682205016,254337357
+//notes:light.gg #2 popular combo: Hatchling + Reservoir Burst
+dimwishlist:item=1225851434&perks=102912326,254337357
+//notes:light.gg #3 popular combo: Overflow + Aggregate Charge
+dimwishlist:item=1225851434&perks=2682205016,3192447905
+
+// Sarpedon-D
+//notes:light.gg #1 popular combo: Impromptu Ammunition + Collective Pugilism
+dimwishlist:item=1242785638&perks=2360347339,1888882410
+//notes:light.gg #2 popular combo: Eddy Current + Rolling Storm
+dimwishlist:item=1242785638&perks=684456054,3218042543
+//notes:light.gg #3 popular combo: Impromptu Ammunition + One-Two Punch
+dimwishlist:item=1242785638&perks=2360347339,2679249093
+
+// No Feelings
+//notes:light.gg #1 popular combo: Rolling Storm + Meganeura
+dimwishlist:item=1271275406&perks=2633604463,4196156997
+//notes:light.gg #2 popular combo: Voltshot + Meganeura
+dimwishlist:item=1271275406&perks=1720528630,4196156997
+//notes:light.gg #3 popular combo: Rolling Storm + Explosive Payload
+dimwishlist:item=1271275406&perks=2633604463,64866129
+
+// Brass Attacks
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=1291040554&perks=2541826827,1926441324
+//notes:light.gg #2 popular combo: Repulsor Brace + One for All
+dimwishlist:item=1291040554&perks=2541826827,859780267
+//notes:light.gg #3 popular combo: Repulsor Brace + Demoralize
+dimwishlist:item=1291040554&perks=2541826827,2813913866
+
+// Brigand's Law
+//notes:light.gg #1 popular combo: Feeding Frenzy + Voltshot
+dimwishlist:item=1298815317&perks=1171147302,1720528630
+dimwishlist:item=1298815317&perks=2779035018,2173046394
+//notes:light.gg #2 popular combo: Threat Detector + Voltshot
+dimwishlist:item=1298815317&perks=494941759,1720528630
+dimwishlist:item=1298815317&perks=4071163871,2173046394
+//notes:light.gg #3 popular combo: Pugilist + Voltshot
+dimwishlist:item=1298815317&perks=536173722,1720528630
+
+// Unsworn
+//notes:light.gg #1 popular combo: Shoot to Loot + Detonator Beam
+dimwishlist:item=1303313141&perks=2840833776,222783511
+dimwishlist:item=1303313141&perks=3700496672,4198902903
+//notes:light.gg #2 popular combo: Rewind Rounds + Detonator Beam
+dimwishlist:item=1303313141&perks=1563455254,222783511
+dimwishlist:item=1303313141&perks=3418782618,4198902903
+//notes:light.gg #3 popular combo: Rewind Rounds + Target Lock
+dimwishlist:item=1303313141&perks=3418782618,365154968
+
+// Eye of Sol (Adept)
+//notes:light.gg #1 popular combo: Moving Target + Keep Away
+dimwishlist:item=1321626661&perks=588594999,3619207468
+dimwishlist:item=1321626661&perks=2717805783,3198323828
+//notes:light.gg #2 popular combo: Moving Target + Opening Shot
+dimwishlist:item=1321626661&perks=588594999,47981717
+dimwishlist:item=1321626661&perks=2717805783,1370847713
+//notes:light.gg #3 popular combo: Moving Target + Snapshot Sights
+dimwishlist:item=1321626661&perks=2717805783,4116820839
+
+// Riptide
+//notes:light.gg #1 popular combo: Auto-Loading Holster + Chill Clip
+dimwishlist:item=1323862250&perks=3528046508,344235611
+//notes:light.gg #2 popular combo: Overflow + Chill Clip
+dimwishlist:item=1323862250&perks=2682205016,344235611
+//notes:light.gg #3 popular combo: Auto-Loading Holster + Vorpal Weapon
+dimwishlist:item=1323862250&perks=3528046508,3418165135
+
+// The Slammer (Adept)
+//notes:light.gg #1 popular combo: Eager Edge + Cold Steel
+dimwishlist:item=1354727549&perks=1618208178,405677814
+dimwishlist:item=1354727549&perks=2077819806,3650930298
+//notes:light.gg #2 popular combo: Eager Edge + Demolitionist
+dimwishlist:item=1354727549&perks=2077819806,3523296417
+dimwishlist:item=1354727549&perks=1618208178,1906147653
+//notes:light.gg #3 popular combo: Eager Edge + Bait and Switch
+dimwishlist:item=1354727549&perks=1618208178,3744057135
+
+// Tears of Contrition
+//notes:light.gg #1 popular combo: Triple Tap + Explosive Payload
+dimwishlist:item=1366394399&perks=3400784728,3038247973
+dimwishlist:item=1366394399&perks=573122728,64866129
+//notes:light.gg #2 popular combo: Perpetual Motion + Explosive Payload
+dimwishlist:item=1366394399&perks=2014892510,64866129
+dimwishlist:item=1366394399&perks=1428297954,3038247973
+//notes:light.gg #3 popular combo: Triple Tap + Fourth Time's the Charm
+dimwishlist:item=1366394399&perks=3400784728,1354429876
+
+// Hawthorne's Field-Forged Shotgun
+//notes:light.gg #1 popular combo: Slideshot + Opening Shot
+dimwishlist:item=1402874079&perks=3161816588,47981717
+//notes:light.gg #2 popular combo: Slideshot + Closing Time
+dimwishlist:item=1402874079&perks=3161816588,1194056669
+//notes:light.gg #3 popular combo: Lead from Gold + Closing Time
+dimwishlist:item=1402874079&perks=1556840489,1194056669
+
+// Adored
+//notes:light.gg #1 popular combo: Snapshot Sights + Moving Target
+dimwishlist:item=1405095983&perks=957782887,588594999
+//notes:light.gg #2 popular combo: Snapshot Sights + Opening Shot
+dimwishlist:item=1405095983&perks=957782887,47981717
+//notes:light.gg #3 popular combo: Fourth Time's the Charm + Moving Target
+dimwishlist:item=1405095983&perks=1354429876,588594999
+
+// Ahab Char
+//notes:light.gg #1 popular combo: Heal Clip + Burning Ambition
+dimwishlist:item=1411560894&perks=3017780555,2890807135
+//notes:light.gg #2 popular combo: Heal Clip + Kill Clip
+dimwishlist:item=1411560894&perks=3017780555,1015611457
+//notes:light.gg #3 popular combo: Subsistence + Burning Ambition
+dimwishlist:item=1411560894&perks=1820235745,2890807135
+
+// M-17 "Fast Talker"
+//notes:light.gg #1 popular combo: Attrition Orbs + Target Lock
+dimwishlist:item=1419158093&perks=243981275,365154968
+//notes:light.gg #2 popular combo: Dynamic Sway Reduction + Target Lock
+dimwishlist:item=1419158093&perks=1359896290,365154968
+//notes:light.gg #3 popular combo: Delicate Tuning + Target Lock
+dimwishlist:item=1419158093&perks=307683764,365154968
+
+// Antedate
+//notes:light.gg #1 popular combo: Rewind Rounds + Target Lock
+dimwishlist:item=1435808083&perks=3418782618,365154968
+//notes:light.gg #2 popular combo: Rewind Rounds + Jolting Feedback
+dimwishlist:item=1435808083&perks=3418782618,3966416502
+//notes:light.gg #3 popular combo: Rolling Storm + Jolting Feedback
+dimwishlist:item=1435808083&perks=3218042543,3966416502
+
+// Punching Out
+//notes:light.gg #1 popular combo: Overflow + Kill Clip
+dimwishlist:item=1469372193&perks=3643424744,1015611457
+//notes:light.gg #2 popular combo: Subsistence + Kill Clip
+dimwishlist:item=1469372193&perks=1820235745,1015611457
+//notes:light.gg #3 popular combo: Overflow + Feeding Frenzy
+dimwishlist:item=1469372193&perks=3643424744,2779035018
+
+// Acasia's Dejection
+//notes:light.gg #1 popular combo: Reconstruction + Incandescent
+dimwishlist:item=1471212226&perks=1523832109,4293542123
+//notes:light.gg #2 popular combo: Rewind Rounds + Incandescent
+dimwishlist:item=1471212226&perks=3418782618,4293542123
+//notes:light.gg #3 popular combo: Burning Ambition + Incandescent
+dimwishlist:item=1471212226&perks=2890807135,4293542123
+
+// Without Remorse
+//notes:light.gg #1 popular combo: Threat Detector + Fragile Focus
+dimwishlist:item=1478986057&perks=494941759,1609056795
+//notes:light.gg #2 popular combo: Threat Detector + One-Two Punch
+dimwishlist:item=1478986057&perks=494941759,788178929
+dimwishlist:item=1478986057&perks=4071163871,2679249093
+//notes:light.gg #3 popular combo: Threat Detector + Incandescent
+dimwishlist:item=1478986057&perks=494941759,2675184851
+
+// Scintillation (Adept)
+//notes:light.gg #1 popular combo: Rewind Rounds + Bait and Switch
+dimwishlist:item=1492522228&perks=1563455254,3744057135
+dimwishlist:item=1492522228&perks=3418782618,3078487919
+//notes:light.gg #2 popular combo: Envious Assassin + Bait and Switch
+dimwishlist:item=1492522228&perks=968510818,3078487919
+dimwishlist:item=1492522228&perks=424370782,3744057135
+//notes:light.gg #3 popular combo: Rapid Hit + Reservoir Burst
+dimwishlist:item=1492522228&perks=247725512,1427256713
+
+// Matador 64
+//notes:light.gg #1 popular combo: Threat Detector + Opening Shot
+dimwishlist:item=1518956169&perks=494941759,1370847713
+//notes:light.gg #2 popular combo: Lone Wolf + Opening Shot
+dimwishlist:item=1518956169&perks=2073244114,1370847713
+//notes:light.gg #3 popular combo: Lone Wolf + Closing Time
+dimwishlist:item=1518956169&perks=2073244114,3955464425
+
+// Seraphine Haze
+//notes:light.gg #1 popular combo: Rimestealer + Crystalline Corpsebloom
+dimwishlist:item=1524387902&perks=1955165503,2922950962
+//notes:light.gg #2 popular combo: Demolitionist + Attrition Orbs
+dimwishlist:item=1524387902&perks=3523296417,243981275
+//notes:light.gg #3 popular combo: Demolitionist + Crystalline Corpsebloom
+dimwishlist:item=1524387902&perks=3523296417,2922950962
+
+// Battle Scar
+//notes:light.gg #1 popular combo: Shoot to Loot + Kinetic Tremors
+dimwishlist:item=1525080480&perks=2840833776,1549370717
+//notes:light.gg #2 popular combo: Attrition Orbs + Kinetic Tremors
+dimwishlist:item=1525080480&perks=984655331,1549370717
+//notes:light.gg #3 popular combo: Keep Away + Kinetic Tremors
+dimwishlist:item=1525080480&perks=3198323828,1549370717
+
+// Refusal of the Call
+//notes:light.gg #1 popular combo: Close to Melee + Unstoppable Force
+dimwishlist:item=1541324871&perks=2241043034,3102670337
+//notes:light.gg #2 popular combo: Close to Melee + Sword Logic
+dimwishlist:item=1541324871&perks=2241043034,639190697
+//notes:light.gg #3 popular combo: Impulse Amplifier + Unstoppable Force
+dimwishlist:item=1541324871&perks=3878366039,3102670337
+
+// Forgiveness
+//notes:light.gg #1 popular combo: Zen Moment + Headseeker
+dimwishlist:item=1552443158&perks=2387244414,460017080
+//notes:light.gg #2 popular combo: Lone Wolf + Headseeker
+dimwishlist:item=1552443158&perks=2579169598,460017080
+//notes:light.gg #3 popular combo: Tap the Trigger + Headseeker
+dimwishlist:item=1552443158&perks=1890422124,460017080
+
+// Opaque Hourglass
+//notes:light.gg #1 popular combo: Sympathetic Arsenal + Vorpal Weapon
+dimwishlist:item=1553681400&perks=3350417888,1546637391
+//notes:light.gg #2 popular combo: Field Prep + Vorpal Weapon
+dimwishlist:item=1553681400&perks=2869569095,1546637391
+//notes:light.gg #3 popular combo: Sympathetic Arsenal + Firing Line
+dimwishlist:item=1553681400&perks=3350417888,1771339417
+
+// Triple Laureate
+//notes:light.gg #1 popular combo: Grave Robber + One-Two Punch
+dimwishlist:item=1605599021&perks=402033656,788178929
+//notes:light.gg #2 popular combo: Crystalline Corpsebloom + Pugilist
+dimwishlist:item=1605599021&perks=2078520142,536173722
+//notes:light.gg #3 popular combo: Crystalline Corpsebloom + Chaos Reshaped
+dimwishlist:item=1605599021&perks=2078520142,1817983009
+
+// Crimil's Dagger
+//notes:light.gg #1 popular combo: Slideways + Precision Instrument
+dimwishlist:item=1617917863&perks=2396422520,332733060
+//notes:light.gg #2 popular combo: Slideshot + Precision Instrument
+dimwishlist:item=1617917863&perks=191144788,332733060
+//notes:light.gg #3 popular combo: Slideways + Explosive Payload
+dimwishlist:item=1617917863&perks=2396422520,64866129
+
+// 1000 Yard Stare
+//notes:light.gg #1 popular combo: Lone Wolf + Demoralize
+dimwishlist:item=1648948519&perks=2073244114,2813913866
+//notes:light.gg #2 popular combo: Lone Wolf + Snapshot Sights
+dimwishlist:item=1648948519&perks=2073244114,4116820839
+//notes:light.gg #3 popular combo: Dimensional Shift + Demoralize
+dimwishlist:item=1648948519&perks=1767911158,2813913866
+
+// Faustus Decline
+//notes:light.gg #1 popular combo: Rimestealer + Headstone
+dimwishlist:item=1663482635&perks=1955165503,124408337
+//notes:light.gg #2 popular combo: Killing Wind + Headstone
+dimwishlist:item=1663482635&perks=2450788523,124408337
+//notes:light.gg #3 popular combo: Perpetual Motion + Headstone
+dimwishlist:item=1663482635&perks=1428297954,124408337
+
+// Wastelander M5
+//notes:light.gg #1 popular combo: Slideshot + Opening Shot
+dimwishlist:item=1679868061&perks=3161816588,47981717
+//notes:light.gg #2 popular combo: Lead from Gold + One-Two Punch
+dimwishlist:item=1679868061&perks=1556840489,2679249093
+//notes:light.gg #3 popular combo: Pugilist + One-Two Punch
+dimwishlist:item=1679868061&perks=691659142,2679249093
+
+// Greasy Luck
+//notes:light.gg #1 popular combo: Replenishing Aegis + Incandescent
+dimwishlist:item=1685406703&perks=1966281507,4293542123
+//notes:light.gg #2 popular combo: Lead from Gold + Incandescent
+dimwishlist:item=1685406703&perks=1556840489,4293542123
+//notes:light.gg #3 popular combo: Immovable Object + Incandescent
+dimwishlist:item=1685406703&perks=3800201097,4293542123
+
+// Motif-41
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=1685533876&perks=3017780555,4293542123
+//notes:light.gg #2 popular combo: Auto-Loading Holster + Attrition Orbs
+dimwishlist:item=1685533876&perks=3300816228,243981275
+//notes:light.gg #3 popular combo: Auto-Loading Holster + Incandescent
+dimwishlist:item=1685533876&perks=3300816228,4293542123
+
+// Mint Retrograde
+//notes:light.gg #1 popular combo: Rewind Rounds + Bait and Switch
+dimwishlist:item=1715391576&perks=3418782618,3078487919
+//notes:light.gg #2 popular combo: Rewind Rounds + Elemental Honing
+dimwishlist:item=1715391576&perks=3418782618,1089671869
+//notes:light.gg #3 popular combo: Rewind Rounds + Chain Reaction
+dimwishlist:item=1715391576&perks=3418782618,2396489472
+
+// VS Chill Inhibitor
+//notes:light.gg #1 popular combo: Cascade Point + Bait and Switch
+dimwishlist:item=1762785662&perks=331667533,3744057135
+dimwishlist:item=1762785662&perks=3751912585,3078487919
+//notes:light.gg #2 popular combo: Envious Arsenal + Bait and Switch
+dimwishlist:item=1762785662&perks=2817499044,3744057135
+dimwishlist:item=1762785662&perks=3987942396,3078487919
+//notes:light.gg #3 popular combo: Envious Arsenal + Explosive Light
+dimwishlist:item=1762785662&perks=3987942396,3194351027
+
+// VS Velocity Baton
+//notes:light.gg #1 popular combo: Demolitionist + Attrition Orbs
+dimwishlist:item=1762785663&perks=1906147653,984655331
+//notes:light.gg #2 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=1762785663&perks=2541826827,1926441324
+dimwishlist:item=1762785663&perks=776531651,2048641572
+//notes:light.gg #3 popular combo: Repulsor Brace + Attrition Orbs
+dimwishlist:item=1762785663&perks=2541826827,984655331
+dimwishlist:item=1762785663&perks=776531651,243981275
+
+// Evening SI4
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=1763361847&perks=3017780555,4293542123
+//notes:light.gg #2 popular combo: Heal Clip + Burning Ambition
+dimwishlist:item=1763361847&perks=3017780555,2890807135
+//notes:light.gg #3 popular combo: Proximity Power + Collective Pugilism
+dimwishlist:item=1763361847&perks=4190679284,1888882410
+
+// A Distant Pull
+//notes:light.gg #1 popular combo: Keep Away + Opening Shot
+dimwishlist:item=1769847435&perks=3619207468,47981717
+//notes:light.gg #2 popular combo: Ensemble + Headstone
+dimwishlist:item=1769847435&perks=2621346526,124408337
+//notes:light.gg #3 popular combo: Moving Target + Opening Shot
+dimwishlist:item=1769847435&perks=588594999,47981717
+
+// Judgment
+//notes:light.gg #1 popular combo: Slideshot + Opening Shot
+dimwishlist:item=1773934241&perks=3161816588,47981717
+//notes:light.gg #2 popular combo: Headstone + Timed Payload
+dimwishlist:item=1773934241&perks=124408337,1954620775
+//notes:light.gg #3 popular combo: Demolitionist + Timed Payload
+dimwishlist:item=1773934241&perks=3523296417,1954620775
+
+// No Hesitation
+//notes:light.gg #1 popular combo: Physic + Incandescent
+dimwishlist:item=1801007332&perks=4063561849,2675184851
+dimwishlist:item=1801007332&perks=2980589453,4293542123
+//notes:light.gg #2 popular combo: Physic + Circle of Life
+dimwishlist:item=1801007332&perks=4063561849,674546187
+//notes:light.gg #3 popular combo: Burning Ambition + Incandescent
+dimwishlist:item=1801007332&perks=3581929919,2675184851
+
+// Falling Guillotine
+//notes:light.gg #1 popular combo: Frenzy + Eager Edge
+dimwishlist:item=1815105249&perks=3007133316,1618208178
+dimwishlist:item=1815105249&perks=4104185692,2077819806
+//notes:light.gg #2 popular combo: Vorpal Weapon + Eager Edge
+dimwishlist:item=1815105249&perks=3418165135,1618208178
+dimwishlist:item=1815105249&perks=1546637391,2077819806
+//notes:light.gg #3 popular combo: Frenzy + Bait and Switch
+dimwishlist:item=1815105249&perks=4104185692,3078487919
+
+// The Summoner
+//notes:light.gg #1 popular combo: Subsistence + Onslaught
+dimwishlist:item=1820994983&perks=1820235745,95528736
+dimwishlist:item=1820994983&perks=4245865861,956288240
+//notes:light.gg #2 popular combo: Heal Clip + Kill Clip
+dimwishlist:item=1820994983&perks=3017780555,1015611457
+dimwishlist:item=1820994983&perks=4223976499,2923251173
+//notes:light.gg #3 popular combo: Heal Clip + Incandescent
+dimwishlist:item=1820994983&perks=4223976499,2675184851
+dimwishlist:item=1820994983&perks=3017780555,4293542123
+
+// Synanceia
+//notes:light.gg #1 popular combo: Attrition Orbs + Eager Edge
+dimwishlist:item=1823308496&perks=243981275,2077819806
+//notes:light.gg #2 popular combo: Relentless Strikes + Eager Edge
+dimwishlist:item=1823308496&perks=1749209109,2077819806
+//notes:light.gg #3 popular combo: Sharp Harvest + Eager Edge
+dimwishlist:item=1823308496&perks=4132187021,2077819806
+
+// Jararaca-3sr
+//notes:light.gg #1 popular combo: Rapid Hit + Headstone
+dimwishlist:item=1851521408&perks=247725512,124408337
+//notes:light.gg #2 popular combo: Rapid Hit + Kill Clip
+dimwishlist:item=1851521408&perks=247725512,1015611457
+//notes:light.gg #3 popular combo: Fourth Time's the Charm + Headstone
+dimwishlist:item=1851521408&perks=1354429876,124408337
+
+// Apex Predator
+//notes:light.gg #1 popular combo: Reconstruction + Bait and Switch
+dimwishlist:item=1851777734&perks=461595545,3744057135
+dimwishlist:item=1851777734&perks=1523832109,3078487919
+//notes:light.gg #2 popular combo: Reconstruction + Explosive Light
+dimwishlist:item=1851777734&perks=461595545,2275087323
+//notes:light.gg #3 popular combo: Reconstruction + Bipod
+dimwishlist:item=1851777734&perks=461595545,2282937672
+
+// Zealous Ideal
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=1863583117&perks=4223976499,2675184851
+//notes:light.gg #2 popular combo: Heal Clip + Onslaught
+dimwishlist:item=1863583117&perks=4223976499,956288240
+//notes:light.gg #3 popular combo: Attrition Orbs + Incandescent
+dimwishlist:item=1863583117&perks=984655331,2675184851
+
+// The Forward Path
+//notes:light.gg #1 popular combo: Slice + Hatchling
+dimwishlist:item=1884897338&perks=3422796781,102912326
+//notes:light.gg #2 popular combo: Dynamic Sway Reduction + Tap the Trigger
+dimwishlist:item=1884897338&perks=3060983774,1523649716
+//notes:light.gg #3 popular combo: Fourth Time's the Charm + Tap the Trigger
+dimwishlist:item=1884897338&perks=848860060,1523649716
+
+// Lethal Abundance
+//notes:light.gg #1 popular combo: Dynamic Sway Reduction + Target Lock
+dimwishlist:item=1884897339&perks=3060983774,2939589096
+//notes:light.gg #2 popular combo: Slice + Hatchling
+dimwishlist:item=1884897339&perks=3422796781,102912326
+//notes:light.gg #3 popular combo: Dynamic Sway Reduction + Onslaught
+dimwishlist:item=1884897339&perks=3060983774,956288240
+
+// Chronophage
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=1886840007&perks=776531651,2048641572
+//notes:light.gg #2 popular combo: Shoot to Loot + Destabilizing Rounds
+dimwishlist:item=1886840007&perks=3700496672,2048641572
+//notes:light.gg #3 popular combo: Elemental Capacitor + Target Lock
+dimwishlist:item=1886840007&perks=3511092054,365154968
+
+// Pure Recollection
+//notes:light.gg #1 popular combo: Envious Arsenal + Bait and Switch
+dimwishlist:item=1956186483&perks=3987942396,3078487919
+//notes:light.gg #2 popular combo: Dual Loader + Tap the Trigger
+dimwishlist:item=1956186483&perks=25606670,1890422124
+//notes:light.gg #3 popular combo: Dual Loader + Closing Time
+dimwishlist:item=1956186483&perks=25606670,1194056669
+
+// Nameless Midnight
+//notes:light.gg #1 popular combo: Triple Tap + Kinetic Tremors
+dimwishlist:item=1957301533&perks=3400784728,3891536761
+//notes:light.gg #2 popular combo: Zen Moment + Kinetic Tremors
+dimwishlist:item=1957301533&perks=2387244414,3891536761
+//notes:light.gg #3 popular combo: Triple Tap + Headseeker
+dimwishlist:item=1957301533&perks=3400784728,460017080
+
+// Bump in the Night
+//notes:light.gg #1 popular combo: Demolitionist + Chill Clip
+dimwishlist:item=1959650777&perks=3523296417,2978966579
+//notes:light.gg #2 popular combo: Auto-Loading Holster + Chill Clip
+dimwishlist:item=1959650777&perks=3300816228,2978966579
+//notes:light.gg #3 popular combo: Auto-Loading Holster + Vorpal Weapon
+dimwishlist:item=1959650777&perks=3300816228,1546637391
+
+// A Sudden Death
+//notes:light.gg #1 popular combo: One-Two Punch + Trench Barrel
+dimwishlist:item=1976481399&perks=2679249093,2360754333
+dimwishlist:item=1976481399&perks=788178929,2459015849
+//notes:light.gg #2 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=1976481399&perks=776531651,2048641572
+//notes:light.gg #3 popular combo: Slideshot + Opening Shot
+dimwishlist:item=1976481399&perks=3161816588,47981717
+
+// Keraunios
+//notes:light.gg #1 popular combo: Overflow + Jolting Feedback
+dimwishlist:item=2029899814&perks=3643424744,3966416502
+dimwishlist:item=2029899814&perks=2682205016,717070634
+//notes:light.gg #2 popular combo: Overflow + Detonator Beam
+dimwishlist:item=2029899814&perks=3643424744,4198902903
+//notes:light.gg #3 popular combo: Eddy Current + Jolting Feedback
+dimwishlist:item=2029899814&perks=684456054,3966416502
+
+// Uzume RR4
+//notes:light.gg #1 popular combo: Snapshot Sights + High-Impact Reserves
+dimwishlist:item=2065081837&perks=957782887,2213355989
+//notes:light.gg #2 popular combo: Snapshot Sights + Vorpal Weapon
+dimwishlist:item=2065081837&perks=957782887,1546637391
+//notes:light.gg #3 popular combo: Triple Tap + Vorpal Weapon
+dimwishlist:item=2065081837&perks=3400784728,1546637391
+
+// Aurora Dawn
+//notes:light.gg #1 popular combo: Unrelenting + Cold Steel
+dimwishlist:item=2111625436&perks=3108830275,3650930298
+//notes:light.gg #2 popular combo: Rimestealer + Cold Steel
+dimwishlist:item=2111625436&perks=1955165503,3650930298
+//notes:light.gg #3 popular combo: Proximity Power + Cold Steel
+dimwishlist:item=2111625436&perks=4190679284,3650930298
+
+// Ammit AR2
+//notes:light.gg #1 popular combo: Dynamic Sway Reduction + Incandescent
+dimwishlist:item=2119346509&perks=3060983774,2675184851
+//notes:light.gg #2 popular combo: Ambitious Assassin + Incandescent
+dimwishlist:item=2119346509&perks=3797647183,2675184851
+//notes:light.gg #3 popular combo: Dynamic Sway Reduction + Tap the Trigger
+dimwishlist:item=2119346509&perks=3060983774,1523649716
+
+// Death Adder
+//notes:light.gg #1 popular combo: Heal Clip + Burning Ambition
+dimwishlist:item=2130249527&perks=4223976499,3581929919
+//notes:light.gg #2 popular combo: Hip-Fire Grip + Dragonfly
+dimwishlist:item=2130249527&perks=3118144663,169755979
+//notes:light.gg #3 popular combo: Heal Clip + Dragonfly
+dimwishlist:item=2130249527&perks=4223976499,169755979
+
+// Joxer's Longsword
+//notes:light.gg #1 popular combo: Demolitionist + Adrenaline Junkie
+dimwishlist:item=2150012406&perks=1906147653,2422968039
+//notes:light.gg #2 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=2150012406&perks=2541826827,1926441324
+//notes:light.gg #3 popular combo: Dragonfly + Destabilizing Rounds
+dimwishlist:item=2150012406&perks=169755979,1926441324
+
+// Autumn Wind
+//notes:light.gg #1 popular combo: Rangefinder + Headseeker
+dimwishlist:item=2150012407&perks=509594246,4045335048
+//notes:light.gg #2 popular combo: Zen Moment + Headseeker
+dimwishlist:item=2150012407&perks=1748774930,4045335048
+//notes:light.gg #3 popular combo: Killing Wind + Headseeker
+dimwishlist:item=2150012407&perks=4207509907,4045335048
+
+// Null Composure
+//notes:light.gg #1 popular combo: Reconstruction + Controlled Burst
+dimwishlist:item=2150643740&perks=1523832109,2594592626
+//notes:light.gg #2 popular combo: Reconstruction + Reservoir Burst
+dimwishlist:item=2150643740&perks=1523832109,1427256713
+//notes:light.gg #3 popular combo: Feeding Frenzy + Reservoir Burst
+dimwishlist:item=2150643740&perks=2779035018,1427256713
+
+// Haliaetus
+//notes:light.gg #1 popular combo: Cluster Bomb + Bipod
+dimwishlist:item=2155534128&perks=1275731761,1439600632
+//notes:light.gg #2 popular combo: Auto-Loading Holster + Bipod
+dimwishlist:item=2155534128&perks=3300816228,1439600632
+//notes:light.gg #3 popular combo: Auto-Loading Holster + Binary Orbit
+dimwishlist:item=2155534128&perks=3300816228,1546142478
+
+// The Beacon
+//notes:light.gg #1 popular combo: Rewind Rounds + Controlled Burst
+dimwishlist:item=2161618499&perks=1563455254,2037312142
+//notes:light.gg #2 popular combo: Lone Wolf + Bait and Switch
+dimwishlist:item=2161618499&perks=2073244114,3744057135
+//notes:light.gg #3 popular combo: Lone Wolf + Closing Time
+dimwishlist:item=2161618499&perks=2073244114,3955464425
+
+// Perfect Pitch
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=2191451996&perks=3017780555,4293542123
+//notes:light.gg #2 popular combo: Subsistence + Incandescent
+dimwishlist:item=2191451996&perks=1820235745,4293542123
+//notes:light.gg #3 popular combo: Subsistence + Onslaught
+dimwishlist:item=2191451996&perks=1820235745,95528736
+
+// Aberrant Action
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=2198166292&perks=4223976499,2675184851
+dimwishlist:item=2198166292&perks=3017780555,4293542123
+//notes:light.gg #2 popular combo: Beacon Rounds + Incandescent
+dimwishlist:item=2198166292&perks=1135494563,2675184851
+//notes:light.gg #3 popular combo: Ambitious Assassin + Incandescent
+dimwishlist:item=2198166292&perks=2010801679,4293542123
+dimwishlist:item=2198166292&perks=3797647183,2675184851
+
+// The Time-Worn Spire
+//notes:light.gg #1 popular combo: Zen Moment + Headseeker
+dimwishlist:item=2204165992&perks=1748774930,4045335048
+//notes:light.gg #2 popular combo: Firefly + Headstone
+dimwishlist:item=2204165992&perks=1183436451,1171887445
+//notes:light.gg #3 popular combo: Subsistence + Iron Gaze
+dimwishlist:item=2204165992&perks=4245865861,3609952942
+
+// Judgment
+//notes:light.gg #1 popular combo: Headstone + Rimestealer
+dimwishlist:item=2226572694&perks=124408337,1955165503
+//notes:light.gg #2 popular combo: Headstone + Timed Payload
+dimwishlist:item=2226572694&perks=124408337,1954620775
+//notes:light.gg #3 popular combo: Slideshot + Precision Instrument
+dimwishlist:item=2226572694&perks=3161816588,555281244
+
+// The Heron
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=2246386812&perks=2541826827,1926441324
+//notes:light.gg #2 popular combo: Proximity Power + Destabilizing Rounds
+dimwishlist:item=2246386812&perks=820036316,1926441324
+//notes:light.gg #3 popular combo: Replenishing Aegis + Destabilizing Rounds
+dimwishlist:item=2246386812&perks=1592669035,1926441324
+
+// Corundum Hammer
+//notes:light.gg #1 popular combo: Slideshot + Precision Instrument
+dimwishlist:item=2263462407&perks=191144788,332733060
+//notes:light.gg #2 popular combo: Firefly + Explosive Payload
+dimwishlist:item=2263462407&perks=1183436451,64866129
+//notes:light.gg #3 popular combo: Shoot to Loot + Explosive Payload
+dimwishlist:item=2263462407&perks=2840833776,64866129
+
+// Tempered Dynamo
+//notes:light.gg #1 popular combo: Rewind Rounds + Jolting Feedback
+dimwishlist:item=2274706510&perks=1563455254,717070634
+//notes:light.gg #2 popular combo: Backup Plan + Rampage
+dimwishlist:item=2274706510&perks=828056542,288411554
+//notes:light.gg #3 popular combo: Rewind Rounds + Rampage
+dimwishlist:item=2274706510&perks=1563455254,288411554
+
+// Anamnesis
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=2291392465&perks=776531651,2048641572
+//notes:light.gg #2 popular combo: Dragonfly + Destabilizing Rounds
+dimwishlist:item=2291392465&perks=2848615171,2048641572
+//notes:light.gg #3 popular combo: Dragonfly + Demoralize
+dimwishlist:item=2291392465&perks=2848615171,1464081238
+
+// Rake Angle
+//notes:light.gg #1 popular combo: Rimestealer + Chill Clip
+dimwishlist:item=2298039571&perks=1955165503,2978966579
+dimwishlist:item=2298039571&perks=2617553311,344235611
+//notes:light.gg #2 popular combo: Replenishing Aegis + Chill Clip
+dimwishlist:item=2298039571&perks=1966281507,2978966579
+dimwishlist:item=2298039571&perks=1592669035,344235611
+//notes:light.gg #3 popular combo: Rimestealer + Swashbuckler
+dimwishlist:item=2298039571&perks=1955165503,4082225868
+
+// Yesterday's Question
+//notes:light.gg #1 popular combo: Dragonfly + Voltshot
+dimwishlist:item=2300143112&perks=2848615171,2173046394
+dimwishlist:item=2300143112&perks=169755979,1720528630
+//notes:light.gg #2 popular combo: Dragonfly + Desperate Measures
+dimwishlist:item=2300143112&perks=2848615171,2109543898
+//notes:light.gg #3 popular combo: Dragonfly + Moving Target
+dimwishlist:item=2300143112&perks=2848615171,588594999
+
+// The Helmsman
+//notes:light.gg #1 popular combo: No Distractions + Box Breathing
+dimwishlist:item=2325078119&perks=3974407819,23371658
+//notes:light.gg #2 popular combo: Snapshot Sights + Opening Shot
+dimwishlist:item=2325078119&perks=4116820839,1370847713
+//notes:light.gg #3 popular combo: Light Touch + Box Breathing
+dimwishlist:item=2325078119&perks=2133978453,23371658
+
+// Breachlight
+//notes:light.gg #1 popular combo: Slice + Hatchling
+dimwishlist:item=2328923181&perks=923806249,831391274
+dimwishlist:item=2328923181&perks=3422796781,102912326
+//notes:light.gg #2 popular combo: Demolitionist + Hatchling
+dimwishlist:item=2328923181&perks=3523296417,831391274
+//notes:light.gg #3 popular combo: Demolitionist + Adrenaline Junkie
+dimwishlist:item=2328923181&perks=3523296417,11612903
+
+// Eighty-Six
+//notes:light.gg #1 popular combo: Slice + Elemental Honing
+dimwishlist:item=2344383760&perks=923806249,1089671869
+//notes:light.gg #2 popular combo: Tireless Blade + Elemental Honing
+dimwishlist:item=2344383760&perks=2590710093,1089671869
+//notes:light.gg #3 popular combo: Slice + Redirection
+dimwishlist:item=2344383760&perks=923806249,3201496230
+
+// Basso Ostinato
+//notes:light.gg #1 popular combo: Grave Robber + One-Two Punch
+dimwishlist:item=2353274446&perks=402033656,788178929
+//notes:light.gg #2 popular combo: Demolitionist + One-Two Punch
+dimwishlist:item=2353274446&perks=1906147653,788178929
+//notes:light.gg #3 popular combo: Proximity Power + One-Two Punch
+dimwishlist:item=2353274446&perks=820036316,788178929
+
+// Reghusk's Pledge
+//notes:light.gg #1 popular combo: Destabilizing Rounds + Repulsor Brace
+dimwishlist:item=2370525224&perks=1926441324,2541826827
+//notes:light.gg #2 popular combo: Destabilizing Rounds + Attrition Orbs
+dimwishlist:item=2370525224&perks=1926441324,984655331
+//notes:light.gg #3 popular combo: Dynamic Sway Reduction + Target Lock
+dimwishlist:item=2370525224&perks=3060983774,2939589096
+
+// Blast Furnace
+//notes:light.gg #1 popular combo: Kinetic Tremors + Firefly
+dimwishlist:item=2372514508&perks=1549370717,1183436451
+dimwishlist:item=2372514508&perks=3891536761,3824105627
+//notes:light.gg #2 popular combo: Kinetic Tremors + Rampage
+dimwishlist:item=2372514508&perks=3891536761,3425386926
+dimwishlist:item=2372514508&perks=1549370717,288411554
+//notes:light.gg #3 popular combo: Kinetic Tremors + One for All
+dimwishlist:item=2372514508&perks=3891536761,4049631843
+dimwishlist:item=2372514508&perks=1549370717,859780267
+
+// Elsie's Rifle
+//notes:light.gg #1 popular combo: Zen Moment + Headseeker
+dimwishlist:item=2372514509&perks=1748774930,4045335048
+dimwishlist:item=2372514509&perks=2387244414,460017080
+//notes:light.gg #2 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=2372514509&perks=776531651,2048641572
+dimwishlist:item=2372514509&perks=2541826827,1926441324
+//notes:light.gg #3 popular combo: Zen Moment + Desperado
+dimwishlist:item=2372514509&perks=2387244414,3047969693
+
+// Keraunios
+//notes:light.gg #1 popular combo: Fourth Time's the Charm + Rolling Storm
+dimwishlist:item=2386208942&perks=848860060,2633604463
+//notes:light.gg #2 popular combo: Trickle Charge + Rolling Storm
+dimwishlist:item=2386208942&perks=511499160,2633604463
+//notes:light.gg #3 popular combo: Fourth Time's the Charm + Butterfly
+dimwishlist:item=2386208942&perks=848860060,2216535938
+
+// Uncivil Discourse
+//notes:light.gg #1 popular combo: Air Trigger + Precision Instrument
+dimwishlist:item=2462965802&perks=3291427296,332733060
+//notes:light.gg #2 popular combo: Air Trigger + Jolting Feedback
+dimwishlist:item=2462965802&perks=3291427296,717070634
+//notes:light.gg #3 popular combo: Outlaw + Offhand Strike
+dimwishlist:item=2462965802&perks=1347741687,3050799639
+
+// The Slammer
+//notes:light.gg #1 popular combo: Eager Edge + Cold Steel
+dimwishlist:item=2466028274&perks=2077819806,3650930298
+//notes:light.gg #2 popular combo: Eager Edge + Chaos Reshaped
+dimwishlist:item=2466028274&perks=2077819806,3640170453
+//notes:light.gg #3 popular combo: Eager Edge + Bait and Switch
+dimwishlist:item=2466028274&perks=2077819806,3078487919
+
+// Dragoncult Sickle
+//notes:light.gg #1 popular combo: Eager Edge + Attrition Orbs
+dimwishlist:item=2525261820&perks=1618208178,984655331
+//notes:light.gg #2 popular combo: Slice + Sword Logic
+dimwishlist:item=2525261820&perks=3422796781,639190697
+//notes:light.gg #3 popular combo: Slice + Attrition Orbs
+dimwishlist:item=2525261820&perks=3422796781,984655331
+
+// Tatara Gaze
+//notes:light.gg #1 popular combo: Overflow + Mega Kill Clip
+dimwishlist:item=2531614757&perks=2682205016,2260261934
+//notes:light.gg #2 popular combo: Rewind Rounds + Triple Tap
+dimwishlist:item=2531614757&perks=1563455254,573122728
+//notes:light.gg #3 popular combo: Overflow + Elemental Honing
+dimwishlist:item=2531614757&perks=2682205016,496047945
+
+// No Reprieve
+//notes:light.gg #1 popular combo: Pugilist + Swashbuckler
+dimwishlist:item=2531963421&perks=691659142,4082225868
+//notes:light.gg #2 popular combo: Triple Tap + Focused Fury
+dimwishlist:item=2531963421&perks=3400784728,2896038713
+//notes:light.gg #3 popular combo: Triple Tap + Surrounded
+dimwishlist:item=2531963421&perks=3400784728,3708227201
+
+// Basso Ostinato
+//notes:light.gg #1 popular combo: Grave Robber + One-Two Punch
+dimwishlist:item=2573900604&perks=1631667848,2679249093
+//notes:light.gg #2 popular combo: Envious Assassin + One-Two Punch
+dimwishlist:item=2573900604&perks=968510818,2679249093
+//notes:light.gg #3 popular combo: Lead from Gold + Destabilizing Rounds
+dimwishlist:item=2573900604&perks=1556840489,2048641572
+
+// Out of Bounds
+//notes:light.gg #1 popular combo: Dynamic Sway Reduction + Kill Clip
+dimwishlist:item=2579239008&perks=3060983774,2923251173
+//notes:light.gg #2 popular combo: Voltshot + Jolting Feedback
+dimwishlist:item=2579239008&perks=1720528630,717070634
+//notes:light.gg #3 popular combo: Dynamic Sway Reduction + Golden Tricorn Enhanced
+dimwishlist:item=2579239008&perks=3060983774,4290541820
+
+// Unending Tempest
+//notes:light.gg #1 popular combo: Demolitionist + Headstone
+dimwishlist:item=2579239009&perks=1906147653,1171887445
+//notes:light.gg #2 popular combo: Dynamic Sway Reduction + Target Lock
+dimwishlist:item=2579239009&perks=3060983774,2939589096
+//notes:light.gg #3 popular combo: Dynamic Sway Reduction + Headstone
+dimwishlist:item=2579239009&perks=3060983774,1171887445
+
+// The Enigma
+//notes:light.gg #1 popular combo: Impulse Amplifier + Unstoppable Force
+dimwishlist:item=2595497736&perks=3878366039,3102670337
+//notes:light.gg #2 popular combo: Impulse Amplifier + Frenzy
+dimwishlist:item=2595497736&perks=3878366039,3007133316
+//notes:light.gg #3 popular combo: Tilting at Windmills + Unrelenting
+dimwishlist:item=2595497736&perks=3526486541,3108830275
+
+// Chroma Rush
+//notes:light.gg #1 popular combo: Dynamic Sway Reduction + Kinetic Tremors
+dimwishlist:item=2598420927&perks=3060983774,1549370717
+dimwishlist:item=2598420927&perks=1359896290,3891536761
+//notes:light.gg #2 popular combo: Subsistence + Kinetic Tremors
+dimwishlist:item=2598420927&perks=4245865861,1549370717
+dimwishlist:item=2598420927&perks=1820235745,3891536761
+//notes:light.gg #3 popular combo: Subsistence + Rampage
+dimwishlist:item=2598420927&perks=1820235745,3425386926
+
+// Empirical Evidence
+//notes:light.gg #1 popular combo: Perpetual Motion + Adagio
+dimwishlist:item=2607304614&perks=2014892510,2889515627
+//notes:light.gg #2 popular combo: Pulse Monitor + Unrelenting
+dimwishlist:item=2607304614&perks=972757866,3108830275
+//notes:light.gg #3 popular combo: Perpetual Motion + Swashbuckler
+dimwishlist:item=2607304614&perks=2014892510,1161469972
+
+// Prolonged Engagement
+//notes:light.gg #1 popular combo: Outlaw + Headstone
+dimwishlist:item=2624561525&perks=1168162263,124408337
+//notes:light.gg #2 popular combo: Subsistence + Headstone
+dimwishlist:item=2624561525&perks=1820235745,124408337
+//notes:light.gg #3 popular combo: Outlaw + Perfect Float
+dimwishlist:item=2624561525&perks=1168162263,2272927194
+
+// Nature Reclaimed
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=2639921391&perks=3017780555,4293542123
+dimwishlist:item=2639921391&perks=4223976499,2675184851
+//notes:light.gg #2 popular combo: Shoot to Loot + Explosive Payload
+dimwishlist:item=2639921391&perks=3700496672,3038247973
+dimwishlist:item=2639921391&perks=2840833776,64866129
+//notes:light.gg #3 popular combo: Heal Clip + Kill Clip
+dimwishlist:item=2639921391&perks=3017780555,1015611457
+
+// Astral Horizon
+//notes:light.gg #1 popular combo: Pulse Monitor + Snapshot Sights
+dimwishlist:item=2653171213&perks=972757866,957782887
+//notes:light.gg #2 popular combo: Slideshot + Snapshot Sights
+dimwishlist:item=2653171213&perks=3161816588,957782887
+//notes:light.gg #3 popular combo: Threat Detector + Opening Shot
+dimwishlist:item=2653171213&perks=4071163871,47981717
+
+// Hullabaloo
+//notes:light.gg #1 popular combo: Voltshot + Chain Reaction
+dimwishlist:item=2666273249&perks=2173046394,2396489472
+//notes:light.gg #2 popular combo: Voltshot + Rolling Storm
+dimwishlist:item=2666273249&perks=2173046394,3218042543
+//notes:light.gg #3 popular combo: Envious Assassin + Chain Reaction
+dimwishlist:item=2666273249&perks=968510818,2396489472
+
+// Lotus-Eater (Adept)
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=2697143634&perks=2541826827,1926441324
+dimwishlist:item=2697143634&perks=776531651,2048641572
+//notes:light.gg #2 popular combo: Reconstruction + Destabilizing Rounds
+dimwishlist:item=2697143634&perks=461595545,1926441324
+dimwishlist:item=2697143634&perks=1523832109,2048641572
+//notes:light.gg #3 popular combo: Shoot to Loot + Destabilizing Rounds
+dimwishlist:item=2697143634&perks=2840833776,1926441324
+
+// MIDA Macro-Tool
+//notes:light.gg #1 popular combo: Slideshot + Opening Shot
+dimwishlist:item=2699423382&perks=3161816588,47981717
+//notes:light.gg #2 popular combo: Threat Detector + Opening Shot
+dimwishlist:item=2699423382&perks=4071163871,47981717
+//notes:light.gg #3 popular combo: Threat Detector + Closing Time
+dimwishlist:item=2699423382&perks=4071163871,1194056669
+
+// Tarnation
+//notes:light.gg #1 popular combo: Field Prep + Chain Reaction
+dimwishlist:item=2721157927&perks=2869569095,2396489472
+//notes:light.gg #2 popular combo: Clown Cartridge + Chain Reaction
+dimwishlist:item=2721157927&perks=2284787283,2396489472
+//notes:light.gg #3 popular combo: Envious Assassin + Bait and Switch
+dimwishlist:item=2721157927&perks=968510818,3078487919
+
+// Compass Rose
+//notes:light.gg #1 popular combo: Grave Robber + Trench Barrel
+dimwishlist:item=2723419129&perks=402033656,2459015849
+//notes:light.gg #2 popular combo: Threat Detector + Opening Shot
+dimwishlist:item=2723419129&perks=494941759,1370847713
+//notes:light.gg #3 popular combo: Grave Robber + One-Two Punch
+dimwishlist:item=2723419129&perks=402033656,788178929
+
+// Folded Root
+//notes:light.gg #1 popular combo: Cluster Bomb + Destabilizing Rounds
+dimwishlist:item=2725894221&perks=1275731761,2048641572
+//notes:light.gg #2 popular combo: Cluster Bomb + Lasting Impression
+dimwishlist:item=2725894221&perks=1275731761,3927722942
+//notes:light.gg #3 popular combo: Cluster Bomb + Chain Reaction
+dimwishlist:item=2725894221&perks=1275731761,2396489472
+
+// Cold Comfort
+//notes:light.gg #1 popular combo: Chill Clip + Elemental Honing
+dimwishlist:item=2760833884&perks=344235611,496047945
+//notes:light.gg #2 popular combo: Reconstruction + Elemental Honing
+dimwishlist:item=2760833884&perks=461595545,496047945
+//notes:light.gg #3 popular combo: Reconstruction + Bait and Switch
+dimwishlist:item=2760833884&perks=461595545,3744057135
+
+// Midnight Coup
+//notes:light.gg #1 popular combo: Explosive Payload + Kinetic Tremors
+dimwishlist:item=2763843898&perks=64866129,1549370717
+dimwishlist:item=2763843898&perks=3038247973,3891536761
+//notes:light.gg #2 popular combo: Firefly + Kinetic Tremors
+dimwishlist:item=2763843898&perks=3824105627,3891536761
+dimwishlist:item=2763843898&perks=1183436451,1549370717
+//notes:light.gg #3 popular combo: Explosive Payload + Rampage
+dimwishlist:item=2763843898&perks=3038247973,3425386926
+
+// Inbound Surveillance
+//notes:light.gg #1 popular combo: Stopping Power + Explosive Payload
+dimwishlist:item=2776506837&perks=1011551830,64866129
+//notes:light.gg #2 popular combo: Shoot to Loot + Explosive Payload
+dimwishlist:item=2776506837&perks=2840833776,64866129
+//notes:light.gg #3 popular combo: Stopping Power + Kinetic Tremors
+dimwishlist:item=2776506837&perks=1011551830,1549370717
+
+// The Domino
+//notes:light.gg #1 popular combo: Subsistence + Incandescent
+dimwishlist:item=2800870005&perks=1820235745,4293542123
+//notes:light.gg #2 popular combo: Shoot to Loot + Incandescent
+dimwishlist:item=2800870005&perks=3700496672,4293542123
+//notes:light.gg #3 popular combo: Overflow + Incandescent
+dimwishlist:item=2800870005&perks=3643424744,4293542123
+
+// Compact Defender
+//notes:light.gg #1 popular combo: Destabilizing Rounds + Repulsor Brace
+dimwishlist:item=2819552809&perks=2048641572,776531651
+//notes:light.gg #2 popular combo: Destabilizing Rounds + Desperate Measures
+dimwishlist:item=2819552809&perks=2048641572,2109543898
+//notes:light.gg #3 popular combo: Destabilizing Rounds + Frenzy
+dimwishlist:item=2819552809&perks=2048641572,4104185692
+
+// Song of Ir Yût
+//notes:light.gg #1 popular combo: Reconstruction + Target Lock
+dimwishlist:item=2828278545&perks=1523832109,365154968
+//notes:light.gg #2 popular combo: Reconstruction + Sword Logic
+dimwishlist:item=2828278545&perks=1523832109,31345821
+//notes:light.gg #3 popular combo: Reconstruction + Bait and Switch
+dimwishlist:item=2828278545&perks=1523832109,3078487919
+
+// Mercury-A
+//notes:light.gg #1 popular combo: Attrition Orbs + Kinetic Tremors
+dimwishlist:item=2838279629&perks=243981275,3891536761
+//notes:light.gg #2 popular combo: Successful Warm-Up + Kinetic Tremors
+dimwishlist:item=2838279629&perks=2652708987,3891536761
+//notes:light.gg #3 popular combo: Rapid Hit + Kinetic Tremors
+dimwishlist:item=2838279629&perks=247725512,3891536761
+
+// Stormchaser
+//notes:light.gg #1 popular combo: Clown Cartridge + Firing Line
+dimwishlist:item=2862666249&perks=3563868667,395388285
+//notes:light.gg #2 popular combo: Supercharged Magazine + Gear Shift
+dimwishlist:item=2862666249&perks=65604327,4065965131
+//notes:light.gg #3 popular combo: Clown Cartridge + Vorpal Weapon
+dimwishlist:item=2862666249&perks=3563868667,3418165135
+
+// The Immortal
+//notes:light.gg #1 popular combo: Dynamic Sway Reduction + Target Lock
+dimwishlist:item=2872063099&perks=3060983774,2939589096
+//notes:light.gg #2 popular combo: Rangefinder + Target Lock
+dimwishlist:item=2872063099&perks=509594246,2939589096
+//notes:light.gg #3 popular combo: Slice + Target Lock
+dimwishlist:item=2872063099&perks=3422796781,2939589096
+
+// High Tyrant
+//notes:light.gg #1 popular combo: Destabilizing Rounds + Meganeura
+dimwishlist:item=2873508409&perks=1926441324,4196156997
+//notes:light.gg #2 popular combo: Delicate Tuning + Headseeker
+dimwishlist:item=2873508409&perks=1341464476,4045335048
+//notes:light.gg #3 popular combo: Destabilizing Rounds + Demoralize
+dimwishlist:item=2873508409&perks=1926441324,2813913866
+
+// Roar of the Bear
+//notes:light.gg #1 popular combo: Tracking Module + Incandescent
+dimwishlist:item=2881109029&perks=406461158,2675184851
+//notes:light.gg #2 popular combo: Tracking Module + Cluster Bomb
+dimwishlist:item=2881109029&perks=406461158,2091001077
+//notes:light.gg #3 popular combo: Tracking Module + Vorpal Weapon
+dimwishlist:item=2881109029&perks=406461158,3418165135
+
+// Division
+//notes:light.gg #1 popular combo: Eddy Current + Voltshot
+dimwishlist:item=2903168058&perks=684456054,2173046394
+dimwishlist:item=2903168058&perks=2785334058,1720528630
+//notes:light.gg #2 popular combo: Pugilist + Voltshot
+dimwishlist:item=2903168058&perks=691659142,2173046394
+//notes:light.gg #3 popular combo: Pugilist + Swashbuckler
+dimwishlist:item=2903168058&perks=691659142,4082225868
+
+// Triple Laureate
+//notes:light.gg #1 popular combo: Grave Robber + One-Two Punch
+dimwishlist:item=2908653246&perks=402033656,788178929
+//notes:light.gg #2 popular combo: Crystalline Corpsebloom + Pugilist
+dimwishlist:item=2908653246&perks=2078520142,536173722
+//notes:light.gg #3 popular combo: Crystalline Corpsebloom + Chaos Reshaped
+dimwishlist:item=2908653246&perks=2078520142,1817983009
+
+// D.F.A.
+//notes:light.gg #1 popular combo: Explosive Payload + Attrition Orbs
+dimwishlist:item=2920548486&perks=3038247973,243981275
+//notes:light.gg #2 popular combo: Explosive Payload + Opening Shot
+dimwishlist:item=2920548486&perks=3038247973,47981717
+//notes:light.gg #3 popular combo: Explosive Payload + Rampage
+dimwishlist:item=2920548486&perks=3038247973,3425386926
+
+// Sole Survivor
+//notes:light.gg #1 popular combo: Snapshot Sights + Voltshot
+dimwishlist:item=2920648677&perks=4116820839,1720528630
+//notes:light.gg #2 popular combo: Snapshot Sights + Frenzy
+dimwishlist:item=2920648677&perks=4116820839,3007133316
+//notes:light.gg #3 popular combo: Rapid Hit + Voltshot
+dimwishlist:item=2920648677&perks=2938480696,1720528630
+
+// Permafrost
+//notes:light.gg #1 popular combo: Attrition Orbs + Crystalline Corpsebloom
+dimwishlist:item=2922964484&perks=984655331,2078520142
+//notes:light.gg #2 popular combo: Rimestealer + Crystalline Corpsebloom
+dimwishlist:item=2922964484&perks=2617553311,2078520142
+//notes:light.gg #3 popular combo: Attrition Orbs + Desperate Measures
+dimwishlist:item=2922964484&perks=984655331,2799030358
+
+// Greasy Luck
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=2934305134&perks=3017780555,4293542123
+//notes:light.gg #2 popular combo: Reconstruction + Incandescent
+dimwishlist:item=2934305134&perks=1523832109,4293542123
+//notes:light.gg #3 popular combo: Reconstruction + Chain Reaction
+dimwishlist:item=2934305134&perks=1523832109,2396489472
+
+// Yeartide Apex
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=2965080304&perks=3017780555,4293542123
+//notes:light.gg #2 popular combo: Attrition Orbs + Burning Ambition
+dimwishlist:item=2965080304&perks=243981275,2890807135
+//notes:light.gg #3 popular combo: Attrition Orbs + Chaos Reshaped
+dimwishlist:item=2965080304&perks=243981275,3640170453
+
+// Koraxis's Distress
+//notes:light.gg #1 popular combo: Envious Assassin + Surrounded
+dimwishlist:item=2972949637&perks=968510818,3708227201
+//notes:light.gg #2 popular combo: Reconstruction + Hatchling
+dimwishlist:item=2972949637&perks=1523832109,831391274
+//notes:light.gg #3 popular combo: Reconstruction + Surrounded
+dimwishlist:item=2972949637&perks=1523832109,3708227201
+
+// Romantic Death
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=2979965246&perks=776531651,2048641572
+//notes:light.gg #2 popular combo: Repulsor Brace + Aggregate Charge
+dimwishlist:item=2979965246&perks=776531651,3764420437
+//notes:light.gg #3 popular combo: Reverberation + Destabilizing Rounds
+dimwishlist:item=2979965246&perks=563069569,2048641572
+
+// Multimach CCX
+//notes:light.gg #1 popular combo: Attrition Orbs + Kinetic Tremors
+dimwishlist:item=3026836571&perks=984655331,1549370717
+//notes:light.gg #2 popular combo: Moving Target + Target Lock
+dimwishlist:item=3026836571&perks=2717805783,2939589096
+//notes:light.gg #3 popular combo: Rangefinder + Target Lock
+dimwishlist:item=3026836571&perks=509594246,2939589096
+
+// Austringer
+//notes:light.gg #1 popular combo: Eye of the Storm + Rangefinder
+dimwishlist:item=3055790362&perks=3719974635,509594246
+//notes:light.gg #2 popular combo: Snapshot Sights + Rangefinder
+dimwishlist:item=3055790362&perks=4116820839,509594246
+dimwishlist:item=3055790362&perks=957782887,2846385770
+//notes:light.gg #3 popular combo: Eye of the Storm + Zen Moment
+dimwishlist:item=3055790362&perks=3719974635,1748774930
+
+// Reckless Endangerment
+//notes:light.gg #1 popular combo: Perpetual Motion + Swashbuckler
+dimwishlist:item=3085559077&perks=1428297954,4082225868
+//notes:light.gg #2 popular combo: Perpetual Motion + Snapshot Sights
+dimwishlist:item=3085559077&perks=1428297954,957782887
+//notes:light.gg #3 popular combo: Perpetual Motion + Opening Shot
+dimwishlist:item=3085559077&perks=1428297954,47981717
+
+// Occluded Finality
+//notes:light.gg #1 popular combo: Snapshot Sights + Opening Shot
+dimwishlist:item=3104013318&perks=4116820839,1370847713
+//notes:light.gg #2 popular combo: Lone Wolf + Opening Shot
+dimwishlist:item=3104013318&perks=2073244114,1370847713
+//notes:light.gg #3 popular combo: Snapshot Sights + Vorpal Weapon
+dimwishlist:item=3104013318&perks=4116820839,3418165135
+
+// Swordbreaker
+//notes:light.gg #1 popular combo: Pugilist + One-Two Punch
+dimwishlist:item=3163900678&perks=691659142,2679249093
+//notes:light.gg #2 popular combo: Threat Detector + One-Two Punch
+dimwishlist:item=3163900678&perks=4071163871,2679249093
+//notes:light.gg #3 popular combo: Demolitionist + One-Two Punch
+dimwishlist:item=3163900678&perks=3523296417,2679249093
+
+// Red Herring
+//notes:light.gg #1 popular combo: Tracking Module + Lasting Impression
+dimwishlist:item=3175851496&perks=3977735242,3927722942
+//notes:light.gg #2 popular combo: Field Prep + Lasting Impression
+dimwishlist:item=3175851496&perks=2869569095,3927722942
+//notes:light.gg #3 popular combo: Field Prep + Frenzy
+dimwishlist:item=3175851496&perks=2869569095,4104185692
+
+// Infinite Paths 8
+//notes:light.gg #1 popular combo: Dragonfly + Voltshot
+dimwishlist:item=3176697588&perks=169755979,1720528630
+//notes:light.gg #2 popular combo: Moving Target + Swashbuckler
+dimwishlist:item=3176697588&perks=2717805783,1161469972
+//notes:light.gg #3 popular combo: Dragonfly + Swashbuckler
+dimwishlist:item=3176697588&perks=169755979,1161469972
+
+// Gridskipper
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=3176697589&perks=2541826827,1926441324
+//notes:light.gg #2 popular combo: Killing Wind + Multikill Clip
+dimwishlist:item=3176697589&perks=4207509907,2570477205
+//notes:light.gg #3 popular combo: Demoralize + Destabilizing Rounds
+dimwishlist:item=3176697589&perks=2813913866,1926441324
+
+// The Immortal (Adept)
+//notes:light.gg #1 popular combo: Threat Detector + Target Lock
+dimwishlist:item=3193598749&perks=4071163871,365154968
+//notes:light.gg #2 popular combo: Rangefinder + Target Lock
+dimwishlist:item=3193598749&perks=2846385770,365154968
+//notes:light.gg #3 popular combo: Keep Away + Target Lock
+dimwishlist:item=3193598749&perks=3619207468,365154968
+
+// Monody-44
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=3201200906&perks=776531651,2048641572
+//notes:light.gg #2 popular combo: Lone Wolf + Frenzy
+dimwishlist:item=3201200906&perks=2579169598,4104185692
+//notes:light.gg #3 popular combo: Lone Wolf + Destabilizing Rounds
+dimwishlist:item=3201200906&perks=2579169598,2048641572
+
+// Multimach CCX
+//notes:light.gg #1 popular combo: Attrition Orbs + Kinetic Tremors
+dimwishlist:item=3211624072&perks=984655331,1549370717
+dimwishlist:item=3211624072&perks=243981275,3891536761
+//notes:light.gg #2 popular combo: Dynamic Sway Reduction + Iron Reach
+dimwishlist:item=3211624072&perks=1359896290,591790007
+dimwishlist:item=3211624072&perks=3060983774,3315935575
+//notes:light.gg #3 popular combo: Dynamic Sway Reduction + Target Lock
+dimwishlist:item=3211624072&perks=1359896290,365154968
+
+// Redrix's Estoc
+//notes:light.gg #1 popular combo: Offhand Strike + Headseeker
+dimwishlist:item=3218364298&perks=2416023159,460017080
+dimwishlist:item=3218364298&perks=3050799639,4045335048
+//notes:light.gg #2 popular combo: Demolitionist + Kill Clip
+dimwishlist:item=3218364298&perks=3523296417,1015611457
+dimwishlist:item=3218364298&perks=1906147653,2923251173
+//notes:light.gg #3 popular combo: Zen Moment + Headseeker
+dimwishlist:item=3218364298&perks=1748774930,4045335048
+
+// Adamantite
+//notes:light.gg #1 popular combo: Reciprocity + Circle of Life
+dimwishlist:item=3229982889&perks=692399809,2298656195
+dimwishlist:item=3229982889&perks=4070834277,674546187
+//notes:light.gg #2 popular combo: Subsistence + Frenzy
+dimwishlist:item=3229982889&perks=1820235745,4104185692
+//notes:light.gg #3 popular combo: Slice + Tear
+dimwishlist:item=3229982889&perks=923806249,960997401
+
+// Finite Maybe
+//notes:light.gg #1 popular combo: Reconstruction + Bait and Switch
+dimwishlist:item=3241217409&perks=1523832109,3078487919
+//notes:light.gg #2 popular combo: Reconstruction + Controlled Burst
+dimwishlist:item=3241217409&perks=1523832109,2594592626
+//notes:light.gg #3 popular combo: Incandescent + Discord
+dimwishlist:item=3241217409&perks=4293542123,3978468247
+
+// Half-Truths
+//notes:light.gg #1 popular combo: Relentless Strikes + Eager Edge
+dimwishlist:item=3257091166&perks=1749209109,2077819806
+//notes:light.gg #2 popular combo: Tireless Blade + Eager Edge
+dimwishlist:item=3257091166&perks=2590710093,2077819806
+//notes:light.gg #3 popular combo: Duelist's Trance + Eager Edge
+dimwishlist:item=3257091166&perks=3705817207,2077819806
+
+// The Recluse
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=3257283337&perks=2541826827,1926441324
+//notes:light.gg #2 popular combo: Repulsor Brace + Chaos Reshaped
+dimwishlist:item=3257283337&perks=2541826827,1817983009
+//notes:light.gg #3 popular combo: Dimensional Shift + Destabilizing Rounds
+dimwishlist:item=3257283337&perks=1767911158,1926441324
+
+// Yeartide Apex
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=3293207827&perks=3017780555,4293542123
+//notes:light.gg #2 popular combo: Attrition Orbs + Burning Ambition
+dimwishlist:item=3293207827&perks=243981275,2890807135
+//notes:light.gg #3 popular combo: Attrition Orbs + Chaos Reshaped
+dimwishlist:item=3293207827&perks=243981275,3640170453
+
+// The Long Walk
+//notes:light.gg #1 popular combo: Overflow + Snapshot Sights
+dimwishlist:item=3326850591&perks=3643424744,957782887
+//notes:light.gg #2 popular combo: Clown Cartridge + Firing Line
+dimwishlist:item=3326850591&perks=2284787283,1771339417
+//notes:light.gg #3 popular combo: Slideshot + Snapshot Sights
+dimwishlist:item=3326850591&perks=3161816588,957782887
+
+// Bug-Out Bag
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=3327901954&perks=2541826827,1926441324
+//notes:light.gg #2 popular combo: Attrition Orbs + Destabilizing Rounds
+dimwishlist:item=3327901954&perks=984655331,1926441324
+//notes:light.gg #3 popular combo: Subsistence + Adrenaline Junkie
+dimwishlist:item=3327901954&perks=4245865861,2422968039
+
+// Arcane Embrace
+//notes:light.gg #1 popular combo: Reconstruction + Rolling Storm
+dimwishlist:item=3328019216&perks=461595545,2633604463
+//notes:light.gg #2 popular combo: Fourth Time's the Charm + Precision Instrument
+dimwishlist:item=3328019216&perks=848860060,332733060
+//notes:light.gg #3 popular combo: Fourth Time's the Charm + Rolling Storm
+dimwishlist:item=3328019216&perks=848860060,2633604463
+
+// Unvoiced
+//notes:light.gg #1 popular combo: Envious Arsenal + Bait and Switch
+dimwishlist:item=3360937899&perks=3987942396,3078487919
+//notes:light.gg #2 popular combo: Fourth Time's the Charm + Bait and Switch
+dimwishlist:item=3360937899&perks=1354429876,3078487919
+//notes:light.gg #3 popular combo: Destabilizing Rounds + Demoralize
+dimwishlist:item=3360937899&perks=2048641572,1464081238
+
+// Bequest
+//notes:light.gg #1 popular combo: Relentless Strikes + Surrounded
+dimwishlist:item=3366545721&perks=1749209109,3708227201
+//notes:light.gg #2 popular combo: Relentless Strikes + Vorpal Weapon
+dimwishlist:item=3366545721&perks=1749209109,1546637391
+//notes:light.gg #3 popular combo: Tireless Blade + Surrounded
+dimwishlist:item=3366545721&perks=2590710093,3708227201
+
+// Liturgy
+//notes:light.gg #1 popular combo: Rimestealer + Chill Clip
+dimwishlist:item=3377522331&perks=2617553311,344235611
+//notes:light.gg #2 popular combo: Strategist + Chill Clip
+dimwishlist:item=3377522331&perks=3120212825,344235611
+//notes:light.gg #3 popular combo: Envious Arsenal + Chill Clip
+dimwishlist:item=3377522331&perks=2817499044,344235611
+
+// Indebted Kindness
+//notes:light.gg #1 popular combo: Beacon Rounds + Voltshot
+dimwishlist:item=3381450498&perks=2859149211,2173046394
+//notes:light.gg #2 popular combo: Impulse Amplifier + Voltshot
+dimwishlist:item=3381450498&perks=951095735,2173046394
+//notes:light.gg #3 popular combo: Lead from Gold + Voltshot
+dimwishlist:item=3381450498&perks=1556840489,2173046394
+
+// Something Something
+//notes:light.gg #1 popular combo: Triple Tap + Kinetic Tremors
+dimwishlist:item=3421075982&perks=3400784728,3891536761
+//notes:light.gg #2 popular combo: Triple Tap + Elemental Honing
+dimwishlist:item=3421075982&perks=3400784728,1089671869
+//notes:light.gg #3 popular combo: No Distractions + Elemental Honing
+dimwishlist:item=3421075982&perks=2866798147,1089671869
+
+// Insidious
+//notes:light.gg #1 popular combo: Rapid Hit + Rampage
+dimwishlist:item=3428521585&perks=247725512,3425386926
+//notes:light.gg #2 popular combo: Frenzy + Chaos Reshaped
+dimwishlist:item=3428521585&perks=4104185692,3640170453
+//notes:light.gg #3 popular combo: Dragonfly + One for All
+dimwishlist:item=3428521585&perks=2848615171,4049631843
+
+// Gunburn
+//notes:light.gg #1 popular combo: Bewildering Burst + Kinetic Tremors
+dimwishlist:item=3431536253&perks=3914874605,1549370717
+//notes:light.gg #2 popular combo: Bewildering Burst + Attrition Orbs
+dimwishlist:item=3431536253&perks=3914874605,984655331
+//notes:light.gg #3 popular combo: Bewildering Burst + Ancillary Ordinance
+dimwishlist:item=3431536253&perks=3914874605,2138673996
+
+// Nameless Midnight
+//notes:light.gg #1 popular combo: Triple Tap + Kinetic Tremors
+dimwishlist:item=3470514298&perks=3400784728,3891536761
+//notes:light.gg #2 popular combo: Shoot to Loot + Kinetic Tremors
+dimwishlist:item=3470514298&perks=3700496672,3891536761
+//notes:light.gg #3 popular combo: Zen Moment + Kinetic Tremors
+dimwishlist:item=3470514298&perks=2387244414,3891536761
+
+// King Orfeo
+//notes:light.gg #1 popular combo: Explosive Head + Jolting Feedback
+dimwishlist:item=3481382332&perks=3365897133,3966416502
+dimwishlist:item=3481382332&perks=1551736345,717070634
+//notes:light.gg #2 popular combo: Explosive Head + Dragonfly
+dimwishlist:item=3481382332&perks=1551736345,169755979
+//notes:light.gg #3 popular combo: Explosive Head + Meganeura
+dimwishlist:item=3481382332&perks=1551736345,4196156997
+
+// Prosecutor
+//notes:light.gg #1 popular combo: Dragonfly + Voltshot
+dimwishlist:item=3483591058&perks=2848615171,2173046394
+dimwishlist:item=3483591058&perks=169755979,1720528630
+//notes:light.gg #2 popular combo: Zen Moment + Target Lock
+dimwishlist:item=3483591058&perks=2387244414,365154968
+//notes:light.gg #3 popular combo: Keep Away + Target Lock
+dimwishlist:item=3483591058&perks=3619207468,365154968
+
+// Unwavering Duty
+//notes:light.gg #1 popular combo: Incandescent + Burning Ambition
+dimwishlist:item=3489054606&perks=4293542123,2890807135
+//notes:light.gg #2 popular combo: Incandescent + Killing Tally
+dimwishlist:item=3489054606&perks=4293542123,557221067
+//notes:light.gg #3 popular combo: Rampage + Killing Tally
+dimwishlist:item=3489054606&perks=3425386926,557221067
+
+// Phoneutria Fera
+//notes:light.gg #1 popular combo: Slideshot + One-Two Punch
+dimwishlist:item=3496887154&perks=3161816588,2679249093
+//notes:light.gg #2 popular combo: Barrel Constrictor + One-Two Punch
+dimwishlist:item=3496887154&perks=1451849462,2679249093
+//notes:light.gg #3 popular combo: Threat Remover + One-Two Punch
+dimwishlist:item=3496887154&perks=1126264488,2679249093
+
+// Submersion
+//notes:light.gg #1 popular combo: Auto-Loading Holster + Chill Clip
+dimwishlist:item=3524386983&perks=3300816228,2978966579
+//notes:light.gg #2 popular combo: Impulse Amplifier + Chill Clip
+dimwishlist:item=3524386983&perks=951095735,2978966579
+//notes:light.gg #3 popular combo: Auto-Loading Holster + Aggregate Charge
+dimwishlist:item=3524386983&perks=3300816228,3764420437
+
+// Psi Aeterna IV
+//notes:light.gg #1 popular combo: Blast Distributor + Elemental Honing
+dimwishlist:item=3556730800&perks=1017229899,1089671869
+//notes:light.gg #2 popular combo: Beacon Rounds + Jolting Feedback
+dimwishlist:item=3556730800&perks=2859149211,3966416502
+//notes:light.gg #3 popular combo: Blast Distributor + Collective Pugilism
+dimwishlist:item=3556730800&perks=1017229899,1888882410
+
+// Ribbontail
+//notes:light.gg #1 popular combo: Subsistence + Detonator Beam
+dimwishlist:item=3576134513&perks=1820235745,4198902903
+//notes:light.gg #2 popular combo: Envious Arsenal + Detonator Beam
+dimwishlist:item=3576134513&perks=3987942396,4198902903
+//notes:light.gg #3 popular combo: Subsistence + Killing Tally
+dimwishlist:item=3576134513&perks=1820235745,557221067
+
+// Stars in Shadow
+//notes:light.gg #1 popular combo: Heal Clip + Burning Ambition
+dimwishlist:item=3602242905&perks=3017780555,2890807135
+//notes:light.gg #2 popular combo: Heal Clip + Incandescent
+dimwishlist:item=3602242905&perks=3017780555,4293542123
+//notes:light.gg #3 popular combo: Heal Clip + Desperado
+dimwishlist:item=3602242905&perks=3017780555,3047969693
+
+// Evening SI4
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=3618823368&perks=3017780555,4293542123
+//notes:light.gg #2 popular combo: Heal Clip + Burning Ambition
+dimwishlist:item=3618823368&perks=3017780555,2890807135
+//notes:light.gg #3 popular combo: Proximity Power + Collective Pugilism
+dimwishlist:item=3618823368&perks=4190679284,1888882410
+
+// Peculiar Charm
+//notes:light.gg #1 popular combo: Attrition Orbs + Kinetic Tremors
+dimwishlist:item=3620277039&perks=984655331,1549370717
+//notes:light.gg #2 popular combo: Rangefinder + Headseeker
+dimwishlist:item=3620277039&perks=509594246,4045335048
+//notes:light.gg #3 popular combo: Attrition Orbs + Firefly
+dimwishlist:item=3620277039&perks=984655331,1183436451
+
+// Positive Outlook
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=3625635456&perks=776531651,2048641572
+//notes:light.gg #2 popular combo: Zen Moment + Destabilizing Rounds
+dimwishlist:item=3625635456&perks=2387244414,2048641572
+//notes:light.gg #3 popular combo: Zen Moment + Mega Kill Clip
+dimwishlist:item=3625635456&perks=2387244414,2305480722
+
+// Negative Space
+//notes:light.gg #1 popular combo: Relentless Strikes + Whirlwind Blade
+dimwishlist:item=3629968765&perks=1749209109,3913600130
+//notes:light.gg #2 popular combo: Tireless Blade + Whirlwind Blade
+dimwishlist:item=3629968765&perks=2590710093,3913600130
+//notes:light.gg #3 popular combo: Relentless Strikes + Surrounded
+dimwishlist:item=3629968765&perks=1749209109,3708227201
+
+// Trachinus
+//notes:light.gg #1 popular combo: Lead from Gold + Chill Clip
+dimwishlist:item=3635232671&perks=1556840489,2978966579
+//notes:light.gg #2 popular combo: Rimestealer + Chill Clip
+dimwishlist:item=3635232671&perks=1955165503,2978966579
+//notes:light.gg #3 popular combo: Rimestealer + Headstone
+dimwishlist:item=3635232671&perks=1955165503,124408337
+
+// Phyllotactic Spiral
+//notes:light.gg #1 popular combo: Keep Away + Headseeker
+dimwishlist:item=3635821806&perks=3619207468,460017080
+//notes:light.gg #2 popular combo: Keep Away + Voltshot
+dimwishlist:item=3635821806&perks=3619207468,2173046394
+//notes:light.gg #3 popular combo: Under-Over + Voltshot
+dimwishlist:item=3635821806&perks=1870851715,2173046394
+
+// Convened Recurve
+//notes:light.gg #1 popular combo: Successful Warm-Up + Destabilizing Rounds
+dimwishlist:item=3667861447&perks=2652708987,2048641572
+//notes:light.gg #2 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=3667861447&perks=776531651,2048641572
+//notes:light.gg #3 popular combo: Dimensional Shift + Destabilizing Rounds
+dimwishlist:item=3667861447&perks=3182497402,2048641572
+
+// Relentless
+//notes:light.gg #1 popular combo: Firefly + Hatchling
+dimwishlist:item=3681280908&perks=1183436451,102912326
+//notes:light.gg #2 popular combo: Tear + Hatchling
+dimwishlist:item=3681280908&perks=3244229373,102912326
+//notes:light.gg #3 popular combo: Slice + Hatchling
+dimwishlist:item=3681280908&perks=3422796781,102912326
+
+// Veiled Threat
+//notes:light.gg #1 popular combo: Fragile Focus + Encore
+dimwishlist:item=3685470415&perks=2451262963,1195158366
+//notes:light.gg #2 popular combo: Strategist + Headstone
+dimwishlist:item=3685470415&perks=3120212825,1171887445
+dimwishlist:item=3685470415&perks=880644845,124408337
+//notes:light.gg #3 popular combo: Attrition Orbs + Headstone
+dimwishlist:item=3685470415&perks=984655331,1171887445
+
+// Fimbulwinter Stitch
+//notes:light.gg #1 popular combo: Rapid Hit + Kill Clip
+dimwishlist:item=3685829362&perks=2938480696,2923251173
+//notes:light.gg #2 popular combo: Trickle Charge + Jolting Feedback
+dimwishlist:item=3685829362&perks=511499160,717070634
+//notes:light.gg #3 popular combo: Rapid Hit + Jolting Feedback
+dimwishlist:item=3685829362&perks=2938480696,717070634
+
+// Last Rite
+//notes:light.gg #1 popular combo: Reconstruction + Firefly
+dimwishlist:item=3708636616&perks=1523832109,3824105627
+//notes:light.gg #2 popular combo: Keep Away + Opening Shot
+dimwishlist:item=3708636616&perks=3619207468,47981717
+//notes:light.gg #3 popular combo: Reconstruction + Explosive Payload
+dimwishlist:item=3708636616&perks=1523832109,3038247973
+
+// Aisha's Embrace
+//notes:light.gg #1 popular combo: Keep Away + Precision Instrument
+dimwishlist:item=3709368142&perks=3619207468,555281244
+//notes:light.gg #2 popular combo: Rapid Hit + Precision Instrument
+dimwishlist:item=3709368142&perks=247725512,555281244
+//notes:light.gg #3 popular combo: Demoralize + Destabilizing Rounds
+dimwishlist:item=3709368142&perks=1464081238,2048641572
+
+// Ouster Engine
+//notes:light.gg #1 popular combo: Auto-Loading Holster + Chaos Reshaped
+dimwishlist:item=3718184802&perks=3300816228,3640170453
+//notes:light.gg #2 popular combo: Auto-Loading Holster + Aggregate Charge
+dimwishlist:item=3718184802&perks=3300816228,3764420437
+//notes:light.gg #3 popular combo: Air Trigger + Chaos Reshaped
+dimwishlist:item=3718184802&perks=1421772400,3640170453
+
+// Cartesian Coordinate
+//notes:light.gg #1 popular combo: Reconstruction + Controlled Burst
+dimwishlist:item=3719824177&perks=461595545,2037312142
+//notes:light.gg #2 popular combo: Lead from Gold + Incandescent
+dimwishlist:item=3719824177&perks=3442762221,2675184851
+//notes:light.gg #3 popular combo: Reconstruction + Reservoir Burst
+dimwishlist:item=3719824177&perks=461595545,254337357
+
+// Relentless
+//notes:light.gg #1 popular combo: Firefly + Hatchling
+dimwishlist:item=3733988413&perks=3824105627,831391274
+//notes:light.gg #2 popular combo: Tear + Hatchling
+dimwishlist:item=3733988413&perks=960997401,831391274
+//notes:light.gg #3 popular combo: Firefly + Desperado
+dimwishlist:item=3733988413&perks=3824105627,3047969693
+
+// Edge Transit
+//notes:light.gg #1 popular combo: Envious Arsenal + Bait and Switch
+dimwishlist:item=3736001863&perks=2817499044,3744057135
+//notes:light.gg #2 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=3736001863&perks=2541826827,1926441324
+//notes:light.gg #3 popular combo: Auto-Loading Holster + Bait and Switch
+dimwishlist:item=3736001863&perks=3528046508,3744057135
+
+// Legato-11
+//notes:light.gg #1 popular combo: Lone Wolf + Closing Time
+dimwishlist:item=3753063346&perks=2073244114,3955464425
+dimwishlist:item=3753063346&perks=2579169598,1194056669
+//notes:light.gg #2 popular combo: Heal Clip + Incandescent
+dimwishlist:item=3753063346&perks=3017780555,4293542123
+//notes:light.gg #3 popular combo: Auto-Loading Holster + Vorpal Weapon
+dimwishlist:item=3753063346&perks=3300816228,1546637391
+
+// Admetus-D
+//notes:light.gg #1 popular combo: Repulsor Brace + Withering Gaze
+dimwishlist:item=3776430252&perks=776531651,1134488199
+//notes:light.gg #2 popular combo: Repulsor Brace + Demoralize
+dimwishlist:item=3776430252&perks=776531651,1464081238
+//notes:light.gg #3 popular combo: Rapid Hit + Demoralize
+dimwishlist:item=3776430252&perks=247725512,1464081238
+
+// Service Revolver
+//notes:light.gg #1 popular combo: Rapid Hit + Mega Kill Clip
+dimwishlist:item=3796682229&perks=247725512,2305480722
+//notes:light.gg #2 popular combo: Rangefinder + Mega Kill Clip
+dimwishlist:item=3796682229&perks=2846385770,2305480722
+//notes:light.gg #3 popular combo: Rapid Hit + Rampage
+dimwishlist:item=3796682229&perks=247725512,3425386926
+
+// Cataphract GL3
+//notes:light.gg #1 popular combo: Impulse Amplifier + Chain Reaction
+dimwishlist:item=3805679279&perks=3878366039,598607952
+//notes:light.gg #2 popular combo: Envious Arsenal + Bait and Switch
+dimwishlist:item=3805679279&perks=2817499044,3744057135
+//notes:light.gg #3 popular combo: Impulse Amplifier + Full Court
+dimwishlist:item=3805679279&perks=3878366039,1905598698
+
+// Vantage Point
+//notes:light.gg #1 popular combo: Eddy Current + Jolting Feedback
+dimwishlist:item=3830941962&perks=2785334058,717070634
+dimwishlist:item=3830941962&perks=684456054,3966416502
+//notes:light.gg #2 popular combo: Keep Away + Jolting Feedback
+dimwishlist:item=3830941962&perks=3619207468,3966416502
+//notes:light.gg #3 popular combo: Keep Away + Desperado
+dimwishlist:item=3830941962&perks=3619207468,3047969693
+
+// Lotus-Eater
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=3922217119&perks=2541826827,1926441324
+dimwishlist:item=3922217119&perks=776531651,2048641572
+//notes:light.gg #2 popular combo: Reconstruction + Destabilizing Rounds
+dimwishlist:item=3922217119&perks=461595545,1926441324
+dimwishlist:item=3922217119&perks=1523832109,2048641572
+//notes:light.gg #3 popular combo: Reconstruction + Reverberation
+dimwishlist:item=3922217119&perks=1523832109,563069569
+
+// Boomslang-4fr
+//notes:light.gg #1 popular combo: Rapid Hit + Precision Instrument
+dimwishlist:item=3926153598&perks=247725512,555281244
+//notes:light.gg #2 popular combo: Envious Arsenal + Precision Instrument
+dimwishlist:item=3926153598&perks=3987942396,555281244
+//notes:light.gg #3 popular combo: Rolling Storm + Jolting Feedback
+dimwishlist:item=3926153598&perks=3218042543,3966416502
+
+// MIDA Mini-Tool
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=3946054154&perks=3017780555,4293542123
+//notes:light.gg #2 popular combo: Attrition Orbs + Incandescent
+dimwishlist:item=3946054154&perks=243981275,4293542123
+//notes:light.gg #3 popular combo: Heal Clip + Burning Ambition
+dimwishlist:item=3946054154&perks=3017780555,2890807135
+
+// The Call
+//notes:light.gg #1 popular combo: Lead from Gold + One for All
+dimwishlist:item=3947966653&perks=3442762221,859780267
+//notes:light.gg #2 popular combo: Slice + Chaos Reshaped
+dimwishlist:item=3947966653&perks=3422796781,1817983009
+//notes:light.gg #3 popular combo: Reconstruction + Chaos Reshaped
+dimwishlist:item=3947966653&perks=461595545,1817983009
+
+// The Hothead
+//notes:light.gg #1 popular combo: Reconstruction + Explosive Light
+dimwishlist:item=3960301269&perks=461595545,2275087323
+//notes:light.gg #2 popular combo: Reconstruction + Bipod
+dimwishlist:item=3960301269&perks=461595545,2282937672
+//notes:light.gg #3 popular combo: Reconstruction + Aggregate Charge
+dimwishlist:item=3960301269&perks=461595545,3192447905
+
+// Temptation's Hook
+//notes:light.gg #1 popular combo: Tireless Blade + Jolting Feedback
+dimwishlist:item=3977827673&perks=4183521337,717070634
+//notes:light.gg #2 popular combo: Relentless Strikes + Jolting Feedback
+dimwishlist:item=3977827673&perks=4085959009,717070634
+//notes:light.gg #3 popular combo: Tireless Blade + Chain Reaction
+dimwishlist:item=3977827673&perks=4183521337,598607952
+
+// All or Nothing
+//notes:light.gg #1 popular combo: Firefly + Tear
+dimwishlist:item=3984776322&perks=1183436451,3244229373
+//notes:light.gg #2 popular combo: Firefly + Hatchling
+dimwishlist:item=3984776322&perks=1183436451,102912326
+//notes:light.gg #3 popular combo: Slice + Tear
+dimwishlist:item=3984776322&perks=3422796781,3244229373
+
+// Heliocentric QSc
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=3998080529&perks=3017780555,4293542123
+dimwishlist:item=3998080529&perks=4223976499,2675184851
+//notes:light.gg #2 popular combo: Heal Clip + Kill Clip
+dimwishlist:item=3998080529&perks=3017780555,1015611457
+dimwishlist:item=3998080529&perks=4223976499,2923251173
+//notes:light.gg #3 popular combo: Demolitionist + Incandescent
+dimwishlist:item=3998080529&perks=3523296417,4293542123
+
+// Festival Flight
+//notes:light.gg #1 popular combo: Slice + Attrition Orbs
+dimwishlist:item=4019651319&perks=923806249,243981275
+//notes:light.gg #2 popular combo: Slice + Hatchling
+dimwishlist:item=4019651319&perks=923806249,831391274
+//notes:light.gg #3 popular combo: Demolitionist + Attrition Orbs
+dimwishlist:item=4019651319&perks=3523296417,243981275
+
+// Prophet of Doom
+//notes:light.gg #1 popular combo: Feeding Frenzy + One-Two Punch
+dimwishlist:item=4020742303&perks=2779035018,2679249093
+//notes:light.gg #2 popular combo: Slideways + Opening Shot
+dimwishlist:item=4020742303&perks=2039302152,47981717
+//notes:light.gg #3 popular combo: Full Auto Trigger System + One-Two Punch
+dimwishlist:item=4020742303&perks=2117683199,2679249093
+
+// Prosecutor (Adept)
+//notes:light.gg #1 popular combo: Eddy Current + Voltshot
+dimwishlist:item=4025177550&perks=684456054,2173046394
+dimwishlist:item=4025177550&perks=2785334058,2173046394
+dimwishlist:item=4025177550&perks=2785334058,1720528630
+//notes:light.gg #2 popular combo: Dragonfly + Voltshot
+dimwishlist:item=4025177550&perks=2848615171,2173046394
+//notes:light.gg #3 popular combo: Dragonfly + Rolling Storm
+dimwishlist:item=4025177550&perks=2848615171,3218042543
+
+// Psychopomp
+//notes:light.gg #1 popular combo: Ambitious Assassin + Rolling Storm
+dimwishlist:item=4028298892&perks=3797647183,2633604463
+dimwishlist:item=4028298892&perks=2010801679,3218042543
+//notes:light.gg #2 popular combo: Eddy Current + Rolling Storm
+dimwishlist:item=4028298892&perks=684456054,3218042543
+dimwishlist:item=4028298892&perks=2785334058,2633604463
+//notes:light.gg #3 popular combo: Envious Arsenal + Rolling Storm
+dimwishlist:item=4028298892&perks=3987942396,3218042543
+
+// Main Ingredient
+//notes:light.gg #1 popular combo: Under Pressure + Tap the Trigger
+dimwishlist:item=4046741099&perks=1645158859,1890422124
+//notes:light.gg #2 popular combo: Under Pressure + High-Impact Reserves
+dimwishlist:item=4046741099&perks=1645158859,2213355989
+//notes:light.gg #3 popular combo: Firmly Planted + Tap the Trigger
+dimwishlist:item=4046741099&perks=280464955,1890422124
+
+// Returned Memory
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=4049127142&perks=3017780555,4293542123
+//notes:light.gg #2 popular combo: Heal Clip + Burning Ambition
+dimwishlist:item=4049127142&perks=3017780555,2890807135
+//notes:light.gg #3 popular combo: Lead from Gold + Incandescent
+dimwishlist:item=4049127142&perks=1556840489,4293542123
+
+// Survivor's Epitaph
+//notes:light.gg #1 popular combo: Rapid Hit + Kill Clip
+dimwishlist:item=4059111040&perks=2938480696,2923251173
+//notes:light.gg #2 popular combo: Rapid Hit + Multikill Clip
+dimwishlist:item=4059111040&perks=2938480696,2570477205
+//notes:light.gg #3 popular combo: Feeding Frenzy + Kill Clip
+dimwishlist:item=4059111040&perks=1171147302,2923251173
+
+// Better Devils
+//notes:light.gg #1 popular combo: Reconstruction + Opening Shot
+dimwishlist:item=4059111041&perks=461595545,1370847713
+//notes:light.gg #2 popular combo: Reconstruction + Kill Clip
+dimwishlist:item=4059111041&perks=461595545,2923251173
+//notes:light.gg #3 popular combo: Rapid Hit + Opening Shot
+dimwishlist:item=4059111041&perks=2938480696,1370847713
+
+// Conspiracy Honed
+//notes:light.gg #1 popular combo: Vorpal Weapon + Bait and Switch
+dimwishlist:item=4062069077&perks=3418165135,3744057135
+//notes:light.gg #2 popular combo: Vorpal Weapon + Firing Line
+dimwishlist:item=4062069077&perks=3418165135,395388285
+//notes:light.gg #3 popular combo: Headstone + Firefly
+dimwishlist:item=4062069077&perks=1171887445,1183436451
+
+// Gizmo Weft
+//notes:light.gg #1 popular combo: Air Trigger + Bipod
+dimwishlist:item=4069880346&perks=1421772400,1439600632
+dimwishlist:item=4069880346&perks=3291427296,2282937672
+//notes:light.gg #2 popular combo: Envious Arsenal + Bait and Switch
+dimwishlist:item=4069880346&perks=2817499044,3744057135
+//notes:light.gg #3 popular combo: Slideshot + Bipod
+dimwishlist:item=4069880346&perks=191144788,2282937672
+
+// The Palindrome (Adept)
+//notes:light.gg #1 popular combo: Explosive Payload + Rolling Storm
+dimwishlist:item=4077588826&perks=64866129,2633604463
+dimwishlist:item=4077588826&perks=3038247973,3218042543
+//notes:light.gg #2 popular combo: Elemental Capacitor + Opening Shot
+dimwishlist:item=4077588826&perks=3511092054,47981717
+dimwishlist:item=4077588826&perks=711234314,1370847713
+//notes:light.gg #3 popular combo: Recycled Energy + Opening Shot
+dimwishlist:item=4077588826&perks=3713215006,47981717
+
+// Jurisprudent
+//notes:light.gg #1 popular combo: Rimestealer + Headstone
+dimwishlist:item=4090134063&perks=1955165503,124408337
+//notes:light.gg #2 popular combo: Rapid Hit + Headstone
+dimwishlist:item=4090134063&perks=247725512,124408337
+//notes:light.gg #3 popular combo: Rapid Hit + Explosive Payload
+dimwishlist:item=4090134063&perks=247725512,3038247973
+
+// Oxygen SR3
+//notes:light.gg #1 popular combo: Heal Clip + Meganeura
+dimwishlist:item=4104613038&perks=3017780555,657025441
+//notes:light.gg #2 popular combo: Heal Clip + Burning Ambition
+dimwishlist:item=4104613038&perks=3017780555,2890807135
+//notes:light.gg #3 popular combo: Stats for All + Meganeura
+dimwishlist:item=4104613038&perks=1583705720,657025441
+
+// Perfect Paradox
+//notes:light.gg #1 popular combo: Pugilist + One-Two Punch
+dimwishlist:item=4108648762&perks=536173722,788178929
+//notes:light.gg #2 popular combo: Threat Detector + One-Two Punch
+dimwishlist:item=4108648762&perks=494941759,788178929
+//notes:light.gg #3 popular combo: Threat Detector + Trench Barrel
+dimwishlist:item=4108648762&perks=494941759,2459015849
+
+// Mos Athanor IV
+//notes:light.gg #1 popular combo: Slideways + Adagio
+dimwishlist:item=4118334987&perks=2396422520,2889515627
+//notes:light.gg #2 popular combo: Destabilizing Rounds + Demoralize
+dimwishlist:item=4118334987&perks=1926441324,2813913866
+//notes:light.gg #3 popular combo: Slideways + Precision Instrument
+dimwishlist:item=4118334987&perks=2396422520,332733060
+
+// Locus Locutus
+//notes:light.gg #1 popular combo: Overflow + Under-Over
+dimwishlist:item=4132072834&perks=3643424744,1870851715
+//notes:light.gg #2 popular combo: Surplus + Firing Line
+dimwishlist:item=4132072834&perks=3436462433,1771339417
+//notes:light.gg #3 popular combo: Keep Away + Opening Shot
+dimwishlist:item=4132072834&perks=3619207468,47981717
+
+// Outrageous Fortune
+//notes:light.gg #1 popular combo: Envious Arsenal + Bait and Switch
+dimwishlist:item=4146673634&perks=3987942396,3078487919
+//notes:light.gg #2 popular combo: Incandescent + Burning Ambition
+dimwishlist:item=4146673634&perks=4293542123,2890807135
+//notes:light.gg #3 popular combo: Incandescent + Chain Reaction
+dimwishlist:item=4146673634&perks=4293542123,2396489472
+
+// Theodolite
+//notes:light.gg #1 popular combo: Reconstruction + Voltshot
+dimwishlist:item=4146673635&perks=1523832109,2173046394
+//notes:light.gg #2 popular combo: Eddy Current + Voltshot
+dimwishlist:item=4146673635&perks=684456054,2173046394
+//notes:light.gg #3 popular combo: Reconstruction + Elemental Honing
+dimwishlist:item=4146673635&perks=1523832109,1089671869
+
+// Eyes Unveiled
+//notes:light.gg #1 popular combo: Fourth Time's the Charm + Precision Instrument
+dimwishlist:item=4147428506&perks=848860060,332733060
+//notes:light.gg #2 popular combo: Fourth Time's the Charm + Elemental Honing
+dimwishlist:item=4147428506&perks=848860060,496047945
+//notes:light.gg #3 popular combo: Overflow + Precision Instrument
+dimwishlist:item=4147428506&perks=2682205016,332733060
+
+// Romantic Death
+//notes:light.gg #1 popular combo: Repulsor Brace + Destabilizing Rounds
+dimwishlist:item=4169082039&perks=776531651,2048641572
+//notes:light.gg #2 popular combo: Repulsor Brace + Aggregate Charge
+dimwishlist:item=4169082039&perks=776531651,3764420437
+//notes:light.gg #3 popular combo: Reverberation + Destabilizing Rounds
+dimwishlist:item=4169082039&perks=563069569,2048641572
+
+// Compass Rose
+//notes:light.gg #1 popular combo: Threat Detector + Opening Shot
+dimwishlist:item=4169225313&perks=494941759,1370847713
+dimwishlist:item=4169225313&perks=4071163871,47981717
+//notes:light.gg #2 popular combo: Slideshot + Opening Shot
+dimwishlist:item=4169225313&perks=3161816588,47981717
+dimwishlist:item=4169225313&perks=191144788,1370847713
+//notes:light.gg #3 popular combo: Slickdraw + Opening Shot
+dimwishlist:item=4169225313&perks=1942880504,1370847713
+
+// Qua Vinctus IV
+//notes:light.gg #1 popular combo: Built to Blast + Killing Tally
+dimwishlist:item=4176551594&perks=3422375969,2896748467
+//notes:light.gg #2 popular combo: Slice + Killing Tally
+dimwishlist:item=4176551594&perks=3422796781,2896748467
+//notes:light.gg #3 popular combo: Hatchling + Killing Tally
+dimwishlist:item=4176551594&perks=102912326,2896748467
+
+// Randy's Throwing Knife
+//notes:light.gg #1 popular combo: Rapid Hit + Kill Clip
+dimwishlist:item=4176824345&perks=2938480696,2923251173
+//notes:light.gg #2 popular combo: Zen Moment + Kill Clip
+dimwishlist:item=4176824345&perks=1748774930,2923251173
+//notes:light.gg #3 popular combo: Rapid Hit + Rampage
+dimwishlist:item=4176824345&perks=2938480696,288411554
+
+// Fatebringer
+//notes:light.gg #1 popular combo: Explosive Payload + Firefly
+dimwishlist:item=4184168210&perks=3038247973,3824105627
+//notes:light.gg #2 popular combo: Kinetic Tremors + Firefly
+dimwishlist:item=4184168210&perks=3891536761,3824105627
+//notes:light.gg #3 popular combo: Explosive Payload + Frenzy
+dimwishlist:item=4184168210&perks=3038247973,4104185692
+
+// Faith-Keeper
+//notes:light.gg #1 popular combo: Auto-Loading Holster + Explosive Light
+dimwishlist:item=4195186942&perks=3528046508,2275087323
+dimwishlist:item=4195186942&perks=3300816228,3194351027
+//notes:light.gg #2 popular combo: Auto-Loading Holster + Bipod
+dimwishlist:item=4195186942&perks=3528046508,2282937672
+dimwishlist:item=4195186942&perks=3300816228,1439600632
+//notes:light.gg #3 popular combo: Clown Cartridge + Explosive Light
+dimwishlist:item=4195186942&perks=2284787283,3194351027
+
+// The Ringing Nail
+//notes:light.gg #1 popular combo: Dragonfly + Rampage
+dimwishlist:item=4206550094&perks=2848615171,3425386926
+//notes:light.gg #2 popular combo: Zen Moment + Kill Clip
+dimwishlist:item=4206550094&perks=2387244414,1015611457
+//notes:light.gg #3 popular combo: Dragonfly + Kill Clip
+dimwishlist:item=4206550094&perks=2848615171,1015611457
+
+// Fatebringer (Timelost)
+//notes:light.gg #1 popular combo: Explosive Payload + Firefly
+dimwishlist:item=4219826183&perks=64866129,1183436451
+dimwishlist:item=4219826183&perks=3038247973,3824105627
+//notes:light.gg #2 popular combo: Kinetic Tremors + Firefly
+dimwishlist:item=4219826183&perks=1549370717,1183436451
+dimwishlist:item=4219826183&perks=3891536761,3824105627
+//notes:light.gg #3 popular combo: Keep Away + Precision Instrument
+dimwishlist:item=4219826183&perks=3198323828,332733060
+
+// Abyssal Edge
+//notes:light.gg #1 popular combo: Flash Counter + Redirection
+dimwishlist:item=4221591387&perks=2244851822,3201496230
+dimwishlist:item=4221591387&perks=2860991074,1545231802
+//notes:light.gg #2 popular combo: Slice + Hatchling
+dimwishlist:item=4221591387&perks=923806249,831391274
+//notes:light.gg #3 popular combo: Relentless Strikes + Sword Logic
+dimwishlist:item=4221591387&perks=1749209109,31345821
+
+// No Survivors
+//notes:light.gg #1 popular combo: Heal Clip + Incandescent
+dimwishlist:item=4228149269&perks=3017780555,4293542123
+dimwishlist:item=4228149269&perks=4223976499,2675184851
+//notes:light.gg #2 popular combo: Rewind Rounds + Incandescent
+dimwishlist:item=4228149269&perks=3418782618,4293542123
+//notes:light.gg #3 popular combo: Demolitionist + Incandescent
+dimwishlist:item=4228149269&perks=3523296417,4293542123
+
+// Marcato-45
+//notes:light.gg #1 popular combo: Demolitionist + Hatchling
+dimwishlist:item=4233375372&perks=3523296417,831391274
+//notes:light.gg #2 popular combo: Slice + Hatchling
+dimwishlist:item=4233375372&perks=923806249,831391274
+//notes:light.gg #3 popular combo: Triple Tap + Onslaught
+dimwishlist:item=4233375372&perks=3400784728,95528736
+
+// Long Arm
+//notes:light.gg #1 popular combo: Rapid Hit + Explosive Payload
+dimwishlist:item=4249949938&perks=247725512,3038247973
+//notes:light.gg #2 popular combo: Rapid Hit + Rolling Storm
+dimwishlist:item=4249949938&perks=247725512,3218042543
+//notes:light.gg #3 popular combo: Rapid Hit + Dragonfly
+dimwishlist:item=4249949938&perks=247725512,2848615171
+
+// Last Man Standing
+//notes:light.gg #1 popular combo: Opening Shot + One-Two Punch
+dimwishlist:item=4276696963&perks=1370847713,788178929
+//notes:light.gg #2 popular combo: Subsistence + One-Two Punch
+dimwishlist:item=4276696963&perks=4245865861,788178929
+//notes:light.gg #3 popular combo: Opening Shot + Discord
+dimwishlist:item=4276696963&perks=1370847713,906981559
